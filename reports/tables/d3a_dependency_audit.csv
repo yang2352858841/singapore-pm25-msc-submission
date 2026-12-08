@@ -1,0 +1,12 @@
+package,installed_version,directly_imported_by_current_fg0_runtime,candidate_minimal_edge_direct_dependency,host_installed_bytes,host_installed_mib,role
+numpy,2.2.6,True,True,54235663,51.723158836364746,Direct current FG0 array and float32 dependency
+pandas,2.3.3,True,True,66285030,63.21433067321777,"Direct current CSV, timestamp, rolling-feature dependency"
+xgboost,3.1.2,True,True,108476276,103.4510383605957,"Direct UBJ loading, DMatrix, and prediction dependency"
+scipy,1.18.1,False,False,135088898,128.83081245422363,Installed transitive requirement of XGBoost; not imported directly
+scikit-learn,1.7.2,False,False,43018684,41.025814056396484,Research/training only for the current FG0 inference path
+streamlit,1.63.0,False,False,33028911,31.49882411956787,Dashboard only; not required for headless edge inference
+shap,0.52.0,False,False,3116468,2.972095489501953,Research explainability only
+matplotlib,3.10.7,False,False,29966996,28.578754425048828,Research plotting only
+joblib,1.5.2,False,False,1959233,1.8684701919555664,Not used by the UBJ strict-replay loader
+paho-mqtt,2.1.0,False,False,585360,0.5582427978515625,Optional only when the edge endpoint uses MQTT
+

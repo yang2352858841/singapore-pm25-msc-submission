@@ -1,0 +1,26 @@
+{
+  "attestation_sha256": "a80b563f923c4ede34201b953f7dc169da4296f12e93278243c16e6fe23fb85c",
+  "expected_identity_hash": "ceffc178f5554b5bf5b42f36c9f2abeb4540bfef4a04bcc63ae8fb6b813bb8da",
+  "legacy_execution_sha256": "452c449b4550cf4e9d872c5cd1984de1028470f1dc43c2afab97a5e2c6c5b36c",
+  "monitor_hotfix_version": "windows_rss_reusable_ctypes_v1",
+  "orchestration_without_monitor_ast_sha256": "bac76a55a6f7c37f6ad6b70a2d3523f5ad5e0d6f3c0f0568c7f406c7e8e42478",
+  "original_orchestration_sha256": "79e2cf64e3f2137c730ae650db442bdd15efdb6bba9a253cfc1a98b15d47f916",
+  "predecessor_run_id": "run_cb3acf5a487bfdb9b829",
+  "schema_version": "phase5b_p1_6b4_monitor_continuation_v1",
+  "successor_source_sha256": {
+    "scripts/run_phase5b_p1_6b4_tcn.py": "9081eafac05012ae9aea595b45acdd4a1b1cb2dc69695f068a705c03026ca39d",
+    "src/pm25_forecasting/deep/continuation.py": "44eda25f2637461fda392ca38f72a4d0b1f6cac6aea3baa49ee7a2f1764ae1b6",
+    "src/pm25_forecasting/deep/orchestration.py": "bec2f88842eb49595026789750cd145e3fc2a99176b1e1b321e2c89c3d73b0e8"
+  },
+  "unchanged_source_sha256": {
+    "scripts/run_phase5b_p1_6b_tcn.py": "ed148092aa2b7aaf991a0706ad8b3edb0967a2d8dac1f56c0475fa5631ec12bf",
+    "src/pm25_forecasting/deep/data.py": "594174966c58187599d9272c91939e9a686801c144bb996b78059d217f20f2b6",
+    "src/pm25_forecasting/deep/models.py": "f9a538088f84c25684954bc027e476443d3e7c760bd26a927f87000c40c722de",
+    "src/pm25_forecasting/deep/population.py": "a550d9d784059f02de45117517f9e41f963e240ed09d755f3d824dbaefb0b365",
+    "src/pm25_forecasting/deep/scientific.py": "b4aa2a8db227278ac6bb28c3a5ab2a54becb59b334859be49ccde91a4863b736",
+    "src/pm25_forecasting/deep/training.py": "9f263c91af1a8b5031024f52a0783e3f57d4c11ab760628d3b0ee3e23564167d",
+    "src/pm25_forecasting/evaluation/phase3b2_weather_comparison.py": "5c1b9f8cf945c7af4781b50888919ff05f28366eb10120e5118302697ce7cf9c",
+    "src/pm25_forecasting/features/pm25_features.py": "8c2caf3c0ebbb6deb07e8c0592708d221e9cac642b05856cd4f1fba6fe99f087",
+    "src/pm25_forecasting/forecasting/reconstruction.py": "a7f49e30ebd920c7d1d89c237077c41efd02388b14fdafd50744d0992b54d33f"
+  }
+}

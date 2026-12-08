@@ -1,0 +1,10 @@
+event_definition,comparison_operator,threshold_ugm3,horizon_hours,model,total_row_count,positive_event_support,event_base_rate,ranking_score,average_precision_pr_auc,classification_threshold_optimized
+FIXED_55_UGM3_EVENT,>,55.0,1,persistence,64800,90,0.001388888888888889,continuous_predicted_pm25_ugm3,0.5889989939097008,False
+FIXED_55_UGM3_EVENT,>,55.0,1,FG0_PM25,64800,90,0.001388888888888889,continuous_predicted_pm25_ugm3,0.6290668939864804,False
+FIXED_55_UGM3_EVENT,>,55.0,1,FG_WIND,64800,90,0.001388888888888889,continuous_predicted_pm25_ugm3,0.6041478898652998,False
+FIXED_55_UGM3_EVENT,>,55.0,3,persistence,64800,90,0.001388888888888889,continuous_predicted_pm25_ugm3,0.4136688277307316,False
+FIXED_55_UGM3_EVENT,>,55.0,3,FG0_PM25,64800,90,0.001388888888888889,continuous_predicted_pm25_ugm3,0.5398445448986263,False
+FIXED_55_UGM3_EVENT,>,55.0,3,FG_WIND,64800,90,0.001388888888888889,continuous_predicted_pm25_ugm3,0.520021892811641,False
+FIXED_55_UGM3_EVENT,>,55.0,6,persistence,64800,90,0.001388888888888889,continuous_predicted_pm25_ugm3,0.2987679430312149,False
+FIXED_55_UGM3_EVENT,>,55.0,6,FG0_PM25,64800,90,0.001388888888888889,continuous_predicted_pm25_ugm3,0.3672902528050966,False
+FIXED_55_UGM3_EVENT,>,55.0,6,FG_WIND,64800,90,0.001388888888888889,continuous_predicted_pm25_ugm3,0.3330616907783302,False

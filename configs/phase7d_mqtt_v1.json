@@ -1,0 +1,18 @@
+{
+  "config_version": "phase7d_mqtt_transport_v1_config_v1",
+  "mqtt_schema_version": "pm25_mqtt_transport_v1",
+  "message_schema_version": "pm25_forecast_message_v2",
+  "supported_modes": ["LIVE", "HISTORICAL_REPLAY"],
+  "host": "localhost",
+  "port": 1883,
+  "keepalive_seconds": 60,
+  "qos": 1,
+  "base_topic": "pm25/v1/forecast",
+  "client_ids": {
+    "publisher": "pm25-phase7d-forecast-publisher",
+    "subscriber": "pm25-phase7d-debug-subscriber"
+  },
+  "retain": false,
+  "connect_timeout_seconds": 5.0,
+  "publish_timeout_seconds": 5.0
+}

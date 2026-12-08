@@ -1,0 +1,114 @@
+{
+  "architecture": "pooled_regional_model_per_horizon",
+  "calendar_encodings": [
+    "raw",
+    "cyclical"
+  ],
+  "cross_region_lags_hours": [
+    1,
+    2,
+    3,
+    6,
+    12,
+    24,
+    48,
+    72,
+    168
+  ],
+  "feature_groups": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "horizons_hours": [
+    1,
+    3,
+    6
+  ],
+  "missing_feature_rule": "Preserve NaN and use XGBoost native missing-value routing; rolling windows require complete past-only windows.",
+  "model_selection": {
+    "calendar_encoding_rule": "Lowest mean macro validation MAE for feature group C; RMSE and fold variability are secondary checks.",
+    "hyperparameter_feature_group": "D",
+    "primary_criterion": "lowest_mean_macro_validation_mae",
+    "secondary_checks": [
+      "macro_validation_rmse",
+      "regional_consistency",
+      "fold_mae_standard_deviation"
+    ]
+  },
+  "model_version": "phase3_xgboost_validation_v1",
+  "n_jobs": 1,
+  "own_region_lags_hours": [
+    1,
+    2,
+    3,
+    6,
+    12,
+    24,
+    48,
+    72,
+    168
+  ],
+  "parameter_sets": [
+    {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "min_child_weight": 5,
+      "n_estimators": 200,
+      "parameter_set_id": "xgb_p01_balanced",
+      "reg_alpha": 0.0,
+      "reg_lambda": 1.0,
+      "subsample": 0.9
+    },
+    {
+      "colsample_bytree": 1.0,
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "min_child_weight": 10,
+      "n_estimators": 300,
+      "parameter_set_id": "xgb_p02_shallow_regularized",
+      "reg_alpha": 0.0,
+      "reg_lambda": 2.0,
+      "subsample": 0.9
+    },
+    {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.08,
+      "max_depth": 5,
+      "min_child_weight": 5,
+      "n_estimators": 150,
+      "parameter_set_id": "xgb_p03_deeper_regularized",
+      "reg_alpha": 0.1,
+      "reg_lambda": 2.0,
+      "subsample": 0.85
+    }
+  ],
+  "random_seed": 20260713,
+  "regions": [
+    "north",
+    "south",
+    "east",
+    "west",
+    "central"
+  ],
+  "rolling_statistics": [
+    "mean",
+    "median",
+    "std",
+    "min",
+    "max"
+  ],
+  "rolling_windows_hours": [
+    3,
+    6,
+    12,
+    24,
+    48,
+    168
+  ],
+  "split_manifest": "experiments/manifests/phase2_chronological_splits.json",
+  "split_version_required": "phase2_chronological_v2_horizon_purged",
+  "tree_method": "hist"
+}

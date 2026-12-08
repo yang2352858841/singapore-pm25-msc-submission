@@ -1,0 +1,2660 @@
+{
+  "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+  "configuration_id": "tcn_01",
+  "family": "TCN",
+  "final_holdout_access_allowed": false,
+  "fit_count": 91,
+  "fits": [
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dc50a7c20216dd7e2aaf1b8d8cb7333362331a4ad73bced0f13f7949de9696a5",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_8cdfaaba44b84fadfd2bb66a62e30a4111c99dbed897a57d13457a7755d90659",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 0,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-02-10T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-02-11T01:00:00+08:00",
+        "2023-03-13T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0015b1b06e360c4007d4d6b6bf24ebb564a7afc2eaebd46ef4064557d5fc91e9",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_4dd0d5cd9520589e8929f516149ac49eb9479bdf881e3c08c252ec0f2ca862ee",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 1,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-02-10T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-02-11T01:00:00+08:00",
+        "2023-03-13T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0075f7e284f3981a43935341e371103bcf1ec73f155cdfba6629a9b6c6711ac1",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_959bc66b511ebff061b0aa3b0a58451389defa8ecf5be830348959ac913f50ce",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 2,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-02-10T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-02-11T01:00:00+08:00",
+        "2023-03-13T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "9254406dfa12be85ecd8f785d6836999049a74e841971c2ac556121677a61cf4",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_70d07c49f3d051065d466dcb1f98b2f2c965a67592ab642b8d7a04bd8d142f97",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 3,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-05-11T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-05-12T01:00:00+08:00",
+        "2023-06-11T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dd1c17862a8bbe98b13c31b426e02e5920ef487c102dd8203f8e6d4456c4483b",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_7f35da34596922735b72c4ef25ed4f7a762998928c3ff68b30182b7007b8df08",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 4,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-05-11T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-05-12T01:00:00+08:00",
+        "2023-06-11T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dd8cb3dd69dfcd7554e5bbb19a8d896252e02ecbc23d521962d89703e9e33961",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_ed5e8f10abc9b71af7f8c28c5a8c432d266a75b85f861a6a3609035c3005bd0e",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 5,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-05-11T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-05-12T01:00:00+08:00",
+        "2023-06-11T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "79d7a2cc5f3842af0724a58e91bcf7514725118230abe6e106cd6225d91803d9",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_ef7d305ec0ca41944422b426a5ee49259e1cc878a6c4418097637332ceac510e",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 6,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-08-09T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-08-10T01:00:00+08:00",
+        "2023-09-09T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "ca12e07a8816573b4ebec52ca23e0c1389884b7ac44d8088aba067f5fa632ddd",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_5fa26fc63465eafe629893d12e575a212fddef3553578ca9a77306983f98dee5",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 7,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-08-09T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-08-10T01:00:00+08:00",
+        "2023-09-09T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "d9ee900bdd0d84bb5c8c986b809175ee9412c02db98d43ad2d8e62edcae83e36",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_beee6d3e16fc546cd1586fe7ad6415749286a57f7943219cf74fb32f4457e99e",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 8,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-08-09T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-08-10T01:00:00+08:00",
+        "2023-09-09T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "2747213af0fa57c6916ceca9502ea0cd9681b51283e6b3c168f336458b1e7174",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_a482567f197693456703331c227f8fadc427c454e49d30d1af94e24aacf1645f",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 9,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-11-07T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-11-08T01:00:00+08:00",
+        "2023-12-08T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "26b2760541ce1791a484a4ad9d9b17ad40eb2c605962a9319f79a000188db3fe",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_54e6284749b9e065395280b8e112dbc87f6ee7ea1ed50c1c7a423b850dd855ad",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 10,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-11-07T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-11-08T01:00:00+08:00",
+        "2023-12-08T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0977bd0be2a668d866cd808cc0fee6806e3e117447c7df9d25074af299c1e1a9",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_373a251da45bc63c354a321b99df5841b815471e0f5a3a69541c5f0bfcc59115",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 11,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-11-07T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-11-08T01:00:00+08:00",
+        "2023-12-08T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "4bcc9470a0f38c4795b13bb8c297e11b1112633facb4aff5d7d3298a6c65a96f",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_00aac6081d539c3fc9bf6b49ef1056a9d338338e15c49cc7ead89d7c35c5f76c",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 12,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-02-05T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-02-06T01:00:00+08:00",
+        "2024-03-07T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "ec9421055c887f8e87ed6a71a6a00d1e596d71f30810ab98a2cb151f898f1d02",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_5cdabb3be0d0c6f826cdde69ca1969bd342042f1e7b5ef6a1cfa85afa13f2657",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 13,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-02-05T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-02-06T01:00:00+08:00",
+        "2024-03-07T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0379cd916ec145b087248541161b670923ff8a95cd3c65f2c75c40fc21987253",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_98603275432629b2c6cd91b9f52d84a41e4045500d6d37064f23ab1efa9faadf",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 14,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-02-05T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-02-06T01:00:00+08:00",
+        "2024-03-07T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "beb1d6947e2b22ea1a71beb9573afc1c5f9bb0a9bcaae05dbae72df774a3f8fe",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_db0ee267fed6f3bc76a96d1a1d7f463e4bb8fd92d3132717e57e5ce739c67af8",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 15,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-05-05T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-05-06T01:00:00+08:00",
+        "2024-06-05T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "1957c245cdef5e72242b0952ac99ab88832f3aaf8bce32507d5a78765bf81064",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_8bd74dde7c89b394537d1b8b4969c177a69f43850708953d22779c46949ad084",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 16,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-05-05T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-05-06T01:00:00+08:00",
+        "2024-06-05T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "08cdb1f70c08beccc213e016d804d28f5cedd3a2965475670fbbe555b0e2c005",
+      "epoch_source_fit_id": null,
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_ed2d379390418b7481a513bae5ef7366628036c60f1c996f82554fe1458de41d",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": true,
+      "sequence": 17,
+      "stage": "epoch_selection",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-05-05T18:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-05-06T01:00:00+08:00",
+        "2024-06-05T00:00:00+08:00"
+      ],
+      "validation_role": "internal_30_day_epoch_selection_only"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dc50a7c20216dd7e2aaf1b8d8cb7333362331a4ad73bced0f13f7949de9696a5",
+      "epoch_source_fit_id": "fit_8cdfaaba44b84fadfd2bb66a62e30a4111c99dbed897a57d13457a7755d90659",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_33e1ee234a36a1456b87c06c3b33326a4fa4846dbe7d26780ac50ca1ed8e278d",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 18,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-03-13T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-03-13T07:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0015b1b06e360c4007d4d6b6bf24ebb564a7afc2eaebd46ef4064557d5fc91e9",
+      "epoch_source_fit_id": "fit_4dd0d5cd9520589e8929f516149ac49eb9479bdf881e3c08c252ec0f2ca862ee",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_d1618d42773c4e0a8dc82cb29d05b605ecf1662a260a0d66538f27f5e74dd70e",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 19,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-03-13T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-03-13T07:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0075f7e284f3981a43935341e371103bcf1ec73f155cdfba6629a9b6c6711ac1",
+      "epoch_source_fit_id": "fit_959bc66b511ebff061b0aa3b0a58451389defa8ecf5be830348959ac913f50ce",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_4b268e826536c65da5f8b5ab8b70a1a5a9b7f8e2171e03ab39f8fd0f2376cf80",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 20,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-03-13T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-03-13T07:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "9254406dfa12be85ecd8f785d6836999049a74e841971c2ac556121677a61cf4",
+      "epoch_source_fit_id": "fit_70d07c49f3d051065d466dcb1f98b2f2c965a67592ab642b8d7a04bd8d142f97",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_a2edb1d979800f1dbc2f25a74076e7591ae7f8871404059923f0040436ae50cf",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 21,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T07:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dd1c17862a8bbe98b13c31b426e02e5920ef487c102dd8203f8e6d4456c4483b",
+      "epoch_source_fit_id": "fit_7f35da34596922735b72c4ef25ed4f7a762998928c3ff68b30182b7007b8df08",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_24d41984d4a54114e30c122a987d892bdbf149e6bae05fedbf359bd192946b46",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 22,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T07:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dd8cb3dd69dfcd7554e5bbb19a8d896252e02ecbc23d521962d89703e9e33961",
+      "epoch_source_fit_id": "fit_ed5e8f10abc9b71af7f8c28c5a8c432d266a75b85f861a6a3609035c3005bd0e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_c9830842a5e89155ee5692e446ff7f5827f074e7f38d69fa4e89876407347e5b",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 23,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T07:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "79d7a2cc5f3842af0724a58e91bcf7514725118230abe6e106cd6225d91803d9",
+      "epoch_source_fit_id": "fit_ef7d305ec0ca41944422b426a5ee49259e1cc878a6c4418097637332ceac510e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_60d2e8bfb8dd9ddfb0726a17028ea2c31ce3ec1ba24086cdddf931f67ae05976",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 24,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T07:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "ca12e07a8816573b4ebec52ca23e0c1389884b7ac44d8088aba067f5fa632ddd",
+      "epoch_source_fit_id": "fit_5fa26fc63465eafe629893d12e575a212fddef3553578ca9a77306983f98dee5",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_660462a5d4f5ad23e350898bc697b4bbc1a82e2071551029951a9ccde03aa3f4",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 25,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T07:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "d9ee900bdd0d84bb5c8c986b809175ee9412c02db98d43ad2d8e62edcae83e36",
+      "epoch_source_fit_id": "fit_beee6d3e16fc546cd1586fe7ad6415749286a57f7943219cf74fb32f4457e99e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_60b4b4d9ba010a4bb899a5be00d3bde026657107a2ca08339b7dd32d516422c4",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 26,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T07:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "2747213af0fa57c6916ceca9502ea0cd9681b51283e6b3c168f336458b1e7174",
+      "epoch_source_fit_id": "fit_a482567f197693456703331c227f8fadc427c454e49d30d1af94e24aacf1645f",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_61c3698eeaeed4ef5b8ba281aed783cbe7f632a817e2d792081fa8c34c7d8565",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 27,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T07:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "26b2760541ce1791a484a4ad9d9b17ad40eb2c605962a9319f79a000188db3fe",
+      "epoch_source_fit_id": "fit_54e6284749b9e065395280b8e112dbc87f6ee7ea1ed50c1c7a423b850dd855ad",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_dd4b6815c477d9a3a8350f1fc32f3c9a68720fd7d8f9450e576a90b3f517a1ad",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 28,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T07:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0977bd0be2a668d866cd808cc0fee6806e3e117447c7df9d25074af299c1e1a9",
+      "epoch_source_fit_id": "fit_373a251da45bc63c354a321b99df5841b815471e0f5a3a69541c5f0bfcc59115",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_df67b5c3ec7ca2243d5fe4453bccc14063713d8466f03994971340b1e587f12c",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 29,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T07:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "4bcc9470a0f38c4795b13bb8c297e11b1112633facb4aff5d7d3298a6c65a96f",
+      "epoch_source_fit_id": "fit_00aac6081d539c3fc9bf6b49ef1056a9d338338e15c49cc7ead89d7c35c5f76c",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_9973f3e8edfe426aa49813d1e2d661344b39adf394ccf0248d3dc0ce41dace96",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 30,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T07:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "ec9421055c887f8e87ed6a71a6a00d1e596d71f30810ab98a2cb151f898f1d02",
+      "epoch_source_fit_id": "fit_5cdabb3be0d0c6f826cdde69ca1969bd342042f1e7b5ef6a1cfa85afa13f2657",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_d385dffa98cc15acbf9219aa4a1d1f89fe4ace5c5f02eb7f74cce21c83328b6b",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 31,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T07:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0379cd916ec145b087248541161b670923ff8a95cd3c65f2c75c40fc21987253",
+      "epoch_source_fit_id": "fit_98603275432629b2c6cd91b9f52d84a41e4045500d6d37064f23ab1efa9faadf",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_5ee48d4303966280e8420ff812e1333f64be803c5c02fe7481652d5c99311d95",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 32,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T07:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "beb1d6947e2b22ea1a71beb9573afc1c5f9bb0a9bcaae05dbae72df774a3f8fe",
+      "epoch_source_fit_id": "fit_db0ee267fed6f3bc76a96d1a1d7f463e4bb8fd92d3132717e57e5ce739c67af8",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_9abdb03549c6c8ac636478d7f06f423358a8bf0fda78310920fe29750660fbf4",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 33,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T07:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "1957c245cdef5e72242b0952ac99ab88832f3aaf8bce32507d5a78765bf81064",
+      "epoch_source_fit_id": "fit_8bd74dde7c89b394537d1b8b4969c177a69f43850708953d22779c46949ad084",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_f4a5b07d46a8990b2289b90978b9ca508599229d74fda96fc4ef8b8b59748216",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 34,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T07:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "08cdb1f70c08beccc213e016d804d28f5cedd3a2965475670fbbe555b0e2c005",
+      "epoch_source_fit_id": "fit_ed2d379390418b7481a513bae5ef7366628036c60f1c996f82554fe1458de41d",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_d2b01dd75c3edc953003fb81f7173685092320b0dfac05f3de0a0dc26eb9f171",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 35,
+      "stage": "full_inner_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T00:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T07:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_role": "singleton_inner_score_recorded_nonadaptive"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dc50a7c20216dd7e2aaf1b8d8cb7333362331a4ad73bced0f13f7949de9696a5",
+      "epoch_source_fit_id": "fit_8cdfaaba44b84fadfd2bb66a62e30a4111c99dbed897a57d13457a7755d90659",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_c463effaee1f16d759e04fa5f946e258344dd478705db723789f49ada298c771",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 36,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T13:00:00+08:00",
+        "2023-09-09T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dc50a7c20216dd7e2aaf1b8d8cb7333362331a4ad73bced0f13f7949de9696a5",
+      "epoch_source_fit_id": "fit_8cdfaaba44b84fadfd2bb66a62e30a4111c99dbed897a57d13457a7755d90659",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_8eb9a86c6a39c60b5cc4d084207a589ee729eac10efef890b4cb3ee197dbf7c7",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 37,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T13:00:00+08:00",
+        "2023-09-09T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dc50a7c20216dd7e2aaf1b8d8cb7333362331a4ad73bced0f13f7949de9696a5",
+      "epoch_source_fit_id": "fit_8cdfaaba44b84fadfd2bb66a62e30a4111c99dbed897a57d13457a7755d90659",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_1a6b217d9bc0e4ad768e4ab9712da31a5207011dce12dc184473b12518697846",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 38,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T13:00:00+08:00",
+        "2023-09-09T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0015b1b06e360c4007d4d6b6bf24ebb564a7afc2eaebd46ef4064557d5fc91e9",
+      "epoch_source_fit_id": "fit_4dd0d5cd9520589e8929f516149ac49eb9479bdf881e3c08c252ec0f2ca862ee",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_90993569f492a6005448ec641f4ee8b1a9987620c0bddc7583449feff9f11dd8",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 39,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T13:00:00+08:00",
+        "2023-09-09T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0015b1b06e360c4007d4d6b6bf24ebb564a7afc2eaebd46ef4064557d5fc91e9",
+      "epoch_source_fit_id": "fit_4dd0d5cd9520589e8929f516149ac49eb9479bdf881e3c08c252ec0f2ca862ee",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_f46ec8e1d41dad4ef4d510ed6c70bd8249e2883c87b0d472997a4af8f1f751ce",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 40,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T13:00:00+08:00",
+        "2023-09-09T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0015b1b06e360c4007d4d6b6bf24ebb564a7afc2eaebd46ef4064557d5fc91e9",
+      "epoch_source_fit_id": "fit_4dd0d5cd9520589e8929f516149ac49eb9479bdf881e3c08c252ec0f2ca862ee",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_6ad945548e612fa3f02eed9e8c27e2f5163d00a50aa47e6320b57b2ccd76eefb",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 41,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T13:00:00+08:00",
+        "2023-09-09T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0075f7e284f3981a43935341e371103bcf1ec73f155cdfba6629a9b6c6711ac1",
+      "epoch_source_fit_id": "fit_959bc66b511ebff061b0aa3b0a58451389defa8ecf5be830348959ac913f50ce",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_eeee803649e85161b2578aa4023256eab216b74ec6b2039badecf722c37120b0",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 42,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T13:00:00+08:00",
+        "2023-09-09T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0075f7e284f3981a43935341e371103bcf1ec73f155cdfba6629a9b6c6711ac1",
+      "epoch_source_fit_id": "fit_959bc66b511ebff061b0aa3b0a58451389defa8ecf5be830348959ac913f50ce",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_1a3b138a13062d083a866c4741a6cf5b45cdd29aeb741025f25c596a799152b3",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 43,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T13:00:00+08:00",
+        "2023-09-09T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0075f7e284f3981a43935341e371103bcf1ec73f155cdfba6629a9b6c6711ac1",
+      "epoch_source_fit_id": "fit_959bc66b511ebff061b0aa3b0a58451389defa8ecf5be830348959ac913f50ce",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_2b3ddab0721616f2289cf3ce37002e46e894cd962e393da49c890683b8394e8a",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 44,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T13:00:00+08:00",
+        "2023-09-09T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "9254406dfa12be85ecd8f785d6836999049a74e841971c2ac556121677a61cf4",
+      "epoch_source_fit_id": "fit_70d07c49f3d051065d466dcb1f98b2f2c965a67592ab642b8d7a04bd8d142f97",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_6e2a76519ce9619175231be3f4a6748ed26304ec0552ac34b87350ed2f6ebdc9",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 45,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T13:00:00+08:00",
+        "2023-12-08T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "9254406dfa12be85ecd8f785d6836999049a74e841971c2ac556121677a61cf4",
+      "epoch_source_fit_id": "fit_70d07c49f3d051065d466dcb1f98b2f2c965a67592ab642b8d7a04bd8d142f97",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_a02f176ba6c0a5a0e9ffd3ccee3ffc1c3e0391e69ced4d19ead72c14ba43599e",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 46,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T13:00:00+08:00",
+        "2023-12-08T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "9254406dfa12be85ecd8f785d6836999049a74e841971c2ac556121677a61cf4",
+      "epoch_source_fit_id": "fit_70d07c49f3d051065d466dcb1f98b2f2c965a67592ab642b8d7a04bd8d142f97",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_cb7935f43770ae8e7c459d3f52a63cf53f1b302b47b33a2b66fba652dbde4503",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 47,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T13:00:00+08:00",
+        "2023-12-08T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dd1c17862a8bbe98b13c31b426e02e5920ef487c102dd8203f8e6d4456c4483b",
+      "epoch_source_fit_id": "fit_7f35da34596922735b72c4ef25ed4f7a762998928c3ff68b30182b7007b8df08",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_8cd7308e8f2f8650c118c4a0b25ad518d59703b69f2aaa4f0a2439ff9503103a",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 48,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T13:00:00+08:00",
+        "2023-12-08T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dd1c17862a8bbe98b13c31b426e02e5920ef487c102dd8203f8e6d4456c4483b",
+      "epoch_source_fit_id": "fit_7f35da34596922735b72c4ef25ed4f7a762998928c3ff68b30182b7007b8df08",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_d7d972fc66374f65a20ccb9aeaf5ecd52b14095c2f622ddad79d4c5b0a073719",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 49,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T13:00:00+08:00",
+        "2023-12-08T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dd1c17862a8bbe98b13c31b426e02e5920ef487c102dd8203f8e6d4456c4483b",
+      "epoch_source_fit_id": "fit_7f35da34596922735b72c4ef25ed4f7a762998928c3ff68b30182b7007b8df08",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_c06520d39424daa9603174a235702b7f0cc3aa06e56864faa793d61ee02c9f3b",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 50,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T13:00:00+08:00",
+        "2023-12-08T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dd8cb3dd69dfcd7554e5bbb19a8d896252e02ecbc23d521962d89703e9e33961",
+      "epoch_source_fit_id": "fit_ed5e8f10abc9b71af7f8c28c5a8c432d266a75b85f861a6a3609035c3005bd0e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_698fbebec32913ec1a2dd3e203d1d1be274b2011898349a5ed8de65f96ea6cdf",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 51,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T13:00:00+08:00",
+        "2023-12-08T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dd8cb3dd69dfcd7554e5bbb19a8d896252e02ecbc23d521962d89703e9e33961",
+      "epoch_source_fit_id": "fit_ed5e8f10abc9b71af7f8c28c5a8c432d266a75b85f861a6a3609035c3005bd0e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_9b42a2b6e3c04fa7d51731931b7504e50207d033da48b8f3ec951affa50c7e1f",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 52,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T13:00:00+08:00",
+        "2023-12-08T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dd8cb3dd69dfcd7554e5bbb19a8d896252e02ecbc23d521962d89703e9e33961",
+      "epoch_source_fit_id": "fit_ed5e8f10abc9b71af7f8c28c5a8c432d266a75b85f861a6a3609035c3005bd0e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_a1fe67e202ebe20b02c3f88360dc75079dcee127643e2525f3eb98ed27d84293",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_02",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 53,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-09-09T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-09-09T13:00:00+08:00",
+        "2023-12-08T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "79d7a2cc5f3842af0724a58e91bcf7514725118230abe6e106cd6225d91803d9",
+      "epoch_source_fit_id": "fit_ef7d305ec0ca41944422b426a5ee49259e1cc878a6c4418097637332ceac510e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_b96ae3c4e0e5791079275dc1039a9bee63b8af1d7e9d8498f575438e8c090c27",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 54,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T13:00:00+08:00",
+        "2024-03-07T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "79d7a2cc5f3842af0724a58e91bcf7514725118230abe6e106cd6225d91803d9",
+      "epoch_source_fit_id": "fit_ef7d305ec0ca41944422b426a5ee49259e1cc878a6c4418097637332ceac510e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_de03b3ca3e7329d03a600f56506ab009f852b5362f9c9ef88cf502312ea106cf",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 55,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T13:00:00+08:00",
+        "2024-03-07T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "79d7a2cc5f3842af0724a58e91bcf7514725118230abe6e106cd6225d91803d9",
+      "epoch_source_fit_id": "fit_ef7d305ec0ca41944422b426a5ee49259e1cc878a6c4418097637332ceac510e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_15d6eb26f2eaf11e9b4be5915ea505f17c01a725116328be094e48dc63596be4",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 56,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T13:00:00+08:00",
+        "2024-03-07T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "ca12e07a8816573b4ebec52ca23e0c1389884b7ac44d8088aba067f5fa632ddd",
+      "epoch_source_fit_id": "fit_5fa26fc63465eafe629893d12e575a212fddef3553578ca9a77306983f98dee5",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_ef524882e79d2e55647cb3f31a8aa978af7aebc97f8ac3a71d3438f18134b6a7",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 57,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T13:00:00+08:00",
+        "2024-03-07T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "ca12e07a8816573b4ebec52ca23e0c1389884b7ac44d8088aba067f5fa632ddd",
+      "epoch_source_fit_id": "fit_5fa26fc63465eafe629893d12e575a212fddef3553578ca9a77306983f98dee5",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_da023a1637e882bb4d88b03d25982c716098dede519b5ade6ff54961d3b51e07",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 58,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T13:00:00+08:00",
+        "2024-03-07T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "ca12e07a8816573b4ebec52ca23e0c1389884b7ac44d8088aba067f5fa632ddd",
+      "epoch_source_fit_id": "fit_5fa26fc63465eafe629893d12e575a212fddef3553578ca9a77306983f98dee5",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_4615691c827c1f077a247d3c044cbcf51b0ed889ad96e044b15240e5ece6698c",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 59,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T13:00:00+08:00",
+        "2024-03-07T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "d9ee900bdd0d84bb5c8c986b809175ee9412c02db98d43ad2d8e62edcae83e36",
+      "epoch_source_fit_id": "fit_beee6d3e16fc546cd1586fe7ad6415749286a57f7943219cf74fb32f4457e99e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_257163fb264a455bd6fa97ca91b1159a9f565886d6b8f0d476c3f55cbe6bdfd0",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 60,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T13:00:00+08:00",
+        "2024-03-07T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "d9ee900bdd0d84bb5c8c986b809175ee9412c02db98d43ad2d8e62edcae83e36",
+      "epoch_source_fit_id": "fit_beee6d3e16fc546cd1586fe7ad6415749286a57f7943219cf74fb32f4457e99e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_ae5f3b960840942fdd747a03b8377bd0b743c4624ef21f592db4cfc941066310",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 61,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T13:00:00+08:00",
+        "2024-03-07T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "d9ee900bdd0d84bb5c8c986b809175ee9412c02db98d43ad2d8e62edcae83e36",
+      "epoch_source_fit_id": "fit_beee6d3e16fc546cd1586fe7ad6415749286a57f7943219cf74fb32f4457e99e",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_6811e1eb99238a75c6141bc1737d2440c736054ed87d0f4ad9df3ac8f1b8c58f",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_03",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 62,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-12-08T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-12-08T13:00:00+08:00",
+        "2024-03-07T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "2747213af0fa57c6916ceca9502ea0cd9681b51283e6b3c168f336458b1e7174",
+      "epoch_source_fit_id": "fit_a482567f197693456703331c227f8fadc427c454e49d30d1af94e24aacf1645f",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_6a14af1bae6f8744782f10fb8c0b99568310c966cea5cd8484522abf71f2119a",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 63,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T13:00:00+08:00",
+        "2024-06-05T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "2747213af0fa57c6916ceca9502ea0cd9681b51283e6b3c168f336458b1e7174",
+      "epoch_source_fit_id": "fit_a482567f197693456703331c227f8fadc427c454e49d30d1af94e24aacf1645f",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_fab2d72949f4927492de02c489d082f7d77290f6e364ab05462529cccce3d413",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 64,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T13:00:00+08:00",
+        "2024-06-05T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "2747213af0fa57c6916ceca9502ea0cd9681b51283e6b3c168f336458b1e7174",
+      "epoch_source_fit_id": "fit_a482567f197693456703331c227f8fadc427c454e49d30d1af94e24aacf1645f",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_231a859e6a17c01403cb8efc0a989f3349c524aa4b0102f1a68e359b0924d5e0",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 65,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T13:00:00+08:00",
+        "2024-06-05T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "26b2760541ce1791a484a4ad9d9b17ad40eb2c605962a9319f79a000188db3fe",
+      "epoch_source_fit_id": "fit_54e6284749b9e065395280b8e112dbc87f6ee7ea1ed50c1c7a423b850dd855ad",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_e6225b1c81b682652ba37a9402ff8aa113695ea3c41d633ff4067102f1908471",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 66,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T13:00:00+08:00",
+        "2024-06-05T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "26b2760541ce1791a484a4ad9d9b17ad40eb2c605962a9319f79a000188db3fe",
+      "epoch_source_fit_id": "fit_54e6284749b9e065395280b8e112dbc87f6ee7ea1ed50c1c7a423b850dd855ad",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_65c33a8651ccb896871190fb921e9d8fa335687e6b12ecb5e9c81241a36d5713",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 67,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T13:00:00+08:00",
+        "2024-06-05T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "26b2760541ce1791a484a4ad9d9b17ad40eb2c605962a9319f79a000188db3fe",
+      "epoch_source_fit_id": "fit_54e6284749b9e065395280b8e112dbc87f6ee7ea1ed50c1c7a423b850dd855ad",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_4471c6408a820c34900c2d4602b0cabe8f0dc1bb137bd2e7944212c0f154650e",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 68,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T13:00:00+08:00",
+        "2024-06-05T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0977bd0be2a668d866cd808cc0fee6806e3e117447c7df9d25074af299c1e1a9",
+      "epoch_source_fit_id": "fit_373a251da45bc63c354a321b99df5841b815471e0f5a3a69541c5f0bfcc59115",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_c49c4bdc4345a9350a2d4212ac62aea68edf76de799d8cbd2f82ba10f231ea1c",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 69,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T13:00:00+08:00",
+        "2024-06-05T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0977bd0be2a668d866cd808cc0fee6806e3e117447c7df9d25074af299c1e1a9",
+      "epoch_source_fit_id": "fit_373a251da45bc63c354a321b99df5841b815471e0f5a3a69541c5f0bfcc59115",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_1ce1ebe8c12ccff64fbbe404abb870dadb8d82b89521fded4473f803547440e8",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 70,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T13:00:00+08:00",
+        "2024-06-05T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0977bd0be2a668d866cd808cc0fee6806e3e117447c7df9d25074af299c1e1a9",
+      "epoch_source_fit_id": "fit_373a251da45bc63c354a321b99df5841b815471e0f5a3a69541c5f0bfcc59115",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_d93487134c5aea02d11f7df7275f872db334dea759f1e27089a6721b23e21a77",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_04",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 71,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-03-07T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-03-07T13:00:00+08:00",
+        "2024-06-05T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "4bcc9470a0f38c4795b13bb8c297e11b1112633facb4aff5d7d3298a6c65a96f",
+      "epoch_source_fit_id": "fit_00aac6081d539c3fc9bf6b49ef1056a9d338338e15c49cc7ead89d7c35c5f76c",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_620cbc16a3e903670b44acd5ca6e724241cbcd4f20843f08244b724790ac20b2",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 72,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T13:00:00+08:00",
+        "2024-09-03T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "4bcc9470a0f38c4795b13bb8c297e11b1112633facb4aff5d7d3298a6c65a96f",
+      "epoch_source_fit_id": "fit_00aac6081d539c3fc9bf6b49ef1056a9d338338e15c49cc7ead89d7c35c5f76c",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_1a776c854e838687a35c1f594fb40593e192108c7a6aa07b31a95ab64050ff4f",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 73,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T13:00:00+08:00",
+        "2024-09-03T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "4bcc9470a0f38c4795b13bb8c297e11b1112633facb4aff5d7d3298a6c65a96f",
+      "epoch_source_fit_id": "fit_00aac6081d539c3fc9bf6b49ef1056a9d338338e15c49cc7ead89d7c35c5f76c",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_52dbe254599bbfcccfaf9e318d8b14f85d9ba60629772cf2b0fb900314ba8bce",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 74,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T13:00:00+08:00",
+        "2024-09-03T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "ec9421055c887f8e87ed6a71a6a00d1e596d71f30810ab98a2cb151f898f1d02",
+      "epoch_source_fit_id": "fit_5cdabb3be0d0c6f826cdde69ca1969bd342042f1e7b5ef6a1cfa85afa13f2657",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_59e787451d872946ef83f3a3c9bf3e34348ac2144be4bc786a137c05547c49d5",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 75,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T13:00:00+08:00",
+        "2024-09-03T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "ec9421055c887f8e87ed6a71a6a00d1e596d71f30810ab98a2cb151f898f1d02",
+      "epoch_source_fit_id": "fit_5cdabb3be0d0c6f826cdde69ca1969bd342042f1e7b5ef6a1cfa85afa13f2657",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_f881f58b41d7dcadaddc18f16151d1b48cb2330f393b51557ebcbbbd1150e979",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 76,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T13:00:00+08:00",
+        "2024-09-03T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "ec9421055c887f8e87ed6a71a6a00d1e596d71f30810ab98a2cb151f898f1d02",
+      "epoch_source_fit_id": "fit_5cdabb3be0d0c6f826cdde69ca1969bd342042f1e7b5ef6a1cfa85afa13f2657",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_37535358317473dd9bade97f624a90ecc53f4fc6d72d6d74f9e80464ffb1638e",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 77,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T13:00:00+08:00",
+        "2024-09-03T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0379cd916ec145b087248541161b670923ff8a95cd3c65f2c75c40fc21987253",
+      "epoch_source_fit_id": "fit_98603275432629b2c6cd91b9f52d84a41e4045500d6d37064f23ab1efa9faadf",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_7442d28e6eb4b6d1db4eba2db857661e5f5fb94cf917c0b05139d1868290d0a2",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 78,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T13:00:00+08:00",
+        "2024-09-03T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0379cd916ec145b087248541161b670923ff8a95cd3c65f2c75c40fc21987253",
+      "epoch_source_fit_id": "fit_98603275432629b2c6cd91b9f52d84a41e4045500d6d37064f23ab1efa9faadf",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_36195c7f91d2833bf9dafd1f9b1ece63bf6815371679215bc99f613b1c7c6283",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 79,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T13:00:00+08:00",
+        "2024-09-03T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "0379cd916ec145b087248541161b670923ff8a95cd3c65f2c75c40fc21987253",
+      "epoch_source_fit_id": "fit_98603275432629b2c6cd91b9f52d84a41e4045500d6d37064f23ab1efa9faadf",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_7754131271fba89e1ee224e00bef2bc3a0700c536364853668089612fb77c9be",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_05",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 80,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-06-05T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-06-05T13:00:00+08:00",
+        "2024-09-03T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "beb1d6947e2b22ea1a71beb9573afc1c5f9bb0a9bcaae05dbae72df774a3f8fe",
+      "epoch_source_fit_id": "fit_db0ee267fed6f3bc76a96d1a1d7f463e4bb8fd92d3132717e57e5ce739c67af8",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_2a1bc011fcd52340f888085f56e25783003e4077fcb471c5863e91be9bb65ff3",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 81,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-09-03T13:00:00+08:00",
+        "2024-12-02T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "beb1d6947e2b22ea1a71beb9573afc1c5f9bb0a9bcaae05dbae72df774a3f8fe",
+      "epoch_source_fit_id": "fit_db0ee267fed6f3bc76a96d1a1d7f463e4bb8fd92d3132717e57e5ce739c67af8",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_b8aee8657b8fabddffc0c1862944d93aba50f7ca4cc1f4e8b7abd37ac8152225",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 82,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-09-03T13:00:00+08:00",
+        "2024-12-02T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "beb1d6947e2b22ea1a71beb9573afc1c5f9bb0a9bcaae05dbae72df774a3f8fe",
+      "epoch_source_fit_id": "fit_db0ee267fed6f3bc76a96d1a1d7f463e4bb8fd92d3132717e57e5ce739c67af8",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_c644e653ed6b71f54d3f0d20ad1fa713f2cbfd67f84dc7ca7b1404bddeb39d95",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 83,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-09-03T13:00:00+08:00",
+        "2024-12-02T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "1957c245cdef5e72242b0952ac99ab88832f3aaf8bce32507d5a78765bf81064",
+      "epoch_source_fit_id": "fit_8bd74dde7c89b394537d1b8b4969c177a69f43850708953d22779c46949ad084",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_9ca944a8941853f4d7a0f0e8a59b2c261d5893c54a3155bfc6b487005fd2dc04",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 84,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-09-03T13:00:00+08:00",
+        "2024-12-02T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "1957c245cdef5e72242b0952ac99ab88832f3aaf8bce32507d5a78765bf81064",
+      "epoch_source_fit_id": "fit_8bd74dde7c89b394537d1b8b4969c177a69f43850708953d22779c46949ad084",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_9d69af37f793dd269cb669322ca5429533f1679efda5c745cdf23a68708903f3",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 85,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-09-03T13:00:00+08:00",
+        "2024-12-02T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "1957c245cdef5e72242b0952ac99ab88832f3aaf8bce32507d5a78765bf81064",
+      "epoch_source_fit_id": "fit_8bd74dde7c89b394537d1b8b4969c177a69f43850708953d22779c46949ad084",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_78b69c2ffb57882d9be9c450cb573657c6bf0e3c2123025ce8bbc8792f54bf17",
+      "horizon_hours": 3,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 86,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-09-03T13:00:00+08:00",
+        "2024-12-02T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "08cdb1f70c08beccc213e016d804d28f5cedd3a2965475670fbbe555b0e2c005",
+      "epoch_source_fit_id": "fit_ed2d379390418b7481a513bae5ef7366628036c60f1c996f82554fe1458de41d",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_cdc8d15e7d77da2643559f795a1a0bdda961b882bef48ed79fe76b603c0e0631",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 87,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-09-03T13:00:00+08:00",
+        "2024-12-02T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "08cdb1f70c08beccc213e016d804d28f5cedd3a2965475670fbbe555b0e2c005",
+      "epoch_source_fit_id": "fit_ed2d379390418b7481a513bae5ef7366628036c60f1c996f82554fe1458de41d",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_22b74a1cfb0e23c6ea337d0b3eda6e4463636e6f361f6299c1a499979b50bccf",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260714,
+      "selection_allowed": false,
+      "sequence": 88,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-09-03T13:00:00+08:00",
+        "2024-12-02T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "08cdb1f70c08beccc213e016d804d28f5cedd3a2965475670fbbe555b0e2c005",
+      "epoch_source_fit_id": "fit_ed2d379390418b7481a513bae5ef7366628036c60f1c996f82554fe1458de41d",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_6e38f74dc7b5f7eca4e335d5a4bc8742b6552b7ae69b51f99c69321d2deb42f7",
+      "horizon_hours": 6,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_06",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": null,
+      "repeat_ordinal": 0,
+      "scientific_fit": true,
+      "seed": 20260715,
+      "selection_allowed": false,
+      "sequence": 89,
+      "stage": "outer_refit",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2024-09-03T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2024-09-03T13:00:00+08:00",
+        "2024-12-02T12:00:00+08:00"
+      ],
+      "validation_role": "outer_evaluation_deferred_until_family_lock"
+    },
+    {
+      "configuration_hash": "12a081f65a4c4cf47f518878d4c96d8b1c9699385c21a436ca853f7eb9b9910e",
+      "configuration_id": "tcn_01",
+      "data_split_identity": "dc50a7c20216dd7e2aaf1b8d8cb7333362331a4ad73bced0f13f7949de9696a5",
+      "epoch_source_fit_id": "fit_8cdfaaba44b84fadfd2bb66a62e30a4111c99dbed897a57d13457a7755d90659",
+      "execution_mode": "SCIENTIFIC_DEVELOPMENT_TCN",
+      "family": "TCN",
+      "fit_id": "fit_8d0b707dd92ad3da3e05aeebe1ec8b9e2ddc3d5d14d6963693df4e0c3ca8e88d",
+      "horizon_hours": 1,
+      "max_epochs": 30,
+      "outer_fold": "validation_fold_01",
+      "outer_score_access_allowed": false,
+      "repeat_of_fit_id": "fit_c463effaee1f16d759e04fa5f946e258344dd478705db723789f49ada298c771",
+      "repeat_ordinal": 1,
+      "scientific_fit": true,
+      "seed": 20260713,
+      "selection_allowed": false,
+      "sequence": 90,
+      "stage": "repeat",
+      "training_interval": [
+        "2017-01-01T00:00:00+08:00",
+        "2023-06-11T06:00:00+08:00"
+      ],
+      "validation_interval": [
+        "2023-06-11T13:00:00+08:00",
+        "2023-09-09T12:00:00+08:00"
+      ],
+      "validation_role": "prediction_reproducibility_only_no_outer_score"
+    }
+  ],
+  "maximum_fit_epochs": 2730,
+  "outer_scores_released": false,
+  "plan_id": "7ce43090c956332242e87503c1325cd75cb221f0155c8b5d15a294409686cbe0",
+  "protocol_hash": "45f64b34cb44425c35c2d69a485cca9f265edb01374ec120210e0893b3595e54",
+  "protocol_version": "phase5b_deep_temporal_v1_1_compute_amendment",
+  "schema_version": "phase5b_tcn_fit_plan_v1",
+  "stage_order": [
+    "epoch_selection",
+    "full_inner_refit",
+    "outer_refit",
+    "repeat"
+  ]
+}

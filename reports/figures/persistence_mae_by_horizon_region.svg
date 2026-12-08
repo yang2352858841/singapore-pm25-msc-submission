@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="560.0" y="28" text-anchor="middle" font-family="Arial" font-size="20" fill="#111">Persistence MAE By Horizon And Region (phase2_chronological_v2_horizon_purged)</text>
+<line x1="70" y1="350" x2="1100" y2="350" stroke="#222"/>
+<line x1="70" y1="55" x2="70" y2="350" stroke="#222"/>
+<rect x="82" y="203.93" width="60" height="146.07" fill="#2f7d8c"/>
+<text x="112.00" y="198.93" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">3.06</text>
+<text x="112.00" y="368" text-anchor="end" transform="rotate(-45 112.00,368)" font-family="Arial" font-size="10" fill="#111">1h-central</text>
+<rect x="150" y="191.91" width="60" height="158.09" fill="#2f7d8c"/>
+<text x="180.00" y="186.91" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">3.31</text>
+<text x="180.00" y="368" text-anchor="end" transform="rotate(-45 180.00,368)" font-family="Arial" font-size="10" fill="#111">1h-east</text>
+<rect x="218" y="215.28" width="60" height="134.72" fill="#2f7d8c"/>
+<text x="248.00" y="210.28" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">2.82</text>
+<text x="248.00" y="368" text-anchor="end" transform="rotate(-45 248.00,368)" font-family="Arial" font-size="10" fill="#111">1h-north</text>
+<rect x="286" y="191.49" width="60" height="158.51" fill="#2f7d8c"/>
+<text x="316.00" y="186.49" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">3.32</text>
+<text x="316.00" y="368" text-anchor="end" transform="rotate(-45 316.00,368)" font-family="Arial" font-size="10" fill="#111">1h-south</text>
+<rect x="354" y="227.09" width="60" height="122.91" fill="#2f7d8c"/>
+<text x="384.00" y="222.09" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">2.58</text>
+<text x="384.00" y="368" text-anchor="end" transform="rotate(-45 384.00,368)" font-family="Arial" font-size="10" fill="#111">1h-west</text>
+<rect x="422" y="115.01" width="60" height="234.99" fill="#2f7d8c"/>
+<text x="452.00" y="110.01" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">4.93</text>
+<text x="452.00" y="368" text-anchor="end" transform="rotate(-45 452.00,368)" font-family="Arial" font-size="10" fill="#111">3h-central</text>
+<rect x="490" y="124.22" width="60" height="225.78" fill="#2f7d8c"/>
+<text x="520.00" y="119.22" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">4.73</text>
+<text x="520.00" y="368" text-anchor="end" transform="rotate(-45 520.00,368)" font-family="Arial" font-size="10" fill="#111">3h-east</text>
+<rect x="558" y="159.81" width="60" height="190.19" fill="#2f7d8c"/>
+<text x="588.00" y="154.81" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">3.99</text>
+<text x="588.00" y="368" text-anchor="end" transform="rotate(-45 588.00,368)" font-family="Arial" font-size="10" fill="#111">3h-north</text>
+<rect x="626" y="142.07" width="60" height="207.93" fill="#2f7d8c"/>
+<text x="656.00" y="137.07" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">4.36</text>
+<text x="656.00" y="368" text-anchor="end" transform="rotate(-45 656.00,368)" font-family="Arial" font-size="10" fill="#111">3h-south</text>
+<rect x="694" y="156.82" width="60" height="193.18" fill="#2f7d8c"/>
+<text x="724.00" y="151.82" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">4.05</text>
+<text x="724.00" y="368" text-anchor="end" transform="rotate(-45 724.00,368)" font-family="Arial" font-size="10" fill="#111">3h-west</text>
+<rect x="762" y="55.00" width="60" height="295.00" fill="#2f7d8c"/>
+<text x="792.00" y="50.00" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">6.18</text>
+<text x="792.00" y="368" text-anchor="end" transform="rotate(-45 792.00,368)" font-family="Arial" font-size="10" fill="#111">6h-central</text>
+<rect x="830" y="87.51" width="60" height="262.49" fill="#2f7d8c"/>
+<text x="860.00" y="82.51" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">5.50</text>
+<text x="860.00" y="368" text-anchor="end" transform="rotate(-45 860.00,368)" font-family="Arial" font-size="10" fill="#111">6h-east</text>
+<rect x="898" y="131.60" width="60" height="218.40" fill="#2f7d8c"/>
+<text x="928.00" y="126.60" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">4.58</text>
+<text x="928.00" y="368" text-anchor="end" transform="rotate(-45 928.00,368)" font-family="Arial" font-size="10" fill="#111">6h-north</text>
+<rect x="966" y="121.54" width="60" height="228.46" fill="#2f7d8c"/>
+<text x="996.00" y="116.54" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">4.79</text>
+<text x="996.00" y="368" text-anchor="end" transform="rotate(-45 996.00,368)" font-family="Arial" font-size="10" fill="#111">6h-south</text>
+<rect x="1034" y="117.55" width="60" height="232.45" fill="#2f7d8c"/>
+<text x="1064.00" y="112.55" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">4.87</text>
+<text x="1064.00" y="368" text-anchor="end" transform="rotate(-45 1064.00,368)" font-family="Arial" font-size="10" fill="#111">6h-west</text>
+</svg>

@@ -1,0 +1,133 @@
+{
+  "bootstrap_correction_completed": true,
+  "bootstrap_correction_required": true,
+  "execution_timestamp": "2026-07-29T16:10:15.590216+08:00",
+  "fg_wind_remains_frozen": true,
+  "final_holdout_evaluated": false,
+  "final_holdout_loaded": false,
+  "frozen_scientific_verdict": "RESIDUAL UNCERTAINTY IS STRONGLY REGION- OR EVENT-DEPENDENT",
+  "git_commit_at_execution": "e5d1b52de6ff6309301b8827b4082f3fc4d8a599",
+  "later_phase_started": false,
+  "low_wind_diagnostic": "EXECUTED_FROM_FROZEN_ARTEFACTS",
+  "manifest_version": "phase4bc_output_manifest_v1",
+  "model_refitted": false,
+  "model_selection_performed": false,
+  "outputs": [
+    {
+      "file_size_bytes": 2662,
+      "path": "reports/tables/phase4bc_bootstrap_boundary_audit.csv",
+      "sha256": "c1b2c60fd459204d0751e0ff169807047947d51f0e4dea8d208833993660166a"
+    },
+    {
+      "file_size_bytes": 3695,
+      "path": "reports/tables/phase4bc_block_bootstrap_mae_delta.csv",
+      "sha256": "40e69b606035bf325a11cc69ad82e67ed14f60e95b43886879d1dcf10078963d"
+    },
+    {
+      "file_size_bytes": 1891,
+      "path": "reports/tables/phase4bc_fixed55_event_metrics.csv",
+      "sha256": "c72a3967446014e7adde1a4d486af21aafa209c094d343c43b34d12743d52cc7"
+    },
+    {
+      "file_size_bytes": 1322,
+      "path": "reports/tables/phase4bc_fixed55_pr_auc.csv",
+      "sha256": "b139050d4db047eedd474855f1fe5572bf23b2c25aa3b70b523badbde794c5d2"
+    },
+    {
+      "file_size_bytes": 508,
+      "path": "reports/tables/phase4bc_event_definition_inventory.csv",
+      "sha256": "6d1c8ea00fc09ad03b1851ff080ef3ea0f81b491bd3d978d6576c18bbb578271"
+    },
+    {
+      "file_size_bytes": 1182,
+      "path": "reports/tables/phase4bc_posthoc_tail_audit.csv",
+      "sha256": "4e7a9452c9e71ac4a84eb8f5c1c87612f3b38d4da339035b970a0525d5d7c6e4"
+    },
+    {
+      "file_size_bytes": 3075,
+      "path": "reports/tables/phase4bc_low_wind_diagnostic.csv",
+      "sha256": "fb5dacd87e455a1d918f37e792cba4406545d715af16ae51215cf45a792af6c8"
+    },
+    {
+      "file_size_bytes": 305,
+      "path": "reports/tables/phase4bc_rainfall_evaluation_diagnostic.csv",
+      "sha256": "f55a8489a376148d2f77e8423b1103863749bcba47344553b9bae97f07c1bba6"
+    },
+    {
+      "file_size_bytes": 9324,
+      "path": "reports/tables/phase4bc_temporal_drift_by_month.csv",
+      "sha256": "e654ba42029415b68fe7bb336104e0f71717b1177bf1ad29bde054d1996a4aa0"
+    },
+    {
+      "file_size_bytes": 4908,
+      "path": "reports/tables/phase4bc_temporal_drift_by_fold.csv",
+      "sha256": "13db818700b05c83e7fa545719a990bb745bfd23ea765328cccc7b2573d546e0"
+    },
+    {
+      "file_size_bytes": 457,
+      "path": "reports/tables/phase4bc_reproducibility.csv",
+      "sha256": "918db2ade81ff885f3493e7a40f2f636febf3c6f08664b890a67f893bed7c38f"
+    },
+    {
+      "file_size_bytes": 7858,
+      "path": "reports/phase4bc_credibility_and_alignment_patch.md",
+      "sha256": "ce7db86a7d09ab340450573515108849010d444cfdcc5890b4fc66980218707e"
+    },
+    {
+      "file_size_bytes": 289,
+      "path": "reports/phase4bc_patch_verdict.md",
+      "sha256": "dcc33b5b82171f73b74c78f32bbc51c4af5d061e13a219cba9f51096842d9950"
+    },
+    {
+      "file_size_bytes": 2118,
+      "path": "reports/phase4bc_errata_and_clarifications.md",
+      "sha256": "abea0100c7de96e4f7d87a51c742454bc5481cc69dd300be42b4bc6c380fa20d"
+    },
+    {
+      "file_size_bytes": 1082,
+      "path": "reports/phase4bc_leakage_scope_audit.md",
+      "sha256": "d3eef4649f6ea7363a91b87fc7181816271c7b233f87edb88beedd66344ac332"
+    },
+    {
+      "file_size_bytes": 26713,
+      "path": "experiments/manifests/phase4bc_input_manifest.json",
+      "sha256": "7f22978857cc86b5cff3e310796b63fdb5fe769e4628b08217b81ba78f86675d"
+    },
+    {
+      "file_size_bytes": 508,
+      "path": "experiments/manifests/phase4bc_package_freeze.txt",
+      "sha256": "4d2d37da3d006733ffba40eb4d335439574cdf784d1159a2413cc0094aab160a"
+    },
+    {
+      "file_size_bytes": 2928,
+      "path": "configs/phase4bc_credibility_patch.json",
+      "sha256": "fe537425eafc79f4e9edb9bae4ab8908e1cfa82ba8b41c570788be316930196d"
+    },
+    {
+      "file_size_bytes": 26554,
+      "path": "scripts/run_phase4bc_credibility_patch.py",
+      "sha256": "112a26b207624d0ac543726cc37fdb37df339f047a0c4004f152c8b077ed3712"
+    },
+    {
+      "file_size_bytes": 26766,
+      "path": "src/pm25_forecasting/evaluation/phase4bc_credibility_patch.py",
+      "sha256": "c3fe570e938f071d43b1a7b1a7cf0d7e0e98496a452174dbde9e017cc0d898eb"
+    },
+    {
+      "file_size_bytes": 12205,
+      "path": "tests/test_phase4bc_credibility_patch.py",
+      "sha256": "3f21b8704d58dfd5278d34477a409d4d15d3991cbe6f6be5de958fe783937979"
+    },
+    {
+      "file_size_bytes": 3396,
+      "path": "reports/tables/phase4bc_output_lineage.csv",
+      "sha256": "cc5d5b8e92d0998da7a015f57279d34f2b72f20e3208e6bca277e0c0db15ae00"
+    }
+  ],
+  "patch_verdict": "PHASE 4B BOOTSTRAP CORRECTION REQUIRED AND COMPLETED",
+  "phase4b_sources_unchanged": true,
+  "rainfall_diagnostic": "RAINFALL FAILURE-SLICE PATCH NOT EXECUTABLE FROM FROZEN ARTEFACTS",
+  "reproducibility_pass": true,
+  "shap_rerun": false,
+  "weather_2025_2026_acquired": false
+}

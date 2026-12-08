@@ -1,0 +1,429 @@
+{
+  "actual_coverage_decisions": [
+    {
+      "availability_percentage": 72.10386721423683,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 72.10386721423683,
+      "region": "north",
+      "variable": "air_temperature"
+    },
+    {
+      "availability_percentage": 93.85266940451746,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 72.10386721423683,
+      "region": "south",
+      "variable": "air_temperature"
+    },
+    {
+      "availability_percentage": 94.39310974218571,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 72.10386721423683,
+      "region": "east",
+      "variable": "air_temperature"
+    },
+    {
+      "availability_percentage": 94.33464522016884,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 72.10386721423683,
+      "region": "west",
+      "variable": "air_temperature"
+    },
+    {
+      "availability_percentage": 82.39219712525667,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 72.10386721423683,
+      "region": "central",
+      "variable": "air_temperature"
+    },
+    {
+      "availability_percentage": 67.2513118868355,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 67.2513118868355,
+      "region": "north",
+      "variable": "relative_humidity"
+    },
+    {
+      "availability_percentage": 92.75895505361625,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 67.2513118868355,
+      "region": "south",
+      "variable": "relative_humidity"
+    },
+    {
+      "availability_percentage": 93.91683778234086,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 67.2513118868355,
+      "region": "east",
+      "variable": "relative_humidity"
+    },
+    {
+      "availability_percentage": 93.73574036048369,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 67.2513118868355,
+      "region": "west",
+      "variable": "relative_humidity"
+    },
+    {
+      "availability_percentage": 77.74070271503535,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 67.2513118868355,
+      "region": "central",
+      "variable": "relative_humidity"
+    },
+    {
+      "availability_percentage": 70.45545288615104,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 70.45545288615104,
+      "region": "north",
+      "variable": "wind_speed"
+    },
+    {
+      "availability_percentage": 91.63957335158567,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 70.45545288615104,
+      "region": "south",
+      "variable": "wind_speed"
+    },
+    {
+      "availability_percentage": 93.06838923112024,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 70.45545288615104,
+      "region": "east",
+      "variable": "wind_speed"
+    },
+    {
+      "availability_percentage": 93.21526351813826,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 70.45545288615104,
+      "region": "west",
+      "variable": "wind_speed"
+    },
+    {
+      "availability_percentage": 80.26751083732603,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 70.45545288615104,
+      "region": "central",
+      "variable": "wind_speed"
+    },
+    {
+      "availability_percentage": 70.00770020533881,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 70.00770020533881,
+      "region": "north",
+      "variable": "wind_direction"
+    },
+    {
+      "availability_percentage": 91.1946725986767,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 70.00770020533881,
+      "region": "south",
+      "variable": "wind_direction"
+    },
+    {
+      "availability_percentage": 92.62348847821127,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 70.00770020533881,
+      "region": "east",
+      "variable": "wind_direction"
+    },
+    {
+      "availability_percentage": 92.77178872918093,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 70.00770020533881,
+      "region": "west",
+      "variable": "wind_direction"
+    },
+    {
+      "availability_percentage": 79.8197581565138,
+      "classification": "CONDITIONALLY ELIGIBLE WITH NAN AND EXPLICIT MISSINGNESS FLAGS",
+      "engineering_threshold_not_official_standard": true,
+      "included_in_fg_all_approved_weather": true,
+      "minimum_across_regions_percentage": 70.00770020533881,
+      "region": "central",
+      "variable": "wind_direction"
+    }
+  ],
+  "approved_outer_folds": [
+    "validation_fold_01",
+    "validation_fold_02",
+    "validation_fold_03",
+    "validation_fold_04",
+    "validation_fold_05",
+    "validation_fold_06"
+  ],
+  "common_period": {
+    "end": "2024-12-31T23:00:00+08:00",
+    "start": "2017-01-01T00:00:00+08:00"
+  },
+  "feature_groups": {
+    "FG0_PM25": {
+      "executable": true,
+      "row_hash_by_horizon": {
+        "1": "6042edaeca2b31bd2abb3d17abbf3270aeb302dc2ffed84e7924a91350d6ba49",
+        "3": "09ef7f07cadd957b31299ad341ed4b83fd9e836e5e5d57afc6ef0fb0ae7bb17f",
+        "6": "eb5e2036660053ecdf192868b4db7f2e435201def308c700592906a8bc4a35c6"
+      },
+      "weather_columns": []
+    },
+    "FG_ALL_APPROVED_WEATHER": {
+      "executable": true,
+      "row_hash_by_horizon": {
+        "1": "6042edaeca2b31bd2abb3d17abbf3270aeb302dc2ffed84e7924a91350d6ba49",
+        "3": "09ef7f07cadd957b31299ad341ed4b83fd9e836e5e5d57afc6ef0fb0ae7bb17f",
+        "6": "eb5e2036660053ecdf192868b4db7f2e435201def308c700592906a8bc4a35c6"
+      },
+      "weather_columns": [
+        "weather_air_temperature_latest_completed_hour_deg_c",
+        "weather_air_temperature_native_valid_reading_count",
+        "weather_air_temperature_valid_station_count",
+        "weather_air_temperature_missing_flag",
+        "weather_air_temperature_invalid_value_flag",
+        "weather_air_temperature_update_time_failure_flag",
+        "weather_air_temperature_duplicate_conflict_flag",
+        "weather_air_temperature_insufficient_station_count_flag",
+        "weather_relative_humidity_latest_completed_hour_pct",
+        "weather_relative_humidity_native_valid_reading_count",
+        "weather_relative_humidity_valid_station_count",
+        "weather_relative_humidity_missing_flag",
+        "weather_relative_humidity_invalid_value_flag",
+        "weather_relative_humidity_update_time_failure_flag",
+        "weather_relative_humidity_duplicate_conflict_flag",
+        "weather_relative_humidity_insufficient_station_count_flag",
+        "weather_wind_speed_latest_completed_hour_knots",
+        "weather_wind_speed_native_valid_reading_count",
+        "weather_wind_speed_valid_station_count",
+        "weather_wind_speed_missing_flag",
+        "weather_wind_speed_invalid_value_flag",
+        "weather_wind_speed_update_time_failure_flag",
+        "weather_wind_speed_duplicate_conflict_flag",
+        "weather_wind_speed_insufficient_station_count_flag",
+        "weather_wind_direction_latest_completed_hour_sin",
+        "weather_wind_direction_latest_completed_hour_cos",
+        "weather_wind_direction_latest_completed_hour_resultant_magnitude",
+        "weather_wind_direction_native_valid_reading_count",
+        "weather_wind_direction_valid_station_count",
+        "weather_wind_direction_missing_flag",
+        "weather_wind_direction_invalid_value_flag",
+        "weather_wind_direction_update_time_failure_flag",
+        "weather_wind_direction_duplicate_conflict_flag",
+        "weather_wind_direction_insufficient_station_count_flag"
+      ]
+    },
+    "FG_FLAGS_ONLY": {
+      "executable": true,
+      "row_hash_by_horizon": {
+        "1": "6042edaeca2b31bd2abb3d17abbf3270aeb302dc2ffed84e7924a91350d6ba49",
+        "3": "09ef7f07cadd957b31299ad341ed4b83fd9e836e5e5d57afc6ef0fb0ae7bb17f",
+        "6": "eb5e2036660053ecdf192868b4db7f2e435201def308c700592906a8bc4a35c6"
+      },
+      "weather_columns": [
+        "weather_air_temperature_native_valid_reading_count",
+        "weather_air_temperature_valid_station_count",
+        "weather_air_temperature_missing_flag",
+        "weather_air_temperature_invalid_value_flag",
+        "weather_air_temperature_update_time_failure_flag",
+        "weather_air_temperature_duplicate_conflict_flag",
+        "weather_air_temperature_insufficient_station_count_flag",
+        "weather_relative_humidity_native_valid_reading_count",
+        "weather_relative_humidity_valid_station_count",
+        "weather_relative_humidity_missing_flag",
+        "weather_relative_humidity_invalid_value_flag",
+        "weather_relative_humidity_update_time_failure_flag",
+        "weather_relative_humidity_duplicate_conflict_flag",
+        "weather_relative_humidity_insufficient_station_count_flag",
+        "weather_wind_speed_native_valid_reading_count",
+        "weather_wind_speed_valid_station_count",
+        "weather_wind_speed_missing_flag",
+        "weather_wind_speed_invalid_value_flag",
+        "weather_wind_speed_update_time_failure_flag",
+        "weather_wind_speed_duplicate_conflict_flag",
+        "weather_wind_speed_insufficient_station_count_flag",
+        "weather_wind_direction_native_valid_reading_count",
+        "weather_wind_direction_valid_station_count",
+        "weather_wind_direction_missing_flag",
+        "weather_wind_direction_invalid_value_flag",
+        "weather_wind_direction_update_time_failure_flag",
+        "weather_wind_direction_duplicate_conflict_flag",
+        "weather_wind_direction_insufficient_station_count_flag"
+      ]
+    },
+    "FG_RAIN_DOC_ONLY": {
+      "executable": false,
+      "row_hash_by_horizon": {},
+      "weather_columns": []
+    },
+    "FG_TEMP_HUMIDITY": {
+      "executable": true,
+      "row_hash_by_horizon": {
+        "1": "6042edaeca2b31bd2abb3d17abbf3270aeb302dc2ffed84e7924a91350d6ba49",
+        "3": "09ef7f07cadd957b31299ad341ed4b83fd9e836e5e5d57afc6ef0fb0ae7bb17f",
+        "6": "eb5e2036660053ecdf192868b4db7f2e435201def308c700592906a8bc4a35c6"
+      },
+      "weather_columns": [
+        "weather_air_temperature_latest_completed_hour_deg_c",
+        "weather_relative_humidity_latest_completed_hour_pct",
+        "weather_air_temperature_native_valid_reading_count",
+        "weather_air_temperature_valid_station_count",
+        "weather_air_temperature_missing_flag",
+        "weather_air_temperature_invalid_value_flag",
+        "weather_air_temperature_update_time_failure_flag",
+        "weather_air_temperature_duplicate_conflict_flag",
+        "weather_air_temperature_insufficient_station_count_flag",
+        "weather_relative_humidity_native_valid_reading_count",
+        "weather_relative_humidity_valid_station_count",
+        "weather_relative_humidity_missing_flag",
+        "weather_relative_humidity_invalid_value_flag",
+        "weather_relative_humidity_update_time_failure_flag",
+        "weather_relative_humidity_duplicate_conflict_flag",
+        "weather_relative_humidity_insufficient_station_count_flag"
+      ]
+    },
+    "FG_WIND": {
+      "executable": true,
+      "row_hash_by_horizon": {
+        "1": "6042edaeca2b31bd2abb3d17abbf3270aeb302dc2ffed84e7924a91350d6ba49",
+        "3": "09ef7f07cadd957b31299ad341ed4b83fd9e836e5e5d57afc6ef0fb0ae7bb17f",
+        "6": "eb5e2036660053ecdf192868b4db7f2e435201def308c700592906a8bc4a35c6"
+      },
+      "weather_columns": [
+        "weather_wind_speed_latest_completed_hour_knots",
+        "weather_wind_direction_latest_completed_hour_sin",
+        "weather_wind_direction_latest_completed_hour_cos",
+        "weather_wind_direction_latest_completed_hour_resultant_magnitude",
+        "weather_wind_speed_native_valid_reading_count",
+        "weather_wind_speed_valid_station_count",
+        "weather_wind_speed_missing_flag",
+        "weather_wind_speed_invalid_value_flag",
+        "weather_wind_speed_update_time_failure_flag",
+        "weather_wind_speed_duplicate_conflict_flag",
+        "weather_wind_speed_insufficient_station_count_flag",
+        "weather_wind_direction_native_valid_reading_count",
+        "weather_wind_direction_valid_station_count",
+        "weather_wind_direction_missing_flag",
+        "weather_wind_direction_invalid_value_flag",
+        "weather_wind_direction_update_time_failure_flag",
+        "weather_wind_direction_duplicate_conflict_flag",
+        "weather_wind_direction_insufficient_station_count_flag"
+      ]
+    }
+  },
+  "final_holdout_evaluated": false,
+  "final_holdout_values_requested": false,
+  "final_weather_holdout_evaluation_eligible": false,
+  "environment": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.13"
+  },
+  "git_commit_at_build": "1686c6534f181d5819cd3e67344f3aadffa14681",
+  "manifest_version": "phase3b1_weather_feature_manifest_v1",
+  "mapping": {
+    "identity_key": "station_id",
+    "mapping_is_official_membership": false,
+    "mapping_version": "phase3b1_frozen_nearest_centroid_v1",
+    "method": "fixed_nearest_official_pm25_region_label_centroid",
+    "s113_latest_coordinate_retrospective_use_allowed": false,
+    "station_names_are_aliases": true,
+    "use_row_level_historical_coordinates": true
+  },
+  "model_training_performed": false,
+  "output_hashes": {
+    "data/interim/weather/phase3b1_station_hour_lineage.csv": "c6bebdc03e2401ad22a96f6ae2faaf9d8591cfdc50862bb81cdb676ba13be6df",
+    "data/processed/weather/phase3b1_modelling_rows.csv": "9d12e529f3d3bf2e433dd57f51475bdc72ea1142e535dd391da319040c1d718f",
+    "data/processed/weather/phase3b1_pm25_reference_features.csv": "f5d2c79753d94b3e324040b5ea90cff327d9c50fde94cbbf93892233d8a33381",
+    "data/processed/weather/phase3b1_region_hour_weather.csv": "c7434b002d0fb566682c1eeac0b253c3c050da9517d9a8eb9519a65fa572b6bf",
+    "reports/tables/phase3b1_actual_coverage_decisions.csv": "eeb9c98f393f3ad1a236673e64eaaae6d4bd6f4a4c5ee0f52953ecdb6fd7d4b1",
+    "reports/tables/phase3b1_asof_duplicate_audit.csv": "22f5820e4cf80d4e9422d859000d1b0b47972b4e40851cf081acd5ecd4c34888",
+    "reports/tables/phase3b1_feature_group_spec.csv": "cb79df05a4d9460ff73ee45217d53114c4b58adedcba203f97261e5efb70bbfa",
+    "reports/tables/phase3b1_hour_boundary_audit.csv": "68ab8996ca9017aea8849dd24f2be39553f6e87139be36d5f14574ea91a47854",
+    "reports/tables/phase3b1_issue_time_coverage.csv": "e4bbe31aa2f4ef46a269824ec5439aefacbd8ef9a8d71d9e7b018aa86d5bb734",
+    "reports/tables/phase3b1_mapping_sensitivity_design.csv": "63f18f2370483dec02597f6dbb74010259c62ff2a8c78df844278468ed99ce3f",
+    "reports/tables/phase3b1_naming_migration.csv": "935c59762e734f0bc7eeb9d5c8e01b42902903aed25a1a01407de0bc9906fa6c",
+    "reports/tables/phase3b1_nested_split_design.csv": "3ca6c9dcb650c323e7f1c680030b83a305ae64b214f7de4d20b57b2f807e9f98",
+    "reports/tables/phase3b1_pm25_reference_spec.csv": "78ab6d304b16493bc3666482da708f70fd000a09efc9d476cd5942a734dcea6a",
+    "reports/tables/phase3b1_rainfall_evaluation_only_decision.csv": "5efa77b0ad6f1d6d80573a8ad54b0e3818c88e32ae5b4e9eb4124915ca62eec9",
+    "reports/tables/phase3b1_weather_feature_inventory.csv": "c9d5ec1292a47159c56d397013bf1ea828bc58160496585ff8c3d53dd11c01f3",
+    "reports/tables/phase3b1_weather_lineage_audit.csv": "ea9620c54ac3812556391870bc5d42f7ab245d44c07508fee5d0e0975654db49"
+  },
+  "pm25_reference": {
+    "calendar_encoding": "cyclical",
+    "feature_count": 96,
+    "feature_group_id": "FG0_PM25",
+    "masking_rule": "source-region-named cross-region lag columns are NaN when source_region equals row region",
+    "missing_target_rule": "exclude missing targets only; weather missingness never changes target rows",
+    "pm25_reference_feature_manifest_hash": "9fba69ac579fd1d88ccff18783376444a723b0ccf34991a148958bcda47f74b4",
+    "scenario_b_definition": "issue_time=t; newest PM2.5 observation=y(t-1); target_time=t+h",
+    "source_feature_group": "D",
+    "source_phase": "Phase 3.1 Scenario B",
+    "target_definition": "same-region direct target y(t+h) for h in {1,3,6}",
+    "timing_rule": "all PM2.5 observation features are available no later than issue_time-1h; shifted rolling windows end at issue_time-1h"
+  },
+  "pm25_reference_output_sha256": "f5d2c79753d94b3e324040b5ea90cff327d9c50fde94cbbf93892233d8a33381",
+  "raw_pm25_sha256": "463bc213c94f0775358a202240f6f0d89aed1f83c9744611a068a8bc7fbe2a69",
+  "raw_weather_archives_committed": false,
+  "two_build_reproducibility": {
+    "canonical_outputs_checked": 4,
+    "all_byte_identical": true,
+    "run_1_feature_calculation_completed": true,
+    "run_1_reporting_summary_failed_after_outputs": true,
+    "run_2_completed_end_to_end": true
+  },
+  "quality_checks": {
+    "pytest": "108 passed",
+    "unittest": "108 passed",
+    "ruff": "passed",
+    "python_compilation": "passed",
+    "pip_check": "passed_no_broken_requirements",
+    "git_diff_check": "passed"
+  },
+  "weather_timing": {
+    "hour_interval": "[H,H+1)",
+    "hour_label": "left-labelled H",
+    "latest_completed_hour_offset_from_issue_hours": 3,
+    "latest_feature_hour_rule": "weather_hour_end <= issue_time - 2 hours",
+    "native_observation_rule": "observation_time <= issue_time - 2 hours",
+    "native_timestamp_rule": "floor to H",
+    "rule_id": "LATENCY_T_MINUS_2",
+    "timezone": "Asia/Singapore",
+    "update_rule": "nonnegative reading_update_timestamp <= issue_time"
+  }
+}

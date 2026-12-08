@@ -1,0 +1,28 @@
+{
+  "MKL_NUM_THREADS": "not_set",
+  "OMP_NUM_THREADS": "not_set",
+  "created_before_first_phase4_fit": true,
+  "execution_timestamp": "2026-07-29T15:06:09.199929+08:00",
+  "git_commit_at_execution": "fd1650e0b46cfd4479d647e1712ffd918bf2e515",
+  "initial_execution_timestamp": "2026-07-29T14:44:14.121630+08:00",
+  "manifest_version": "phase4_shap_environment_manifest_v1",
+  "n_jobs": 1,
+  "operating_system": "Windows-11-10.0.26200-SP0",
+  "package_inventory_path": "experiments/manifests/phase4_shap_package_freeze.txt",
+  "package_inventory_sha256": "1ea4028acc5b42fe6d043a76ef9a3b63c306746cac70e6b5d6f2680a54ef0690",
+  "packages": {
+    "matplotlib": "3.10.7",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.0",
+    "shap": "0.52.0",
+    "xgboost": "3.1.2"
+  },
+  "platform_architecture": "AMD64",
+  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "python_implementation": "CPython",
+  "python_version": "3.12.13",
+  "random_seed": 20260713,
+  "tree_method": "hist"
+}

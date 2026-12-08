@@ -1,0 +1,76 @@
+{
+  "config_version": "phase4bc_credibility_patch_v1",
+  "frozen_invariants": {
+    "prediction_rows": 194400,
+    "ordered_prediction_population_hash": "a1ab5d2f0e3ed63aac58501ab078c52de6a607d882884b9a57176f5763f79f18",
+    "horizons_hours": [1, 3, 6],
+    "outer_folds": [
+      "validation_fold_01",
+      "validation_fold_02",
+      "validation_fold_03",
+      "validation_fold_04",
+      "validation_fold_05",
+      "validation_fold_06"
+    ],
+    "regions": ["north", "south", "east", "west", "central"],
+    "feature_groups": ["FG0_PM25", "FG_WIND"],
+    "frozen_candidate": "FG_WIND",
+    "scenario": "B",
+    "weather_timing_rule": "LATENCY_T_MINUS_2",
+    "raw_pm25_sha256": "463bc213c94f0775358a202240f6f0d89aed1f83c9744611a068a8bc7fbe2a69"
+  },
+  "scope": {
+    "final_holdout_access_allowed": false,
+    "weather_2025_2026_acquisition_allowed": false,
+    "model_refitting_allowed": false,
+    "parameter_selection_allowed": false,
+    "feature_changes_allowed": false,
+    "shap_recalculation_allowed": false,
+    "rainfall_rebuild_allowed": false,
+    "begin_next_phase": false
+  },
+  "bootstrap": {
+    "repetitions": 1000,
+    "block_lengths_hours": [24, 168],
+    "random_seed": 20260729,
+    "confidence_percentiles": [0.025, 0.975]
+  },
+  "events": {
+    "fixed_threshold_ugm3": 55.0,
+    "comparison_operator": ">",
+    "fixed_label": "FIXED_55_UGM3_EVENT",
+    "training_relative_labels": {
+      "q90": "TRAINING_RELATIVE_P90_EVENT",
+      "q95": "TRAINING_RELATIVE_P95_EVENT"
+    },
+    "threshold_optimization_allowed": false,
+    "pr_auc_score": "continuous_predicted_pm25_ugm3"
+  },
+  "empirical_band": {
+    "run_id": "run_1",
+    "method": "HORIZON_SYMMETRIC",
+    "nominal_coverage": 0.9
+  },
+  "wind_diagnostic": {
+    "source_config": "configs/phase4_shap_stability.json",
+    "speed_bins_knots": [0.0, 2.0, 4.0, 6.0, 8.0, 12.0, 30.0],
+    "missing_rows_separate": true
+  },
+  "inputs": {
+    "phase4b_config": "configs/phase4b_failure_uncertainty.json",
+    "phase4b_input_manifest": "experiments/manifests/phase4b_input_manifest.json",
+    "phase4b_calibration_manifest": "experiments/manifests/phase4b_calibration_manifest.json",
+    "phase4b_output_manifest": "experiments/manifests/phase4b_output_manifest.json",
+    "phase4b_prediction_population": "experiments/uncertainty/phase4b/validated_prediction_population.csv",
+    "phase4b_bootstrap_table": "reports/tables/phase4b_block_bootstrap_mae_delta.csv",
+    "phase4b_event_table": "reports/tables/phase4b_high_pollution_event_metrics.csv",
+    "phase4b_interval_quantiles": "reports/tables/phase4b_interval_quantiles.csv",
+    "phase4b_target_thresholds": "reports/tables/phase4b_target_stratum_thresholds.csv",
+    "raw_pm25_path": "data/raw/pm25/20260710T175440+0800/Historical1hrPM2.5.csv"
+  },
+  "artifacts": {
+    "directory": "experiments/credibility/phase4bc",
+    "atomic_write": true,
+    "preserve_phase4b_outputs": true
+  }
+}

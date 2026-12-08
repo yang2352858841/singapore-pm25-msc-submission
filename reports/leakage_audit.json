@@ -1,0 +1,216 @@
+{
+  "checked_rows": 259200,
+  "features_available_at_issue_all_rows": true,
+  "future_feature_violation_count": 0,
+  "max_feature_source_minus_issue_hours": 0.0,
+  "max_horizon_hours": 6,
+  "prediction_issue_rows_in_holdout": 0,
+  "prediction_target_rows_in_holdout": 0,
+  "rolling_window_hours": 24,
+  "rules": [
+    "Persistence uses same-region PM2.5 at issue_time.",
+    "Previous-day same-hour uses target_time minus 24 hours, which is before issue_time for configured horizons.",
+    "Shifted rolling median uses only observations up to issue_time.",
+    "Final holdout is present in the split manifest but not evaluated in Phase 2."
+  ],
+  "sealed_holdout_start": "2025-05-31T19:00:00+08:00",
+  "split_version": "phase2_chronological_v2_horizon_purged",
+  "status": "pass",
+  "target_after_issue_all_rows": true,
+  "target_alignment_violation_count": 0,
+  "training_target_availability_all_rows": true,
+  "training_target_availability_checks": [
+    {
+      "horizon_hours": 1,
+      "max_training_issue_time": "2023-06-11T06:00:00+08:00",
+      "max_training_target_time": "2023-06-11T07:00:00+08:00",
+      "min_validation_issue_time": "2023-06-11T13:00:00+08:00",
+      "split_id": "validation_fold_01",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 3,
+      "max_training_issue_time": "2023-06-11T06:00:00+08:00",
+      "max_training_target_time": "2023-06-11T09:00:00+08:00",
+      "min_validation_issue_time": "2023-06-11T13:00:00+08:00",
+      "split_id": "validation_fold_01",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 6,
+      "max_training_issue_time": "2023-06-11T06:00:00+08:00",
+      "max_training_target_time": "2023-06-11T12:00:00+08:00",
+      "min_validation_issue_time": "2023-06-11T13:00:00+08:00",
+      "split_id": "validation_fold_01",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 1,
+      "max_training_issue_time": "2023-09-09T06:00:00+08:00",
+      "max_training_target_time": "2023-09-09T07:00:00+08:00",
+      "min_validation_issue_time": "2023-09-09T13:00:00+08:00",
+      "split_id": "validation_fold_02",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 3,
+      "max_training_issue_time": "2023-09-09T06:00:00+08:00",
+      "max_training_target_time": "2023-09-09T09:00:00+08:00",
+      "min_validation_issue_time": "2023-09-09T13:00:00+08:00",
+      "split_id": "validation_fold_02",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 6,
+      "max_training_issue_time": "2023-09-09T06:00:00+08:00",
+      "max_training_target_time": "2023-09-09T12:00:00+08:00",
+      "min_validation_issue_time": "2023-09-09T13:00:00+08:00",
+      "split_id": "validation_fold_02",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 1,
+      "max_training_issue_time": "2023-12-08T06:00:00+08:00",
+      "max_training_target_time": "2023-12-08T07:00:00+08:00",
+      "min_validation_issue_time": "2023-12-08T13:00:00+08:00",
+      "split_id": "validation_fold_03",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 3,
+      "max_training_issue_time": "2023-12-08T06:00:00+08:00",
+      "max_training_target_time": "2023-12-08T09:00:00+08:00",
+      "min_validation_issue_time": "2023-12-08T13:00:00+08:00",
+      "split_id": "validation_fold_03",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 6,
+      "max_training_issue_time": "2023-12-08T06:00:00+08:00",
+      "max_training_target_time": "2023-12-08T12:00:00+08:00",
+      "min_validation_issue_time": "2023-12-08T13:00:00+08:00",
+      "split_id": "validation_fold_03",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 1,
+      "max_training_issue_time": "2024-03-07T06:00:00+08:00",
+      "max_training_target_time": "2024-03-07T07:00:00+08:00",
+      "min_validation_issue_time": "2024-03-07T13:00:00+08:00",
+      "split_id": "validation_fold_04",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 3,
+      "max_training_issue_time": "2024-03-07T06:00:00+08:00",
+      "max_training_target_time": "2024-03-07T09:00:00+08:00",
+      "min_validation_issue_time": "2024-03-07T13:00:00+08:00",
+      "split_id": "validation_fold_04",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 6,
+      "max_training_issue_time": "2024-03-07T06:00:00+08:00",
+      "max_training_target_time": "2024-03-07T12:00:00+08:00",
+      "min_validation_issue_time": "2024-03-07T13:00:00+08:00",
+      "split_id": "validation_fold_04",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 1,
+      "max_training_issue_time": "2024-06-05T06:00:00+08:00",
+      "max_training_target_time": "2024-06-05T07:00:00+08:00",
+      "min_validation_issue_time": "2024-06-05T13:00:00+08:00",
+      "split_id": "validation_fold_05",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 3,
+      "max_training_issue_time": "2024-06-05T06:00:00+08:00",
+      "max_training_target_time": "2024-06-05T09:00:00+08:00",
+      "min_validation_issue_time": "2024-06-05T13:00:00+08:00",
+      "split_id": "validation_fold_05",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 6,
+      "max_training_issue_time": "2024-06-05T06:00:00+08:00",
+      "max_training_target_time": "2024-06-05T12:00:00+08:00",
+      "min_validation_issue_time": "2024-06-05T13:00:00+08:00",
+      "split_id": "validation_fold_05",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 1,
+      "max_training_issue_time": "2024-09-03T06:00:00+08:00",
+      "max_training_target_time": "2024-09-03T07:00:00+08:00",
+      "min_validation_issue_time": "2024-09-03T13:00:00+08:00",
+      "split_id": "validation_fold_06",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 3,
+      "max_training_issue_time": "2024-09-03T06:00:00+08:00",
+      "max_training_target_time": "2024-09-03T09:00:00+08:00",
+      "min_validation_issue_time": "2024-09-03T13:00:00+08:00",
+      "split_id": "validation_fold_06",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 6,
+      "max_training_issue_time": "2024-09-03T06:00:00+08:00",
+      "max_training_target_time": "2024-09-03T12:00:00+08:00",
+      "min_validation_issue_time": "2024-09-03T13:00:00+08:00",
+      "split_id": "validation_fold_06",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 1,
+      "max_training_issue_time": "2024-12-02T06:00:00+08:00",
+      "max_training_target_time": "2024-12-02T07:00:00+08:00",
+      "min_validation_issue_time": "2024-12-02T13:00:00+08:00",
+      "split_id": "validation_fold_07",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 3,
+      "max_training_issue_time": "2024-12-02T06:00:00+08:00",
+      "max_training_target_time": "2024-12-02T09:00:00+08:00",
+      "min_validation_issue_time": "2024-12-02T13:00:00+08:00",
+      "split_id": "validation_fold_07",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 6,
+      "max_training_issue_time": "2024-12-02T06:00:00+08:00",
+      "max_training_target_time": "2024-12-02T12:00:00+08:00",
+      "min_validation_issue_time": "2024-12-02T13:00:00+08:00",
+      "split_id": "validation_fold_07",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 1,
+      "max_training_issue_time": "2025-03-02T06:00:00+08:00",
+      "max_training_target_time": "2025-03-02T07:00:00+08:00",
+      "min_validation_issue_time": "2025-03-02T13:00:00+08:00",
+      "split_id": "validation_fold_08",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 3,
+      "max_training_issue_time": "2025-03-02T06:00:00+08:00",
+      "max_training_target_time": "2025-03-02T09:00:00+08:00",
+      "min_validation_issue_time": "2025-03-02T13:00:00+08:00",
+      "split_id": "validation_fold_08",
+      "strictly_before_validation_issue": true
+    },
+    {
+      "horizon_hours": 6,
+      "max_training_issue_time": "2025-03-02T06:00:00+08:00",
+      "max_training_target_time": "2025-03-02T12:00:00+08:00",
+      "min_validation_issue_time": "2025-03-02T13:00:00+08:00",
+      "split_id": "validation_fold_08",
+      "strictly_before_validation_issue": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+id,family,width,layers,encoder_dropout,head_dropout,learning_rate,lookback_hours,batch_size,max_epochs,search_seed,inner_fits_per_fold_horizon,outer_seeds,candidate_grid,family_max_fits_including_repeat,overall_max_fits,status
+tcn_01,TCN,32,6,0.1,0.1,0.001,168,256,60,20260713,2,20260713;20260714;20260715,explicit_list_not_cartesian,163,326,PROTOCOL_ONLY_NOT_EXECUTED
+tcn_02,TCN,64,6,0.1,0.1,0.001,168,256,60,20260713,2,20260713;20260714;20260715,explicit_list_not_cartesian,163,326,PROTOCOL_ONLY_NOT_EXECUTED
+tcn_03,TCN,64,6,0.2,0.2,0.0003,168,256,60,20260713,2,20260713;20260714;20260715,explicit_list_not_cartesian,163,326,PROTOCOL_ONLY_NOT_EXECUTED
+gru_01,GRU,64,1,0,0.1,0.001,168,256,60,20260713,2,20260713;20260714;20260715,explicit_list_not_cartesian,163,326,PROTOCOL_ONLY_NOT_EXECUTED
+gru_02,GRU,128,1,0,0.1,0.001,168,256,60,20260713,2,20260713;20260714;20260715,explicit_list_not_cartesian,163,326,PROTOCOL_ONLY_NOT_EXECUTED
+gru_03,GRU,128,2,0.2,0.2,0.0003,168,256,60,20260713,2,20260713;20260714;20260715,explicit_list_not_cartesian,163,326,PROTOCOL_ONLY_NOT_EXECUTED

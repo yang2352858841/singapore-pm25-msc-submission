@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+<rect width="100%" height="100%" fill="white"/>
+<text x="480.0" y="28" text-anchor="middle" font-family="Arial" font-size="20" fill="#111">Missing PM2.5 Values By Region</text>
+<line x1="70" y1="350" x2="940" y2="350" stroke="#222"/>
+<line x1="70" y1="55" x2="70" y2="350" stroke="#222"/>
+<rect x="82" y="55.00" width="165" height="295.00" fill="#2f7d8c"/>
+<text x="164.50" y="50.00" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">6.00</text>
+<text x="164.50" y="368" text-anchor="end" transform="rotate(-45 164.50,368)" font-family="Arial" font-size="10" fill="#111">north</text>
+<rect x="255" y="55.00" width="165" height="295.00" fill="#2f7d8c"/>
+<text x="337.50" y="50.00" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">6.00</text>
+<text x="337.50" y="368" text-anchor="end" transform="rotate(-45 337.50,368)" font-family="Arial" font-size="10" fill="#111">south</text>
+<rect x="428" y="55.00" width="165" height="295.00" fill="#2f7d8c"/>
+<text x="510.50" y="50.00" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">6.00</text>
+<text x="510.50" y="368" text-anchor="end" transform="rotate(-45 510.50,368)" font-family="Arial" font-size="10" fill="#111">east</text>
+<rect x="601" y="55.00" width="165" height="295.00" fill="#2f7d8c"/>
+<text x="683.50" y="50.00" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">6.00</text>
+<text x="683.50" y="368" text-anchor="end" transform="rotate(-45 683.50,368)" font-family="Arial" font-size="10" fill="#111">west</text>
+<rect x="774" y="55.00" width="165" height="295.00" fill="#2f7d8c"/>
+<text x="856.50" y="50.00" text-anchor="middle" font-family="Arial" font-size="10" fill="#111">6.00</text>
+<text x="856.50" y="368" text-anchor="end" transform="rotate(-45 856.50,368)" font-family="Arial" font-size="10" fill="#111">central</text>
+</svg>

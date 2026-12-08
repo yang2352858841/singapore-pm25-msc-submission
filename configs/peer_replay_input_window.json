@@ -1,0 +1,12 @@
+{
+  "schema_version": "peer_demo_input_window_v1",
+  "purpose": "Input-file bounds only; not a replacement scientific split manifest",
+  "split_version": "phase2_chronological_v2_horizon_purged",
+  "data_start": "2024-10-08T14:00:00+08:00",
+  "final_holdout": {
+    "start": "2025-05-31T19:00:00+08:00"
+  },
+  "replay_issue_time": "2024-10-15T14:00:00+08:00",
+  "input_rows": 168,
+  "scientific_split_changed": false
+}

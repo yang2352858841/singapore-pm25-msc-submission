@@ -1,0 +1,25 @@
+{
+  "access_date": "2026-07-13",
+  "agency": "National Environment Agency",
+  "coverage": "April 2014 to May 2026",
+  "dataset_id": "d_6c0d5fc34838b12472475fdb73c0af29",
+  "dataset_name": "Historical 1-hr PM2.5",
+  "difference_from_pre_ingestion_metadata": null,
+  "file_name": "Historical1hrPM2.5.csv",
+  "format": "CSV",
+  "last_updated": "2026-06-15",
+  "licence": "Singapore Open Data Licence",
+  "official_source_url": "https://data.gov.sg/datasets/d_6c0d5fc34838b12472475fdb73c0af29/view",
+  "reported_rows": "106.7K",
+  "reported_size": "3 MB",
+  "schema": [
+    "1hr_pm25",
+    "north",
+    "south",
+    "east",
+    "west",
+    "central"
+  ],
+  "status": "matched",
+  "unit": "µg/m3"
+}

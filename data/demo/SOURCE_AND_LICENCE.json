@@ -1,0 +1,59 @@
+{
+  "source": "Official data.gov.sg / NEA PM2.5 real-time API historical date queries",
+  "source_id": "data_gov_sg_nea_pm25_v2",
+  "endpoint": "https://api-open.data.gov.sg/v2/real-time/api/pm25",
+  "accessed_at_sgt": "2026-10-28T16:55:37+08:00",
+  "licence": "Singapore Open Data Licence v1.0",
+  "licence_url": "https://data.gov.sg/open-data-licence",
+  "window_start_sgt": "2024-10-08T14:00:00+08:00",
+  "window_end_exclusive_sgt": "2024-10-15T14:00:00+08:00",
+  "row_count": 168,
+  "regions": [
+    "north",
+    "south",
+    "east",
+    "west",
+    "central"
+  ],
+  "unit": "ug/m3",
+  "purpose": "Fixed development-period replay input only; not a training or scoring dataset",
+  "issue_time": "2024-10-15T14:00:00+08:00",
+  "target_truth_included": false,
+  "research_dataset_opened": false,
+  "protected_final_holdout_rows_included": false,
+  "requests": [
+    {
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2024-10-08",
+      "response_sha256": "5981cdaa73e2cb914786b8104c755bb67fc755282ee2e3171086102d4ead217e"
+    },
+    {
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2024-10-09",
+      "response_sha256": "72496b7af8352bc486ac9a546f568b4d49c524d79a828a049e25e605699de2f5"
+    },
+    {
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2024-10-10",
+      "response_sha256": "ada7a569ca59b34ec6260bf1ff0fe6779e94e1b7e5ae41cc13d586b6ca23ee87"
+    },
+    {
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2024-10-11",
+      "response_sha256": "7643f6e68ae1fd69c184b8682f3db17c88e54b8c8001759a1462e0900014a818"
+    },
+    {
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2024-10-12",
+      "response_sha256": "7702101ad28bd691b1439cebae93beaa6d47ac3edec682634e974ef1462a7e35"
+    },
+    {
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2024-10-13",
+      "response_sha256": "cd0dd27bc5a0b55ad6af5a5fa8cfe1eab0892c9efe94e243edd1db1d76649e49"
+    },
+    {
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2024-10-14",
+      "response_sha256": "38d9852adde9e2d8276fc8e8b01575527df8c890ed924ed3cec06db234b1a198"
+    },
+    {
+      "url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2024-10-15",
+      "response_sha256": "c4ffbfce024652ee23f3382f49669877e15879a65cdf0f85f58425ff04763acb"
+    }
+  ],
+  "csv_sha256": "e09895eb0c68e896075fa6c5c10765bd2fed32c6bd8c3d70a6167551ce9df3ae"
+}

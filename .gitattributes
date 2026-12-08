@@ -1,0 +1,20 @@
+# Preserve the released bytes used by the replay and runtime checksum contracts.
+configs/phase3_xgboost.json text eol=lf
+reports/tables/phase3b1_pm25_reference_spec.csv text eol=lf
+models/deployment/fg0_pm25_deployment_refit_v1/manifest.json text eol=lf
+models/strict_replay/fg0_validation_fold_06/manifest.json -text whitespace=cr-at-eol
+models/deployment/wind_momentum_replay_fold06_v1/manifest.json -text whitespace=cr-at-eol
+models/deployment/wind_momentum_replay_fold06_v1/replay_inputs.csv text eol=lf
+research_extensions/wind_momentum/wind_momentum_proxy.py text eol=lf
+research_extensions/wind_momentum/SUMMARY_RESULTS.csv -text whitespace=cr-at-eol
+data/demo/pm25_peer_replay_168h.csv text eol=lf
+assets/console.css text eol=lf whitespace=-blank-at-eof
+docs/P001_AUDIT_DISCLOSURE_EXISTING.txt -text whitespace=cr-at-eol,-blank-at-eol
+scripts/windows_launcher/README_ZH.md whitespace=-blank-at-eol
+configs/wind_replay_pairing_v1.json -text whitespace=cr-at-eol
+data/demo/SOURCE_AND_LICENCE.json text eol=lf
+
+START_PM25.sh text eol=lf
+uv.lock text eol=lf
+.python-version text eol=lf
+.streamlit/config.toml text eol=lf

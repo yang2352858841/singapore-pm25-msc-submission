@@ -1,0 +1,156 @@
+{
+  "active_split_version": "phase2_chronological_v2_horizon_purged",
+  "approved_folds": [
+    "validation_fold_01",
+    "validation_fold_02",
+    "validation_fold_03",
+    "validation_fold_04",
+    "validation_fold_05",
+    "validation_fold_06"
+  ],
+  "archive_integrity": {
+    "all_checks_pass": true,
+    "catalogue_size_matches": 0,
+    "catalogue_size_semantics": "unresolved_and_unsuitable_for_byte_level_acceptance",
+    "files": 40,
+    "independent_sha256_and_record_count_recomputed": true,
+    "records": 274052576
+  },
+  "common_period": {
+    "end": "2024-12-31T23:00:00+08:00",
+    "start": "2017-01-01T00:00:00+08:00"
+  },
+  "created_at_sgt": "2026-07-20T15:51:18+08:00",
+  "final_pm25_holdout_evaluated": false,
+  "final_pm25_holdout_values_requested": false,
+  "final_weather_features_generated": false,
+  "final_weather_holdout_evaluation_blocked": true,
+  "manifest_version": "phase3_3a_repeated_weather_gate_v1",
+  "official_web_verification": {
+    "checked_on": "2026-07-20",
+    "finding": "historical collections still end in 2024; realtime datasets expose 2025-2026 date-query coverage",
+    "historical_collection_urls": [
+      "https://data.gov.sg/collections/2246/view",
+      "https://data.gov.sg/collections/2278/view",
+      "https://data.gov.sg/collections/2279/view",
+      "https://data.gov.sg/collections/2280/view",
+      "https://data.gov.sg/collections/2281/view"
+    ],
+    "realtime_rate_limit_url": "https://guide.data.gov.sg/developer-guide/api-overview/api-rate-limits"
+  },
+  "outputs": {
+    "reports/tables/weather_2025_2026_route_plan.csv": "3bd3d6e3e921c0a830ecb6cfaa5e34a005fadc91fa684542b75a374089bde16a",
+    "reports/tables/weather_duplicate_resolution.csv": "e6b9727f43800b25748da7c375064fc88dc6de8f19892485612f44747617f8a3",
+    "reports/tables/weather_hourly_aggregation_spec.csv": "96488e6aaad9d27eeb6042e3109e4e4b3fa5db0a38149f33ea22e4fecb9a9030",
+    "reports/tables/weather_invalid_humidity_audit.csv": "444b9ec42b16de8fa53fd41ea9cba343b865c2f885886138593a7f7762f50147",
+    "reports/tables/weather_mapping_coverage_sensitivity.csv": "21e8fe1121ebd67538357f40b5aedf1a83d4bcee33311a86b84fb3f809757e78",
+    "reports/tables/weather_mapping_reason_codes.csv": "ed5e77590b6ecb138ea0b2dee6764a6a637c6b821fae6300708954c2cd273ee7",
+    "reports/tables/weather_negative_update_delay_audit.csv": "2d7f12b3104b230ded7a48fda106c4fbe175c17a30bc9a0dd1eb557816f47ebe",
+    "reports/tables/weather_phase3b_experiment_design.csv": "31ade8f1e085243061adf20f025f93a93a0a0bd82a3a6f1a0a818858580de958",
+    "reports/tables/weather_region_hour_coverage.csv": "ae69b046aa6a7d9ddf9a00825268015b53d2ca2fb305d7ac7e1a1e97af3ff0fc",
+    "reports/tables/weather_variable_final_gate_decisions.csv": "3256fe9e6c5aca56a2bb04a9c00dbeff4fcc13fdde2638d35d6b54f3f4c19f95",
+    "reports/weather_repeated_gate_decision.md": "2ec7eff8cf407ceec01243f20bca1821860b9e36459a816df3503321efc40b12",
+    "reports/weather_repeated_gate_review.md": "9ace3702284cc4ac939d4ccc1475cb478cbc5ee23b6642be673af021455f0cc0"
+  },
+  "overall_verdict": "CONDITIONAL GO FOR SELECTED WEATHER FEATURES",
+  "partial_download_count": 0,
+  "phase3_3b_feature_engineering_approved": true,
+  "primary_pm25_scenario": "scenario_b_one_hour_observation_latency",
+  "primary_weather_scenario": "W2",
+  "qc_reconciliation": {
+    "conflicting_duplicate_extra_rows": 186,
+    "invalid_humidity_records": 70380,
+    "negative_update_delay_records": 4082
+  },
+  "quality_checks": {
+    "git_diff_check": "passed",
+    "pip_check": "passed_no_broken_requirements",
+    "python_compilation": "passed",
+    "pytest": "80_passed",
+    "ruff": "passed",
+    "unittest": "80_passed"
+  },
+  "raw_pm25_sha256_after": "463bc213c94f0775358a202240f6f0d89aed1f83c9744611a068a8bc7fbe2a69",
+  "raw_pm25_sha256_before": "463bc213c94f0775358a202240f6f0d89aed1f83c9744611a068a8bc7fbe2a69",
+  "raw_weather_tracked_by_git": false,
+  "shap_run": false,
+  "streamlit_built": false,
+  "variable_decisions": [
+    {
+      "all_station_mapping_coverage_pass": false,
+      "approved_date_period": "2017-01-01T00:00:00+08:00 to 2024-12-31T23:00:00+08:00",
+      "approved_stations": "all mapped variable-member stations with row-level historical coordinates and explicit flags",
+      "decision": "CONDITIONALLY APPROVED FOR FEATURE ENGINEERING",
+      "exclusions": "invalid values; unresolved duplicates; missing/invalid/negative update timestamps; fewer than two regional stations",
+      "high_uncertainty_exclusion_sensitivity_pass": false,
+      "hourly_aggregation": "median of valid native readings; require at least 30; median of station-hour medians",
+      "information_cutoff": "observation_time <= issue_time-2h and usable reading_update_timestamp <= issue_time",
+      "invalid_value_rule": "nonfinite values missing; retain invalid flag",
+      "minimum_regional_coverage": "gate: >=95% region-hours with >=1 station and >=80% with >=2 stations in every region",
+      "missingness_rule": "preserve missing; never zero-fill; emit station count, missingness and anomaly flags",
+      "remaining_limitation": "WEATHER PUBLICATION LATENCY NOT DOCUMENTED; TIMESTAMP SEMANTICS NOT DOCUMENTED; nearest-centroid mapping is approximate; 2025-2026 final weather route blocked",
+      "variable": "air_temperature"
+    },
+    {
+      "all_station_mapping_coverage_pass": false,
+      "approved_date_period": "2017-01-01T00:00:00+08:00 to 2024-12-31T23:00:00+08:00",
+      "approved_stations": "all mapped variable-member stations with row-level historical coordinates and explicit flags",
+      "decision": "CONDITIONALLY APPROVED FOR FEATURE ENGINEERING",
+      "exclusions": "invalid values; unresolved duplicates; missing/invalid/negative update timestamps; fewer than two regional stations",
+      "high_uncertainty_exclusion_sensitivity_pass": false,
+      "hourly_aggregation": "median of valid 0-100% readings; require at least 30; median of station-hour medians",
+      "information_cutoff": "observation_time <= issue_time-2h and usable reading_update_timestamp <= issue_time",
+      "invalid_value_rule": "values below 0, above 100 or nonfinite become missing; preserve raw and invalid flag",
+      "minimum_regional_coverage": "gate: >=95% region-hours with >=1 station and >=80% with >=2 stations in every region",
+      "missingness_rule": "preserve missing; never zero-fill; emit station count, missingness and anomaly flags",
+      "remaining_limitation": "WEATHER PUBLICATION LATENCY NOT DOCUMENTED; TIMESTAMP SEMANTICS NOT DOCUMENTED; nearest-centroid mapping is approximate; 2025-2026 final weather route blocked",
+      "variable": "relative_humidity"
+    },
+    {
+      "all_station_mapping_coverage_pass": false,
+      "approved_date_period": "2017-01-01T00:00:00+08:00 to 2024-12-31T23:00:00+08:00",
+      "approved_stations": "all mapped variable-member stations with row-level historical coordinates and explicit flags",
+      "decision": "REJECTED",
+      "exclusions": "invalid values; unresolved duplicates; missing/invalid/negative update timestamps; fewer than two regional stations",
+      "high_uncertainty_exclusion_sensitivity_pass": false,
+      "hourly_aggregation": "sum exactly 12 valid 5-minute totals; otherwise station-hour missing; median of station-hour totals plus regional maximum; never sum across stations",
+      "information_cutoff": "observation_time <= issue_time-2h and usable reading_update_timestamp <= issue_time",
+      "invalid_value_rule": "negative or nonfinite values missing with flag",
+      "minimum_regional_coverage": "gate: >=95% region-hours with >=1 station and >=80% with >=2 stations in every region",
+      "missingness_rule": "preserve missing; never zero-fill; emit station count, missingness and anomaly flags",
+      "remaining_limitation": "WEATHER PUBLICATION LATENCY NOT DOCUMENTED; TIMESTAMP SEMANTICS NOT DOCUMENTED; nearest-centroid mapping is approximate; 2025-2026 final weather route blocked",
+      "variable": "rainfall"
+    },
+    {
+      "all_station_mapping_coverage_pass": false,
+      "approved_date_period": "2017-01-01T00:00:00+08:00 to 2024-12-31T23:00:00+08:00",
+      "approved_stations": "all mapped variable-member stations with row-level historical coordinates and explicit flags",
+      "decision": "CONDITIONALLY APPROVED FOR FEATURE ENGINEERING",
+      "exclusions": "invalid values; unresolved duplicates; missing/invalid/negative update timestamps; fewer than two regional stations",
+      "high_uncertainty_exclusion_sensitivity_pass": false,
+      "hourly_aggregation": "median of valid native readings; require at least 30; median of station-hour medians",
+      "information_cutoff": "observation_time <= issue_time-2h and usable reading_update_timestamp <= issue_time",
+      "invalid_value_rule": "negative or nonfinite values missing with flag",
+      "minimum_regional_coverage": "gate: >=95% region-hours with >=1 station and >=80% with >=2 stations in every region",
+      "missingness_rule": "preserve missing; never zero-fill; emit station count, missingness and anomaly flags",
+      "remaining_limitation": "WEATHER PUBLICATION LATENCY NOT DOCUMENTED; TIMESTAMP SEMANTICS NOT DOCUMENTED; nearest-centroid mapping is approximate; 2025-2026 final weather route blocked",
+      "variable": "wind_speed"
+    },
+    {
+      "all_station_mapping_coverage_pass": false,
+      "approved_date_period": "2017-01-01T00:00:00+08:00 to 2024-12-31T23:00:00+08:00",
+      "approved_stations": "all mapped variable-member stations with row-level historical coordinates and explicit flags",
+      "decision": "CONDITIONALLY APPROVED FOR FEATURE ENGINEERING",
+      "exclusions": "invalid values; unresolved duplicates; missing/invalid/negative update timestamps; fewer than two regional stations",
+      "high_uncertainty_exclusion_sensitivity_pass": false,
+      "hourly_aggregation": "pair with wind speed by station/timestamp; omit missing and exact-zero calm pairs; circular sine/cosine mean; require at least 30 pairs; circular mean of station-hour sine/cosine components; retain resultant magnitude and valid-pair/station counts; never arithmetic-mean degrees",
+      "information_cutoff": "observation_time <= issue_time-2h and usable reading_update_timestamp <= issue_time",
+      "invalid_value_rule": "outside 0-360 or nonfinite values missing with flag",
+      "minimum_regional_coverage": "gate: >=95% region-hours with >=1 station and >=80% with >=2 stations in every region",
+      "missingness_rule": "preserve missing; never zero-fill; emit station count, missingness and anomaly flags",
+      "remaining_limitation": "WEATHER PUBLICATION LATENCY NOT DOCUMENTED; TIMESTAMP SEMANTICS NOT DOCUMENTED; nearest-centroid mapping is approximate; 2025-2026 final weather route blocked",
+      "variable": "wind_direction"
+    }
+  ],
+  "weather_models_run": false
+}

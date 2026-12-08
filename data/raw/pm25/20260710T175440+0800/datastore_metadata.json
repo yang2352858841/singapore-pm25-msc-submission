@@ -1,0 +1,21 @@
+{
+  "api_fields": [
+    "1hr_pm25",
+    "north",
+    "south",
+    "east",
+    "west",
+    "central",
+    "_id"
+  ],
+  "csv_field_order": [
+    "1hr_pm25",
+    "north",
+    "south",
+    "east",
+    "west",
+    "central"
+  ],
+  "first_page_url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_6c0d5fc34838b12472475fdb73c0af29&limit=5000&offset=0",
+  "reported_total_records": 106656
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": "phase5b_gru_execution_v1",
+  "project_title": "Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore",
+  "project_subtitle": "Trend Interpretation with Leakage-Safe and Availability-Aware Weather Features",
+  "implementation_scope": "PREDECLARED_GRU_BASELINE_ONLY",
+  "scientific_execution_default": false,
+  "post_tcn_plan_expansion_allowed": false,
+  "active_amendment": "configs/phase5b_deep_temporal_amended.json",
+  "active_amendment_sha256": "8219887977f35a217f0903605637d5d1a3e29d48a7c2a32e7d88f3cb8d0033ba",
+  "frozen_plan": "experiments/manifests/phase5b_gru_authorised_fit_plan.json",
+  "frozen_plan_file_sha256": "4a245a99775b2e643f86fbcb25395191c6139e36c8ef8bb52e58c4eb5c8d719a",
+  "authorised_family": "GRU",
+  "authorised_configuration": "gru_01",
+  "expected_fit_count": 91,
+  "expected_maximum_fit_epochs": 2730,
+  "expected_plan_id": "5fba4f14a6716c1f53260bc78379e19e215fd4a7c35f93f48e1156df26ab79d6",
+  "stage_fit_counts": {
+    "epoch_selection": 18,
+    "full_inner_refit": 18,
+    "outer_refit": 54,
+    "repeat": 1
+  },
+  "required_acknowledgement": "AUTHORISE_GRU_gru_01_91_FITS_PLAN_5fba4f14a6716c1f53260bc78379e19e215fd4a7c35f93f48e1156df26ab79d6_POPULATION_f0c1716d176f77f6716de858f5e76c350d5a35355603d30516575bae500a7f0a",
+  "environment": {
+    "required_python": "3.12.10",
+    "required_torch": "2.14.0+cu126",
+    "required_cuda_available": true,
+    "required_cuda_runtime": "12.6",
+    "required_gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "required_free_vram_gib": 6,
+    "required_venv_executable": ".venv-neural/Scripts/python.exe",
+    "required_runtime_provenance_hash": "640138e6003d28933f7278780484960c04afa6c09d135eb87c887a05d97ebc5e"
+  },
+  "budget": {
+    "global_ceiling_hours": 48.0,
+    "gru_training_hours": 8.719445688439517,
+    "variable_overhead_multiplier": 1.25,
+    "gru_variable_overhead_hours": 2.1798614221098793,
+    "gru_fixed_overhead_hours": 0.5,
+    "gru_reserved_hours": 11.399307110549397,
+    "per_fit_ceiling_hours": 2.0,
+    "process_rss_ceiling_gib": 12
+  },
+  "budget_evidence": {
+    "tcn_run_id": "run_ceffc178f5554b5bf5b4",
+    "initial_preparation_ledger": "experiments/deep/phase5b_tcn/phase5b_deep_temporal_v1_1_compute_amendment/run_1e686ddb6cd861d97591/ledger/fit_ledger.sqlite",
+    "tcn_training_ledger": "experiments/deep/phase5b_tcn/phase5b_deep_temporal_v1_1_compute_amendment/run_ceffc178f5554b5bf5b4/ledger/fit_ledger.sqlite",
+    "tcn_aggregation_runtime": "experiments/deep/phase5b_tcn/phase5b_deep_temporal_v1_1_compute_amendment/run_ceffc178f5554b5bf5b4/summaries/b5_aggregation_runtime.json",
+    "components_seconds": {
+      "initial_preparation": 9.514957899984438,
+      "tcn_training_ledger": 44401.52634620009,
+      "tcn_aggregation": 154.35250519996043
+    },
+    "pre_gru_accounted_elapsed_seconds": 44565.39380930003,
+    "accounting": "Runtime only: preserved B0 preparation plus completed TCN ledger plus B5 aggregation; no budget reallocation"
+  },
+  "disk": {
+    "expected_typical_generated_bytes": 82476307,
+    "expected_maximum_generated_artifact_gib": 5,
+    "required_post_run_free_floor_gib": 5,
+    "required_start_free_gib": 10
+  },
+  "run_identity": {
+    "schema_version": "phase5b_gru_run_identity_v1",
+    "executor_code_files": [
+      "src/pm25_forecasting/deep/data.py",
+      "src/pm25_forecasting/deep/models.py",
+      "src/pm25_forecasting/deep/training.py",
+      "src/pm25_forecasting/deep/orchestration.py",
+      "src/pm25_forecasting/deep/scientific.py",
+      "src/pm25_forecasting/deep/population.py",
+      "src/pm25_forecasting/deep/gru_scientific.py",
+      "scripts/run_phase5b_gru.py",
+      "src/pm25_forecasting/features/pm25_features.py",
+      "src/pm25_forecasting/evaluation/phase3b2_weather_comparison.py",
+      "src/pm25_forecasting/forecasting/reconstruction.py"
+    ],
+    "required_executor_code_hash": "cc528091a2e158f843d4f3080f55446e7ef64e40d7c46fa6fea078b453cfee49",
+    "expected_identity_hash": "06f0a0b2aa6619352b63a8b4013c35b8b38b3f12119921db179f2c086dd15bcc",
+    "expected_run_id": "run_06f0a0b2aa6619352b63",
+    "root_template": "experiments/deep/phase5b_gru/<protocol_version>/<run_id>"
+  },
+  "output_files": {
+    "run_manifest": "manifest/run_manifest.json",
+    "fit_plan": "manifest/fit_plan.json",
+    "ledger": "ledger/fit_ledger.sqlite",
+    "checkpoints": "checkpoints/<fit_id>/",
+    "logs": "logs/runner.log",
+    "failures": "failures/",
+    "outer_metrics": "metrics/outer_metrics.csv",
+    "outer_predictions": "metrics/outer_predictions.csv",
+    "outer_metric_summary": "metrics/outer_metric_summary.csv",
+    "final_summary": "summaries/gru_scientific_run_summary.json",
+    "family_lock": "locks/gru_family.lock.json",
+    "outer_score_release": "locks/gru_outer_score_release.json"
+  },
+  "outer_score_release_requires_complete_family_lock": true,
+  "outer_score_may_change_plan": false,
+  "final_holdout_access_allowed": false,
+  "development_prefix_last_issue": "2024-12-02T12:00:00+08:00",
+  "development_prefix_loader_end": "2024-12-02T19:00:00+08:00",
+  "population_contract": "configs/phase5b_p1_6b2_bounded_population_v1.json",
+  "population_contract_sha256": "f0c1716d176f77f6716de858f5e76c350d5a35355603d30516575bae500a7f0a"
+}

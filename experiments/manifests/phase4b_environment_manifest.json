@@ -1,0 +1,38 @@
+{
+  "architecture": "AMD64",
+  "bootstrap_settings": {
+    "block_lengths_hours": [
+      24,
+      168
+    ],
+    "random_seed": 20260729,
+    "repetitions": 1000
+  },
+  "execution_timestamp": "2026-07-29T15:42:01.077277+08:00",
+  "manifest_version": "phase4b_environment_manifest_v1",
+  "matrix_dtype": "float32",
+  "operating_system": "Windows-11-10.0.26200-SP0",
+  "package_upgrade_performed": false,
+  "packages": {
+    "matplotlib": "3.10.7",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.18.0",
+    "xgboost": "3.1.2"
+  },
+  "prediction_dtype": "float64",
+  "python": "3.12.13",
+  "python_implementation": "CPython",
+  "quantile_implementation": "k=ceil((n+1)*coverage), capped at n",
+  "random_seeds": {
+    "bootstrap": 20260729,
+    "model": 20260713
+  },
+  "signed_quantile_rule": "deterministic nearest rank",
+  "thread_settings": {
+    "MKL_NUM_THREADS": "unset",
+    "OMP_NUM_THREADS": "unset",
+    "xgboost_n_jobs": 1
+  }
+}

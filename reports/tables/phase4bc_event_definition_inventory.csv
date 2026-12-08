@@ -1,0 +1,4 @@
+event_definition,threshold_source,comparison_operator,threshold_value_or_range_ugm3,training_relative,official_fixed_band_diagnostic,outer_validation_optimized
+FIXED_55_UGM3_EVENT,external proposal-aligned fixed threshold,>,55,False,True,False
+TRAINING_RELATIVE_P90_EVENT,outer-training Q90 by fold and horizon,>= (preserved Phase 4B implementation),23 to 23,True,False,False
+TRAINING_RELATIVE_P95_EVENT,outer-training Q95 by fold and horizon,>= (preserved Phase 4B implementation),27 to 28,True,False,False

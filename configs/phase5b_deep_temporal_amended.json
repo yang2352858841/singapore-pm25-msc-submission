@@ -1,0 +1,459 @@
+{
+  "protocol_version": "phase5b_deep_temporal_v1_1_compute_amendment",
+  "project_title": "Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore",
+  "frozen_date": "2026-09-06",
+  "report": "reports/phase5b_p1_5_compute_budget_adjudication.md",
+  "task_type": "RESOURCE_PROTOCOL_AMENDMENT_ONLY",
+  "verdict": "PHASE 5B TRAINING BUDGET CONDITIONALLY READY",
+  "executable_training_config": false,
+  "training_allowed_now": false,
+  "xgboost_refit_allowed": false,
+  "holdout_access_allowed": false,
+  "weather_acquisition_allowed": false,
+  "vision_allowed": false,
+  "deployment_extension_allowed": false,
+  "scope": {
+    "scenario": "B",
+    "timezone": "Asia/Singapore",
+    "split_version": "phase2_chronological_v2_horizon_purged",
+    "nested_split_manifest": "experiments/manifests/phase3b1_nested_split_manifest.json",
+    "outer_folds": [
+      "validation_fold_01",
+      "validation_fold_02",
+      "validation_fold_03",
+      "validation_fold_04",
+      "validation_fold_05",
+      "validation_fold_06"
+    ],
+    "horizons_hours": [
+      1,
+      3,
+      6
+    ],
+    "regions": [
+      "north",
+      "south",
+      "east",
+      "west",
+      "central"
+    ],
+    "training_issue_start": "2017-01-01T00:00:00+08:00",
+    "earliest_context": "2016-12-25T00:00:00+08:00",
+    "latest_permitted_development_prefix_end": "2024-12-02T18:00:00+08:00",
+    "holdout_start": "2025-05-31T19:00:00+08:00",
+    "holdout_status": "sealed for scientific evaluation with a recorded byte-level access incident",
+    "phase6": "NOT STARTED / NOT AUTHORISED"
+  },
+  "representation": {
+    "version": "phase5b_joint_pm25_sequence_v1",
+    "lookback_hours": 168,
+    "lookback_candidates_hours": [
+      168
+    ],
+    "lookback_selection": "fixed_no_search",
+    "shape": [
+      168,
+      10
+    ],
+    "observation_window": "[issue_time-168h,issue_time-1h]",
+    "channel_order": [
+      "north_pm25_z",
+      "south_pm25_z",
+      "east_pm25_z",
+      "west_pm25_z",
+      "central_pm25_z",
+      "north_observed_mask",
+      "south_observed_mask",
+      "east_observed_mask",
+      "west_observed_mask",
+      "central_observed_mask"
+    ],
+    "static_fields": [
+      "region_north",
+      "region_south",
+      "region_east",
+      "region_west",
+      "region_central",
+      "calendar_hour_sin",
+      "calendar_hour_cos",
+      "calendar_day_of_week_sin",
+      "calendar_day_of_week_cos",
+      "calendar_weekend",
+      "calendar_month_sin",
+      "calendar_month_cos"
+    ],
+    "dense_representation_differs_from_engineered_fg0": true,
+    "forbidden_predictor_offsets_hours": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "missing_targets": "exact_frozen_exclusion_only",
+    "missing_features": "retain_rows;training_mean_fill_becomes_standardized_zero;mask_0",
+    "interpolation_or_forward_fill": false
+  },
+  "scaling": {
+    "method": "per_source_region_training_only_mean_population_std",
+    "fit_population": "finite unique source timestamp/region pairs in training input union intersect stage training issue interval; max source <= last training issue-1h",
+    "deduplicate_overlapping_sequences": true,
+    "ddof": 0,
+    "minimum_finite_count": 2,
+    "constant_std_threshold": 1e-8,
+    "constant_effective_scale": 1,
+    "targets_scaled": false,
+    "refit_each_training_stage": true,
+    "validation_fit_allowed": false,
+    "batchnorm_or_revin_allowed": false,
+    "required_artifact_fields": [
+      "protocol_hash",
+      "code_hash",
+      "fold",
+      "horizon",
+      "stage",
+      "region_order",
+      "source_lineage",
+      "finite_count",
+      "mean",
+      "std",
+      "effective_scale",
+      "constant_flag",
+      "min_source_time",
+      "max_source_time",
+      "fit_observation_key_hash",
+      "missingness_policy"
+    ]
+  },
+  "architecture": {
+    "pooling": "one_scalar_output_model_per_horizon_pooled_across_five_regions",
+    "head": "Linear(encoder_width+12,32);ReLU;Dropout(head_p);Linear(32,1)",
+    "recursive": false,
+    "prediction_clipping": false,
+    "tcn": {
+      "kernel_size": 3,
+      "stride": 1,
+      "blocks": 6,
+      "dilations": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "convolutions_per_block": 2,
+      "receptive_field_hours": 253,
+      "padding": "left_only_(kernel_size-1)*dilation;convolution_padding_0",
+      "residual_projection": "1x1_only_when_channels_differ",
+      "activation": "ReLU_after_each_conv_and_residual_sum",
+      "dropout": "channelwise_after_each_conv",
+      "weight_normalization": "dilated_convs_only",
+      "readout": "last_sequence_position"
+    },
+    "gru": {
+      "input_size": 10,
+      "batch_first": true,
+      "bidirectional": false,
+      "bias": true,
+      "hidden_initialization": "zeros_per_example_no_state_carry",
+      "readout": "last_hidden_state_last_layer",
+      "cell_convention": "PyTorch_GRU",
+      "one_layer_interlayer_dropout": 0
+    },
+    "initialization": "TCN conv/projection and first dense head:Kaiming_uniform(a=0,fan_in,relu);last dense:Xavier_uniform(gain=1);biases_zero;TCN initialize before weight_norm in dilation order then head;GRU documented PyTorch initialization"
+  },
+  "nested_selection": {
+    "inner_validation_days": 90,
+    "minimum_training_days": 730,
+    "shared_embargo_hours": 6,
+    "last_train_issue_offset_from_next_validation_start_hours": -7,
+    "early_stopping_tail_days_inside_inner_training": 30,
+    "early_stopping_tail_start": "inner_training_end-30days+1h",
+    "epoch_fit_prefix_end": "early_stopping_tail_start-7h",
+    "early_stopping_metric": "macro_regional_MAE_original_units",
+    "max_epochs": 30,
+    "patience": 8,
+    "min_delta_ugm3": 0.001,
+    "checkpoint_tie": "earliest",
+    "minimum_selected_epoch": 1,
+    "candidate_refit": "full_inner_training_for_candidate_selected_epoch_count",
+    "candidate_selection": "singleton_frozen_by_resource_evidence;90day_inner_score_recorded_once;no_architecture_or_seed_choice",
+    "outer_refit": "full_outer_training_for_selected_candidate_epoch_count_each_seed",
+    "outer_used_for_early_stopping_or_architecture_selection": false,
+    "cross_fold_state_carry": false
+  },
+  "training": {
+    "optimizer": "Adam",
+    "loss": "MSE_original_ugm3_equal_row_weights",
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "adam_epsilon": 1e-8,
+    "weight_decay": 0,
+    "lr_schedule": "constant",
+    "gradient_norm_clip": 1,
+    "precision": "float32",
+    "mixed_precision": false,
+    "tf32": false,
+    "effective_batch_size": 256,
+    "shuffle": false,
+    "drop_last": false,
+    "order": "issue_time_then_frozen_region_order",
+    "outer_seeds": [
+      20260713,
+      20260714,
+      20260715
+    ],
+    "search_seed": 20260713,
+    "cpu_threads": 1,
+    "loader_workers": 0,
+    "deterministic_algorithms": true,
+    "cudnn_benchmark": false,
+    "same_host_prediction_atol_ugm3": 0.000001,
+    "seed_selection_or_ensemble_allowed": false,
+    "candidates": [
+      {
+        "id": "tcn_01",
+        "family": "TCN",
+        "width": 32,
+        "layers": 6,
+        "encoder_dropout": 0.1,
+        "head_dropout": 0.1,
+        "learning_rate": 0.001
+      },
+      {
+        "id": "gru_01",
+        "family": "GRU",
+        "width": 64,
+        "layers": 1,
+        "encoder_dropout": 0,
+        "head_dropout": 0.1,
+        "learning_rate": 0.001
+      }
+    ]
+  },
+  "budget": {
+    "cartesian_product": false,
+    "candidates_per_family": 1,
+    "inner_fits_per_family": 36,
+    "outer_fits_per_family": 54,
+    "repeat_fits_per_family": 1,
+    "max_fits_per_family": 91,
+    "max_total_fits": 182,
+    "max_total_fit_epochs": 5460,
+    "max_total_training_wall_hours": 48,
+    "max_fit_wall_hours": 2,
+    "max_process_rss_gib": 12,
+    "max_new_run_artifacts_gib": 5,
+    "max_trainable_parameters_per_model": 200000,
+    "repeat_cell": "validation_fold_01,h1,primary_seed,selected_outer_configuration",
+    "failure_policy": "record_inconclusive;block_dependent_selection;no_silent_budget_or_candidate_change"
+  },
+  "comparison": {
+    "primary_models": [
+      "Persistence",
+      "XGBoost_FG0_PM25",
+      "TCN",
+      "GRU"
+    ],
+    "supplementary_only": [
+      "existing_XGBoost_FG_WIND"
+    ],
+    "key_columns": [
+      "issue_time_sgt",
+      "target_time_sgt",
+      "region",
+      "horizon_hours"
+    ],
+    "target_column": "target_pm25_ugm3",
+    "fg0_ordered_feature_hash": "9fba69ac579fd1d88ccff18783376444a723b0ccf34991a148958bcda47f74b4",
+    "whole_population_hash_source": "experiments/manifests/phase3b2_model_input_manifest.json",
+    "fold_row_count_source": "reports/tables/phase3b2_model_lineage.csv",
+    "expected_validation_rows_per_fold_horizon": 10800,
+    "expected_validation_rows_per_horizon": 64800,
+    "expected_validation_rows_all_horizons_per_model_seed": 194400,
+    "fg0_prediction_source": "experiments/checkpoints/phase3b2/checkpoints.sqlite",
+    "fg0_source_mode": "read_only_verify_payload_row_target_provenance_before_reuse",
+    "mismatch_policy": "block_comparison_no_refit_or_row_deletion"
+  },
+  "metrics": {
+    "primary": "MAE",
+    "secondary": [
+      "RMSE",
+      "persistence_skill",
+      "paired_FG0_delta",
+      "bias",
+      "fold_stability",
+      "region_horizon_breakdown",
+      "rapid_rise",
+      "rapid_fall",
+      "training_P90_P95_target_strata",
+      "sequence_missingness",
+      "negative_prediction_support",
+      "model_size",
+      "inference_latency",
+      "runtime_memory",
+      "startup_loading"
+    ],
+    "macro": "equal_regions_then_equal_folds;report_each_horizon",
+    "seed_summary": "average_metrics_not_predictions",
+    "ramp": "target_at_t_plus_h-minus_own_t_minus_1",
+    "rapid_threshold": "outer_training_pooled_linear_quantile_0.90_of_abs_ramp",
+    "sparse_stratum_minimum_rows": 30,
+    "fixed55_event": "secondary_historical_phase4bc_definition_only",
+    "bootstrap": {
+      "repetitions": 1000,
+      "block_lengths_hours": [
+        24,
+        168
+      ],
+      "seed": 20260729,
+      "fold_preserving": true,
+      "joint_regions_and_model_pairing": true,
+      "seed_aggregation": "mean_seed_absolute_errors_per_row",
+      "interval": "95_percent_percentile_descriptive"
+    }
+  },
+  "promotion": {
+    "minimum_gain_vs_fg0_each_horizon": 0.01,
+    "minimum_fold_wins_each_horizon": 4,
+    "minimum_positive_gain_seeds_each_horizon": 2,
+    "systematic_region_degradation": "positive_mean_delta_and_losses_exceed_wins_across_18_cells",
+    "max_relative_rmse_degradation_each_horizon": 0.01,
+    "all_integrity_and_reproducibility_checks_required": true,
+    "failure_default": "retain_XGBoost_if_no_stable_deep_improvement",
+    "incomplete_run": "inconclusive_not_model_loss",
+    "additional_architecture_sweeps_allowed": false
+  },
+  "host_benchmark": {
+    "cold_requests": 15,
+    "warmups": 3,
+    "warm_requests": 50,
+    "regional_batch_size_per_horizon": 5,
+    "fixture_issue_time": "2024-10-15T14:00:00+08:00",
+    "units": "bytes;MiB;ms",
+    "cost_ratio_reference": "same_host_FG0_same_fixture_and_timing_boundaries",
+    "material_cost_ratio_flag": 2,
+    "cost_metrics": [
+      "three_model_pack_bytes",
+      "warm_complete_request_p95_ms",
+      "peak_rss_mib",
+      "cold_start_p95_ms"
+    ],
+    "raspberry_pi_optimization_allowed": false,
+    "d3a_classical_cross_host_tolerance_unchanged": 1e-12
+  },
+  "preconditions": [
+    "separate_training_authorization",
+    "isolated_pinned_torch_environment",
+    "capability_and_resource_gate",
+    "synthetic_leakage_and_causality_tests",
+    "exact_train_validation_row_target_reconciliation",
+    "verified_frozen_fg0_predictions",
+    "stage_scaler_provenance"
+  ],
+  "next_task_proposed_not_authorized": "PHASE 5B-P1.6 — Integrate the amended schedule and execute TCN only: tcn_01, 91 fits, six folds, h1/h3/h6, search seed 20260713, outer seeds 20260713/20260714/20260715, at most 30 epochs; separate execution authorization required",
+  "amendment": {
+    "schema_version": "phase5b_compute_amendment_v1",
+    "supersedes_only": "P0 candidate allocation and epoch/fit budget; other scientific semantics inherited unchanged except singleton inner selection and stronger outer-score release barrier",
+    "base_config": "configs/phase5b_deep_temporal.json",
+    "historical_inputs_sha256": {
+      "reports/phase5b_deep_temporal_protocol.md": "afbcd86477f8a38c6074fd2bba44a2671caa181d1da860ae1c50f8fe2bfe90de",
+      "configs/phase5b_deep_temporal.json": "c652a86bb39dbc2aea47b3ef48c03a0dabc3917a8c51b3b5b40802ec4f2a24eb",
+      "reports/tables/phase5b_hyperparameter_budget.csv": "2105c9955c395775b8e92f827392ea08b2bd77b0433cfa7de41184a18c7ee0b5",
+      "reports/tables/phase5b_model_comparison_contract.csv": "a54a321660087f00805c5a99eea059427cb80fd495dce08b6720ffc17a2df5ce",
+      "reports/phase5b_p1_neural_implementation_validation.md": "a36698bcaf531a1d1e21b493f89c375aa924cf585f566508d3993b9753e4174f",
+      "reports/tables/phase5b_p1_smoke_benchmark.csv": "38af580789c66c384fc23f582cea52f884995387c1ac8db2d07e479f9c719c9b",
+      "reports/tables/phase5b_p1_model_parameters.csv": "8a550e285ef50bfd08476b287f60a310c2b2f9c7fcb617952cd71fc2467c7481",
+      "reports/tables/phase5b_p1_implementation_validation.json": "2d73e41d5d8b1c1ccc99d48f21b8af2015d8355dcc19cbd97880087e65f561c1"
+    },
+    "accuracy_blind": true,
+    "scientific_deep_outer_evaluation_precedes_amendment": false,
+    "outer_performance_used_for_budget": false,
+    "smoke_loss_used_for_budget": false,
+    "retained_candidates": [
+      "tcn_01",
+      "gru_01"
+    ],
+    "excluded_candidates": [
+      "tcn_02",
+      "tcn_03",
+      "gru_02",
+      "gru_03"
+    ],
+    "candidate_selection_reason": "Only measured smallest frozen architectures; no parameter-count runtime extrapolation for unmeasured widths",
+    "inner_score_role": "Record singleton on full-inner refit for unchanged nested-stage comparability; cannot alter architecture, epoch count, learning rate, seeds, search continuation or budget",
+    "outer_score_release": "Per family: finish all 36 inner fits, freeze all 18 epoch counts, then all 54 outer fits and one repeat; lock manifests/checkpoints before releasing any outer scores",
+    "primary_seed": 20260713,
+    "outer_seed_selection_allowed": false,
+    "outer_driven_gru_allocation_allowed": false,
+    "unused_budget_reallocation_allowed": false,
+    "budget_table": "reports/tables/phase5b_p1_5_amended_training_budget.csv",
+    "projection_method": "Every fit charged at largest-fold P1 steady epoch throughput and 30 epochs; no early-stopping or smaller-fold discount",
+    "projection_is_measured_upper_bound": false,
+    "projection_family": {
+      "TCN": {
+        "candidate": "tcn_01",
+        "measured_seconds_per_step": 0.021951707499101757,
+        "largest_fold_seconds_per_epoch": 28.84454365381971,
+        "training_hours": 21.873778937479948,
+        "variable_overhead_hours": 5.468444734369987,
+        "fixed_overhead_hours": 1.5,
+        "projected_hours": 28.842223671849936,
+        "old_163_fit_training_proxy_hours": 78.36101025954355
+      },
+      "GRU": {
+        "candidate": "gru_01",
+        "measured_seconds_per_step": 0.00875050999893574,
+        "largest_fold_seconds_per_epoch": 11.498170138601562,
+        "training_hours": 8.719445688439517,
+        "variable_overhead_hours": 2.1798614221098793,
+        "fixed_overhead_hours": 0.5,
+        "projected_hours": 11.399307110549397,
+        "old_163_fit_training_proxy_hours": 31.236695543200913
+      }
+    },
+    "variable_overhead_fraction": 0.25,
+    "fixed_overhead_hours": 2,
+    "projected_total_hours": 40.24153078239934,
+    "safety_margin_hours": 7.758469217600663,
+    "safety_margin_fraction": 0.16163477536668047,
+    "minimum_planned_safety_margin_hours": 6,
+    "old_training_only_smallest_candidate_proxy_hours": 109.59770580274446,
+    "old_full_width_schedule_runtime_known": false,
+    "stage_order": [
+      "TCN_epoch_selection",
+      "TCN_full_inner_refit",
+      "TCN_outer_refit",
+      "TCN_repeat",
+      "TCN_outer_evaluation_release",
+      "GRU_epoch_selection",
+      "GRU_full_inner_refit",
+      "GRU_outer_refit",
+      "GRU_repeat",
+      "GRU_outer_evaluation_release"
+    ],
+    "runtime_accounting": "Sequential occupied-device wall time, including training, validation, input/scaler construction, checkpoint/load, failed work and evaluation; persist elapsed ledger across resumes; no reset between families",
+    "runtime_stop_conditions": [
+      "Before first fit: separate execution authorization; amended-config loader and strict 30-epoch/91-fit/182-fit schedule checks; scientific runner holdout guard and runtime watchdog tested",
+      "Any identity, chronology, scaler, finite-loss/gradient/output or deterministic-reload failure: stop dependent scoring",
+      "Any required fit timeout/OOM/failure: record incomplete; no silent rows/config/seed/batch/lookback/epoch changes and no replacement fit",
+      "Enforce original 2-hour per-fit, 12 GiB process RSS, 5 GiB artefact limits; hard global 48-hour stop includes all occupied-device work",
+      "Before each fit and after each epoch: actual elapsed plus conservative remaining all-in projection above 48 hours => suspend before more work; runtime-only reconsideration",
+      "End-to-end sustained timing or memory incompatible with reserved budget => condition unresolved; retain partial evidence as inconclusive",
+      "Do not expand or prolong search from inner/outer scores or unused time; epoch-cap hits are recorded diagnostics only"
+    ],
+    "runner_integration_required": true,
+    "runner_integration_notes": "P1 read_protocol still loads v1 and fit_stage accepts up to 60; smoke CLI is not a scientific scheduler. P1.6 must explicitly load this successor, enforce limits, score/report through a separate evaluation path, and retain original P1 smoke behavior.",
+    "next_task_expected_fits": 91,
+    "next_task_expected_hours": 28.842223671849936,
+    "next_task_does_not_execute_gru": true,
+    "compromises": [
+      "one fixed architecture per family; no architecture search",
+      "30 instead of 60 maximum epochs; possible optimization truncation",
+      "singleton inner score provides no architecture-ranking evidence",
+      "no inference that these restricted candidates represent optimal TCN/GRU performance"
+    ]
+  }
+}

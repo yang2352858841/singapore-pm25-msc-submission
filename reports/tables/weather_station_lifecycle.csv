@@ -1,0 +1,92 @@
+station_id,first_observed_timestamp,last_observed_timestamp,variables_observed,variable_membership_count,station_name_versions,station_names,coordinate_versions,coordinates,activation_observed,retirement_or_archive_end
+S06,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,2,Paya Lebar;S06,1,"1.3524,103.9007",True,archive_end_or_last_observation
+S07,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Lornie Road,1,"1.3415,103.8334",True,archive_end_or_last_observation
+S08,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Upper Thomson Road,1,"1.3701,103.8271",True,archive_end_or_last_observation
+S100,2017-01-01T00:00:59+08:00,2023-05-12T16:49:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Woodlands Road,1,"1.4172,103.74855",True,archive_end_or_last_observation
+S101,2017-01-01T08:04:59+08:00,2018-12-07T09:45:00+08:00,rainfall,1,1,Corporation Road,1,"1.35053,103.7134",True,archive_end_or_last_observation
+S102,2017-01-01T00:00:59+08:00,2024-07-18T12:52:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Semakau Landfill,1,"1.189,103.768",True,archive_end_or_last_observation
+S103,2017-03-22T11:19:59+08:00,2017-03-31T08:24:59+08:00,rainfall,1,1,Dairy Farm Road,1,"1.364,103.777",True,archive_end_or_last_observation
+S104,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Woodlands Avenue 9,1,"1.44387,103.78538",True,archive_end_or_last_observation
+S105,2018-12-11T23:55:00+08:00,2020-01-08T09:45:00+08:00,rainfall,1,1,Admiralty Road West,1,"1.45817,103.79525",True,archive_end_or_last_observation
+S106,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Pulau Ubin,1,"1.4168,103.9673",True,archive_end_or_last_observation
+S107,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,East Coast Parkway,1,"1.3135,103.9625",True,archive_end_or_last_observation
+S108,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Marina Gardens Drive,1,"1.2799,103.8703",True,archive_end_or_last_observation
+S109,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Ang Mo Kio Avenue 5,1,"1.3764,103.8492",True,archive_end_or_last_observation
+S11,2017-01-01T08:04:59+08:00,2021-11-11T10:10:00+08:00,rainfall,1,1,Choa Chu Kang Road,1,"1.3746,103.6938",True,archive_end_or_last_observation
+S110,2017-01-01T08:04:59+08:00,2017-04-07T04:34:59+08:00,rainfall,1,1,Serangoon North Avenue 4,1,"1.36061,103.8697",True,archive_end_or_last_observation
+S111,2017-08-31T10:01:00+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Scotts Road,1,"1.31055,103.8365",True,archive_end_or_last_observation
+S112,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Lim Chu Kang Road,1,"1.43854,103.70131",True,archive_end_or_last_observation
+S113,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Marine Parade Road,2,"1.30648,103.9104;1.30655,103.91074",True,archive_end_or_last_observation
+S114,2017-01-01T08:04:59+08:00,2024-11-20T09:55:00+08:00,rainfall,1,1,Choa Chu Kang Avenue 4,1,"1.38,103.73",True,archive_end_or_last_observation
+S115,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Tuas South Avenue 3,1,"1.29377,103.61843",True,archive_end_or_last_observation
+S116,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,West Coast Highway,1,"1.281,103.754",True,archive_end_or_last_observation
+S117,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Banyan Road,1,"1.256,103.679",True,archive_end_or_last_observation
+S118,2017-01-01T08:04:59+08:00,2024-01-10T09:25:00+08:00,rainfall,1,1,Handy Road,1,"1.2994,103.8461",True,archive_end_or_last_observation
+S119,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Nicoll Highway,1,"1.30105,103.8666",True,archive_end_or_last_observation
+S120,2017-01-01T08:04:59+08:00,2024-05-02T15:35:00+08:00,rainfall,1,1,Holland Road,1,"1.30874,103.818",True,archive_end_or_last_observation
+S121,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Old Choa Chu Kang Road,1,"1.37288,103.72244",True,archive_end_or_last_observation
+S122,2017-01-01T00:00:59+08:00,2022-11-15T12:09:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Sembawang Road,1,"1.41731,103.8249",True,archive_end_or_last_observation
+S123,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Towner Road,1,"1.3214,103.8577",True,archive_end_or_last_observation
+S201,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Clementi Park;S201,1,"1.32311,103.76714",True,archive_end_or_last_observation
+S202,2020-06-15T12:50:00+08:00,2023-02-28T09:20:00+08:00,rainfall,1,1,S202,1,"1.30968,103.7578",True,archive_end_or_last_observation
+S203,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Pasir Panjang;S203,1,"1.29164,103.7702",True,archive_end_or_last_observation
+S204,2020-06-15T12:50:00+08:00,2023-10-25T15:00:00+08:00,rainfall,1,1,S204,1,"1.40081,103.88217",True,archive_end_or_last_observation
+S205,2020-06-15T12:50:00+08:00,2023-10-23T10:35:00+08:00,rainfall,1,1,S205,1,"1.38829,103.9116",True,archive_end_or_last_observation
+S207,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Bedok Road;S207,1,"1.32485,103.95836",True,archive_end_or_last_observation
+S208,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Changi East Close;S208,1,"1.3136,104.00317",True,archive_end_or_last_observation
+S209,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,S209;Yishun Ring Road,1,"1.42111,103.84472",True,archive_end_or_last_observation
+S210,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,S210;Woodlands Centre,1,"1.44003,103.76904",True,archive_end_or_last_observation
+S211,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Kranji Road;S211,1,"1.42918,103.75711",True,archive_end_or_last_observation
+S212,2020-06-15T12:50:00+08:00,2024-08-05T02:30:00+08:00,rainfall,1,2,S212;Tampines Avenue 9,1,"1.31835,103.93574",True,archive_end_or_last_observation
+S213,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Coronation Walk;S213,1,"1.32427,103.8097",True,archive_end_or_last_observation
+S214,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,S214;Tanjong Rhu,1,"1.29911,103.88289",True,archive_end_or_last_observation
+S215,2018-04-16T15:20:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,GEYLANG EAST CENTRAL;Geylang East Central,1,"1.32785,103.88899",True,archive_end_or_last_observation
+S216,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,3,Ang Mo Kio Ave 10;Ang Mo Kio Avenue 10;S216,1,"1.36019,103.85335",True,archive_end_or_last_observation
+S217,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Bishan Street 13;S217,1,"1.35041,103.85526",True,archive_end_or_last_observation
+S218,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Bukit Batok Street 34;S218,1,"1.36491,103.75065",True,archive_end_or_last_observation
+S219,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,S219;Yio Chu Kang Road,1,"1.37999,103.87643",True,archive_end_or_last_observation
+S220,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Compassvale Lane;S220,1,"1.38666,103.89797",True,archive_end_or_last_observation
+S221,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Hougang Avenue 1;S221,1,"1.35691,103.89088",True,archive_end_or_last_observation
+S222,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Henderson Road;S222,1,"1.28987,103.82364",True,archive_end_or_last_observation
+S223,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Margaret Drive;S223,1,"1.29984,103.80264",True,archive_end_or_last_observation
+S224,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Airport Boulevard;S224,1,"1.34392,103.98409",True,archive_end_or_last_observation
+S226,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Malan Road;S226,1,"1.27472,103.80389",True,archive_end_or_last_observation
+S227,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,S227;Woodlands Drive 62,1,"1.43944,103.80389",True,archive_end_or_last_observation
+S228,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Jurong West Street 73;S228,1,"1.34703,103.70073",True,archive_end_or_last_observation
+S229,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,Jurong West Street 42;S229,1,"1.35167,103.72195",True,archive_end_or_last_observation
+S230,2020-06-15T12:50:00+08:00,2024-12-31T23:55:00+08:00,rainfall,1,2,S230;West Coast Road,1,"1.30167,103.76444",True,archive_end_or_last_observation
+S24,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Upper Changi Road North,1,"1.3678,103.9826",True,archive_end_or_last_observation
+S24B,2017-01-01T00:00:59+08:00,2017-04-25T11:28:59+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Upper Changi Road North,1,"1.3678,103.998",True,archive_end_or_last_observation
+S29,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Pasir Ris Drive 12,1,"1.387,103.935",True,archive_end_or_last_observation
+S33,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Jurong Pier Road,1,"1.3081,103.71",True,archive_end_or_last_observation
+S35,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Old Toh Tuck Road,1,"1.3329,103.7556",True,archive_end_or_last_observation
+S36,2017-01-01T08:04:59+08:00,2023-12-02T07:50:00+08:00,rainfall,1,1,Upper Serangoon Road,1,"1.3382,103.8657",True,archive_end_or_last_observation
+S40,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Mandai Lake Road,1,"1.4044,103.78962",True,archive_end_or_last_observation
+S43,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Kim Chuan Road,1,"1.3399,103.8878",True,archive_end_or_last_observation
+S44,2017-01-01T00:00:59+08:00,2024-11-30T06:31:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Nanyang Avenue,1,"1.34583,103.68166",True,archive_end_or_last_observation
+S46,2017-01-01T08:04:59+08:00,2020-12-04T17:10:00+08:00,rainfall,1,1,Sime Road,1,"1.3416,103.8106",True,archive_end_or_last_observation
+S50,2017-01-01T00:00:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Clementi Road,1,"1.3337,103.7768",True,archive_end_or_last_observation
+S55,2017-01-01T08:04:59+08:00,2019-02-21T11:20:00+08:00,rainfall,1,1,Buangkok Green,1,"1.3837,103.886",True,archive_end_or_last_observation
+S60,2017-01-06T10:14:59+08:00,2024-12-31T23:59:00+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Sentosa,1,"1.25,103.8279",True,archive_end_or_last_observation
+S61,2017-01-01T08:04:59+08:00,2023-03-16T07:40:00+08:00,rainfall,1,1,Chai Chee Street,1,"1.323,103.9217",True,archive_end_or_last_observation
+S63,2017-01-01T08:04:59+08:00,2017-12-19T09:55:00+08:00,rainfall,1,1,International Road,1,"1.3275,103.7042",True,archive_end_or_last_observation
+S64,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Bukit Panjang Road,1,"1.3824,103.7603",True,archive_end_or_last_observation
+S66,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Kranji Way,1,"1.4387,103.7363",True,archive_end_or_last_observation
+S69,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Upper Peirce Reservoir Park,1,"1.37,103.805",True,archive_end_or_last_observation
+S71,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Kent Ridge Road,1,"1.2923,103.7815",True,archive_end_or_last_observation
+S72,2017-02-07T00:29:59+08:00,2017-03-07T06:29:59+08:00,rainfall,1,1,Prince Edward Road,1,"1.274,103.8482",True,archive_end_or_last_observation
+S77,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Alexandra Road,1,"1.2937,103.8125",True,archive_end_or_last_observation
+S78,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Poole Road,1,"1.30703,103.89067",True,archive_end_or_last_observation
+S79,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Somerset Road,1,"1.3004,103.8372",True,archive_end_or_last_observation
+S81,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Punggol Central,1,"1.4029,103.9092",True,archive_end_or_last_observation
+S82,2017-11-08T10:35:00+08:00,2022-11-21T10:45:00+08:00,rainfall,1,1,Tuas West Road,1,"1.3247,103.6351",True,archive_end_or_last_observation
+S84,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Simei Avenue,1,"1.3437,103.9444",True,archive_end_or_last_observation
+S88,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Toa Payoh North,1,"1.3427,103.8482",True,archive_end_or_last_observation
+S89,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Tuas Road,1,"1.31985,103.66162",True,archive_end_or_last_observation
+S90,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Bukit Timah Road,1,"1.3191,103.8191",True,archive_end_or_last_observation
+S900,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Seletar Aerospace View,1,"1.41284,103.86922",True,archive_end_or_last_observation
+S91,2017-01-01T08:04:59+08:00,2023-02-21T14:40:00+08:00,rainfall,1,1,Yishun Avenue 5,1,"1.4301,103.8308",True,archive_end_or_last_observation
+S92,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,South Buona Vista Road,1,"1.2841,103.7886",True,archive_end_or_last_observation
+S94,2017-01-01T08:04:59+08:00,2024-12-31T23:55:00+08:00,rainfall,1,1,Pasir Ris Street 51,1,"1.3662,103.9528",True,archive_end_or_last_observation
+S96,2017-01-01T00:00:59+08:00,2017-04-18T04:05:59+08:00,air_temperature;rainfall;relative_humidity;wind_direction;wind_speed,5,1,Tanah Merah Coast Road,1,"1.3175,104.0307",True,archive_end_or_last_observation
+S97,2017-01-05T11:43:59+08:00,2017-01-05T12:09:59+08:00,rainfall;relative_humidity;wind_direction;wind_speed,4,1,Pioneer Sector 2,1,"1.29389,103.66407",True,archive_end_or_last_observation

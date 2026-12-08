@@ -1,0 +1,111 @@
+{
+  "schema_version": "phase5b_p1_6a_runner_preflight_v1",
+  "project_title": "Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore",
+  "project_subtitle": "Trend Interpretation with Leakage-Safe and Availability-Aware Weather Features",
+  "date": "2026-09-07",
+  "scope": {
+    "phase": "PHASE 5B-P1.6A",
+    "orchestration_only": true,
+    "scientific_training_authorised": false,
+    "scientific_training_started": false,
+    "outer_validation_evaluated": false,
+    "final_holdout_accessed": false
+  },
+  "active_amendment": {
+    "path": "configs/phase5b_deep_temporal_amended.json",
+    "protocol_version": "phase5b_deep_temporal_v1_1_compute_amendment",
+    "byte_sha256": "8219887977f35a217f0903605637d5d1a3e29d48a7c2a32e7d88f3cb8d0033ba"
+  },
+  "tcn_plan": {
+    "path": "experiments/manifests/phase5b_p1_6a_tcn_authorised_fit_plan.json",
+    "plan_id": "7ce43090c956332242e87503c1325cd75cb221f0155c8b5d15a294409686cbe0",
+    "manifest_file_sha256": "4dba557abc74f1e277de0af92d2df68a6ff59ccf01c2d974c35e6c93fa48c78e",
+    "family": "TCN",
+    "configuration_id": "tcn_01",
+    "fit_count": 91,
+    "maximum_fit_epochs": 2730,
+    "maximum_epochs_per_fit": 30,
+    "stage_fit_counts": {
+      "epoch_selection": 18,
+      "full_inner_refit": 18,
+      "outer_refit": 54,
+      "repeat": 1
+    }
+  },
+  "checkpoint_and_resume": {
+    "strategy": "fit_atomic_directory_publish_then_transactional_ledger_completion",
+    "interrupted_fit": "quarantine_partial_and_restart_same_fit_id_from_fresh_state",
+    "completed_fit": "validate_all_member_hashes_then_skip",
+    "failed_fit_automatic_retry": false,
+    "runtime_environment_must_match": true,
+    "scientific_execution_requires_later_authorisation": true
+  },
+  "budget_preflight": {
+    "completed_fit_count": 0,
+    "remaining_fit_count": 91,
+    "estimated_remaining_tcn_hours": 28.842223671849936,
+    "reserved_gru_hours": 11.399307110549397,
+    "projected_global_runtime_hours": 40.24153078239934,
+    "budget_ceiling_hours": 48.0,
+    "remaining_safety_margin_hours": 7.758469217600663,
+    "safe": true
+  },
+  "disk_preflight": {
+    "volume": "D:\\",
+    "current_free_bytes": 92828803072,
+    "current_free_gib": 86.45355987548828,
+    "expected_typical_generated_bytes": 82476307,
+    "expected_typical_generated_mib": 78.65553569793701,
+    "expected_maximum_generated_artifact_bytes": 5368709120,
+    "expected_maximum_generated_artifact_gib": 5.0,
+    "required_post_run_free_floor_bytes": 5368709120,
+    "required_post_run_free_floor_gib": 5.0,
+    "required_start_free_bytes": 10737418240,
+    "required_start_free_gib": 10.0,
+    "safe": true
+  },
+  "development_interruption_proof": {
+    "plan_id": "f986137fe3f8edaaf2fbfed70e1ac65d76cf2f5130bd51225f617a1aab54fab1",
+    "source_authorised_plan_id": "7ce43090c956332242e87503c1325cd75cb221f0155c8b5d15a294409686cbe0",
+    "job_count": 3,
+    "process_1": {
+      "completed_this_process": 1,
+      "completed_total": 1,
+      "remaining": 2,
+      "skipped": 0,
+      "stopped_after_max_completions": true
+    },
+    "process_2": {
+      "completed_this_process": 2,
+      "completed_total": 3,
+      "remaining": 0,
+      "skipped": 1
+    },
+    "process_3": {
+      "completed_this_process": 0,
+      "completed_total": 3,
+      "remaining": 0,
+      "skipped": 3
+    },
+    "final_ledger_counts": {
+      "PENDING": 0,
+      "RUNNING": 0,
+      "INTERRUPTED": 0,
+      "FAILED": 0,
+      "COMPLETE": 3
+    },
+    "scientific_training_performed": false,
+    "observational_data_read": false,
+    "outer_validation_accessed": false,
+    "final_holdout_accessed": false
+  },
+  "validation": {
+    "holdout_guard_enabled": true,
+    "focused_phase5b_tests_passed": 65,
+    "focused_phase5b_tests_failed": 0,
+    "ruff_check_passed": true,
+    "ruff_format_check_passed": true,
+    "python_compile_check_passed": true
+  },
+  "verdict": "PHASE 5B-P1.6A LONG-RUNNER READY"
+}

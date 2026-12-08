@@ -1,0 +1,24 @@
+{
+  "configuration_id": "gru_01",
+  "family": "GRU",
+  "family_lock_hash": "f7a7e3d27fbf5b25f14114b56d90a26858c5e4a87edaf5900766dd8f4155ea71",
+  "final_holdout_accessed": false,
+  "fit_count": 91,
+  "ledger_counts": {
+    "COMPLETE": 91,
+    "FAILED": 0,
+    "INTERRUPTED": 0,
+    "PENDING": 0,
+    "RUNNING": 0
+  },
+  "maximum_fit_epochs": 2730,
+  "outer_fit_count_evaluated": 54,
+  "outer_metric_summary": "metrics/outer_metric_summary.csv",
+  "outer_metrics": "metrics/outer_metrics.csv",
+  "outer_predictions": "metrics/outer_predictions.csv",
+  "outer_scores_released_after_family_lock": true,
+  "plan_id": "5fba4f14a6716c1f53260bc78379e19e215fd4a7c35f93f48e1156df26ab79d6",
+  "plan_mutated": false,
+  "release_manifest": "locks/gru_outer_score_release.json",
+  "schema_version": "phase5b_gru_scientific_summary_v1"
+}

@@ -1,0 +1,13 @@
+split_version,horizon_hours,feature_group,calendar_encoding,model_input_columns,active_columns_per_row,deliberately_masked_cross_columns_per_row
+phase2_chronological_v2_horizon_purged,1,A,none,14,14,0
+phase2_chronological_v2_horizon_purged,1,B,none,44,44,0
+phase2_chronological_v2_horizon_purged,1,C,cyclical,51,51,0
+phase2_chronological_v2_horizon_purged,1,D,cyclical,96,87,9
+phase2_chronological_v2_horizon_purged,3,A,none,14,14,0
+phase2_chronological_v2_horizon_purged,3,B,none,44,44,0
+phase2_chronological_v2_horizon_purged,3,C,cyclical,51,51,0
+phase2_chronological_v2_horizon_purged,3,D,cyclical,96,87,9
+phase2_chronological_v2_horizon_purged,6,A,none,14,14,0
+phase2_chronological_v2_horizon_purged,6,B,none,44,44,0
+phase2_chronological_v2_horizon_purged,6,C,cyclical,51,51,0
+phase2_chronological_v2_horizon_purged,6,D,cyclical,96,87,9

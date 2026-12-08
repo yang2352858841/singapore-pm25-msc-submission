@@ -1,0 +1,7 @@
+audit_case,issue_time,weather_hour_start,weather_hour_end,eligible,reason
+issue_12_interval_09_10,2024-01-01T12:00:00+08:00,2024-01-01T09:00:00+08:00,2024-01-01T10:00:00+08:00,True,hour_end equals issue_time minus two hours
+issue_12_interval_10_11,2024-01-01T12:00:00+08:00,2024-01-01T10:00:00+08:00,2024-01-01T11:00:00+08:00,False,hour_end is later than issue_time minus two hours
+generated_air_temperature_hour_end_cutoff,all generated issue times,latest eligible completed hour,must be <= issue_time-2h,True,violations=0
+generated_relative_humidity_hour_end_cutoff,all generated issue times,latest eligible completed hour,must be <= issue_time-2h,True,violations=0
+generated_wind_speed_hour_end_cutoff,all generated issue times,latest eligible completed hour,must be <= issue_time-2h,True,violations=0
+generated_wind_direction_hour_end_cutoff,all generated issue times,latest eligible completed hour,must be <= issue_time-2h,True,violations=0

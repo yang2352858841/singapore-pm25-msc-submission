@@ -1,0 +1,6 @@
+{
+  "PROTOCOL_LOCK.json": "ba1194bc6ea45cefbb20bd2076a1f15c77b666dc869bfd7b0826818cad31507c",
+  "run_development.py": "8f450e310cc3808993842622a6a0fd9e45c45463890cbc1c1865536699c812c4",
+  "wind_momentum_proxy.py": "9fcdaaaa917052faddf9b79142c8b45b35c90e9f81e52780ca7cc196d4f36b0f",
+  "test_wind_momentum_proxy.py": "bac414a82d7dfc5943c85c123b4af820d41d24befc8081470815fb3901680da8"
+}

@@ -1,0 +1,3 @@
+mapping_scenario,station_treatment,reassignment_allowed,pm25_target_rows,weather_nan_retained,additional_tuning_allowed,required_region_reporting,central_zero_availability_treatment
+primary_all_approved_station_mapping,retain all frozen assignments,False,identical,True,False,central;north;all_regions,record explicitly; not a software failure
+exclude_high_uncertainty_stations,exclude only frozen high-uncertainty stations; do not reassign,False,identical,True,False,central;north;all_regions,record explicitly; not a software failure

@@ -1,0 +1,47 @@
+{
+  "b3_protected_files_unchanged_excluding_authorised_monitor_patch": 244,
+  "final_holdout_accessed": false,
+  "generated_at_utc": "2026-09-16T01:56:34.478453+00:00",
+  "git_diff_check": "PASS",
+  "git_diff_stat_reviewed": true,
+  "git_status_short_reviewed": true,
+  "orchestration_ast_outside_monitor_unchanged": true,
+  "predecessor_attestation_sha256": "a80b563f923c4ede34201b953f7dc169da4296f12e93278243c16e6fe23fb85c",
+  "predecessor_checkpoint_integrity_passed": 57,
+  "predecessor_counts": {
+    "COMPLETE": 57,
+    "FAILED": 0,
+    "INTERRUPTED": 1,
+    "PENDING": 33,
+    "RUNNING": 0
+  },
+  "predecessor_durable_files_byte_identical": 236,
+  "preflight_sha256": "c520fe3cf5b2f8c3eb0669f6dd74ceae3c1940d6f8dab57ab2a6fd5035904e7f",
+  "project_title": "Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore",
+  "pytest": {
+    "abrupt_successor_wal_recovery_read": "PASS",
+    "failed": 0,
+    "passed": 118,
+    "retained_type_growth": 0,
+    "seconds": 21.81,
+    "simulated_over_12_gib_guard": "PASS",
+    "tampering_and_resume": "PASS",
+    "windows_rss_checks": 20000
+  },
+  "python_compileall": "PASS",
+  "ruff_check": "PASS",
+  "ruff_format_check": {
+    "files": 17,
+    "status": "PASS"
+  },
+  "schema_version": "phase5b_p1_6b4_validation_v1",
+  "scientific_model_data_training_executor_population_bytes_unchanged": true,
+  "scientific_training_started": false,
+  "source_files_changed_or_added": [
+    "src/pm25_forecasting/deep/orchestration.py",
+    "src/pm25_forecasting/deep/continuation.py",
+    "scripts/run_phase5b_p1_6b4_tcn.py"
+  ],
+  "successor_run_id": "run_ceffc178f5554b5bf5b4",
+  "successor_run_root_absent": true
+}

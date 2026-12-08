@@ -1,0 +1,19 @@
+horizon_hours,fold,validation_rows,row_order_identical,target_order_identical,feature_order_identical,model_lineage_identical,maximum_prediction_difference_between_runs,maximum_shap_difference,prediction_reproduction_max_difference,prediction_reproduction_pass,shap_exactly_identical,within_tolerance,maximum_summary_metric_difference,feature_importance_identical,family_importance_identical,rank_stability_identical,scientific_verdict_identical,scientific_verdict
+1,validation_fold_01,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+1,validation_fold_02,10800,True,True,True,True,0.0,0.0,7.105427357601002e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+1,validation_fold_03,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+1,validation_fold_04,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+1,validation_fold_05,10800,True,True,True,True,0.0,0.0,7.105427357601002e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+1,validation_fold_06,10800,True,True,True,True,0.0,0.0,7.105427357601002e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+3,validation_fold_01,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+3,validation_fold_02,10800,True,True,True,True,0.0,0.0,7.105427357601002e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+3,validation_fold_03,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+3,validation_fold_04,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+3,validation_fold_05,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+3,validation_fold_06,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+6,validation_fold_01,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+6,validation_fold_02,10800,True,True,True,True,0.0,0.0,7.105427357601002e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+6,validation_fold_03,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+6,validation_fold_04,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+6,validation_fold_05,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT
+6,validation_fold_06,10800,True,True,True,True,0.0,0.0,3.552713678800501e-15,True,True,True,0.0,True,True,True,True,SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT

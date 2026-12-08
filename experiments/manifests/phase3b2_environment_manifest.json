@@ -1,0 +1,36 @@
+{
+  "created_before_first_model_fit": true,
+  "execution_timestamp": "2026-07-28T17:19:03.194558+08:00",
+  "git_commit_at_execution": "613cf02abfc8b2d5f0372c16f8ca7bdf1a2d80a5",
+  "initial_execution_timestamp": "2026-07-28T16:03:05.208547+08:00",
+  "manifest_version": "phase3b2_environment_manifest_v1",
+  "modelling_seed": 20260713,
+  "operating_system": "Windows-11-10.0.26200-SP0",
+  "package_inventory_path": "experiments/manifests/phase3b2_package_freeze.txt",
+  "package_inventory_sha256": "be4db99fb5693f330895f17eaa5061bab3f2493ea8a4d78e2737341c5a9cc7ad",
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "pyarrow": "not_installed",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.0",
+    "xgboost": "3.1.2"
+  },
+  "platform_architecture": "AMD64",
+  "processor": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "python_implementation": "CPython",
+  "python_version": "3.12.13",
+  "thread_settings": {
+    "MKL_NUM_THREADS": "not_set",
+    "OMP_NUM_THREADS": "not_set",
+    "xgboost_n_jobs": 1
+  },
+  "xgboost_deterministic_settings": {
+    "missing": "NaN",
+    "n_jobs": 1,
+    "objective": "reg:squarederror",
+    "random_state": 20260713,
+    "seed": 20260713,
+    "tree_method": "hist"
+  }
+}

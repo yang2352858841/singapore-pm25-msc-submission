@@ -1,0 +1,13 @@
+variable,aggregation_rule,rationale,minimum_station_count,missingness_behaviour,station_weighting,elevation_weighting,spatial_weighting,deterministic,selection_status
+air_temperature,regional_station_mean,Equal-weight mean is simple but sensitive to station mix,2,return missing when fewer than two stations,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED
+air_temperature,regional_station_median,Robust deterministic centre,2,return missing when fewer than two stations,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED
+relative_humidity,regional_station_mean,Equal-weight mean,2,return missing when fewer than two stations,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED
+relative_humidity,regional_station_median,Robust deterministic centre,2,return missing when fewer than two stations,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED
+rainfall,mean_of_station_hourly_sums,Avoids station-count inflation after per-station hourly summation,2,preserve observed zero separately from missing,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED
+rainfall,median_of_station_hourly_sums,Robust regional wetness summary,2,preserve observed zero separately from missing,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED
+rainfall,maximum_station_hourly_sum,Captures local convective rain,1,missing only when no valid station,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED
+rainfall,recent_rain_indicator,Deterministic threshold-free indicator: any valid positive hourly sum,1,missing when no valid station; never coerce missing to zero,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED
+rainfall,sum_across_stations,Rejected candidate because value scales with station count and double-counts spatial coverage,2,not approved,equal,False,False,True,REJECTED
+wind_speed,regional_station_mean,Equal-weight mean in native knots then explicitly convert if required,2,return missing when fewer than two stations,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED
+wind_speed,regional_station_median,Robust deterministic centre,2,return missing when fewer than two stations,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED
+wind_direction,circular_sine_cosine_resultant,Required circular aggregation; arithmetic degree mean is invalid,2,exclude calm/missing direction pairs; return resultant magnitude and coverage count,equal,False,False,True,CANDIDATE_NOT_MODEL_SELECTED

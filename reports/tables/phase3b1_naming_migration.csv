@@ -1,0 +1,7 @@
+old_identifier,old_meaning,new_identifier,new_type
+W0,PM2.5-only reference,FG0_PM25,feature_group
+W1,weather through t-1 sensitivity,LATENCY_T_MINUS_1_SENSITIVITY,timing_rule
+W2 (timing),weather through t-2,LATENCY_T_MINUS_2,timing_rule
+W2 (rainfall group),rainfall candidate,FG_RAIN_DOC_ONLY,non_executable_feature_group
+W3,wind candidate,FG_WIND,feature_group
+W4,all approved weather,FG_ALL_APPROVED_WEATHER,feature_group

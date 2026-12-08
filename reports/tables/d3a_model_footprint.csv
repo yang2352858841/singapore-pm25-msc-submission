@@ -1,0 +1,8 @@
+component,horizon_hours,path,artifact_bytes,artifact_kib,artifact_mib,sha256,tree_count,boosted_rounds,feature_count,objective,tree_method,max_depth,learning_rate,n_jobs
+booster,1,models/strict_replay/fg0_validation_fold_06/fg0_validation_fold_06_h1.ubj,400749,391.3564453125,0.3821840286254883,38fc044c01346cfaa0bdf29eba89d36ec0b370124e770ba056b28fce74e614f0,150,150,96,reg:squarederror,hist,5,0.08,1
+booster,3,models/strict_replay/fg0_validation_fold_06/fg0_validation_fold_06_h3.ubj,401701,392.2861328125,0.38309192657470703,e5a489a7c6db337558349c99bac5d58a9521adfdd612a3ceab5fefe5f1534609,150,150,96,reg:squarederror,hist,5,0.08,1
+booster,6,models/strict_replay/fg0_validation_fold_06/fg0_validation_fold_06_h6.ubj,403401,393.9462890625,0.38471317291259766,9311aae6b138039f96e7828d13847e0f5271c931a9538ff88020db4c4bfa72c8,150,150,96,reg:squarederror,hist,5,0.08,1
+boosters_total,ALL,models/strict_replay/fg0_validation_fold_06,1205851,1177.5888671875,1.149989128112793,,450,450,96,reg:squarederror,hist,5,0.08,1
+pack_directory_total_including_manifest,ALL,models/strict_replay/fg0_validation_fold_06,1230614,1201.771484375,1.173604965209961,,450,450,96,reg:squarederror,hist,5,0.08,1
+manifest,N/A,models/strict_replay/fg0_validation_fold_06/manifest.json,24763,24.1826171875,0.02361583709716797,,,,96,,,,,
+

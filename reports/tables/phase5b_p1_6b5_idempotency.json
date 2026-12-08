@@ -1,0 +1,14 @@
+{
+  "aggregate_output_bytes_unchanged": true,
+  "all_54_cells_reused": true,
+  "model_prediction_calls": 0,
+  "output_sha256": {
+    "outer_metric_summary_sha256": "cf164a0a5f7b5ce1461a50f0034a8f3c11d7998f88c8816a06810862682b229f",
+    "outer_metrics_sha256": "0a0b5c35d576ddf54c04eca45a64a5c880bc7c34d51d50b1bd3f868cd01d913c",
+    "outer_predictions_sha256": "0f15391520f88249f41ef96d6cb7e9cffc66a782dd58397cd4eb1b76334f2c46"
+  },
+  "repeat_pass": true,
+  "run_id": "run_ceffc178f5554b5bf5b4",
+  "schema_version": "phase5b_p1_6b5_aggregation_only_v1",
+  "scientific_fits_executed": 0
+}

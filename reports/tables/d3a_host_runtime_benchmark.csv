@@ -1,0 +1,26 @@
+phase,metric,sample_count,mean,median,p95,standard_deviation,minimum,maximum,unit,definition
+bare_python_worker,resident_set_size,15,31.875260416666666,32.41015625,32.551171875,0.8706588073077534,30.58203125,32.5703125,MiB,"Fresh benchmark worker RSS before NumPy, pandas, XGBoost, or project-runtime imports"
+bare_python_worker,process_complete_latency,15,362.96380000000005,371.4989,392.44151,26.546660422331307,316.4564,398.7819,ms,Parent-observed lifetime of a fresh Python benchmark worker without scientific imports
+cold_process,cold_process_complete_latency,15,2670.0789133333333,2656.8546,2743.55254,46.80722672461815,2582.9725,2756.7509,ms,Parent-observed fresh-process launch through completed ForecastResult and worker exit
+cold_process,cold_startup_overhead,15,2028.8083333333334,2009.0950000000003,2091.66259,38.05226469310086,1964.1243999999997,2092.4209,ms,"Fresh-process complete latency minus in-worker request latency; includes interpreter, imports, and IPC"
+cold_process,runtime_import_latency,15,1397.8471,1388.5429,1437.9143,20.914526615728104,1374.3592,1442.9305,ms,In-worker import of current forecasting runtime and request contract
+cold_process,cold_first_request_latency,15,641.27058,645.2337,660.94438,16.298142017823455,616.6268,664.33,ms,First ForecastResult request inside each fresh imported process
+warm_process,request_total,50,553.153318,547.579,583.3704,17.407521316815433,530.027,606.8922,ms,Complete ForecastResult call in a warm Python process; current runtime still revalidates and reloads models
+warm_process,model_load,50,23.385565999999997,22.81245,27.006494999999997,3.542528969916542,20.6272,45.3582,ms,"Manifest/feature-contract validation, model checksums, and three native booster loads"
+warm_process,history_load,50,463.1753,460.66565,484.73437,11.36119484279353,444.2597,495.0307,ms,Bounded development CSV read through t-1 and retention of the final 168 hours
+warm_process,feature_build,50,43.63091,40.7086,71.13959499999989,12.456524369086791,36.1869,92.4898,ms,Existing authoritative five-region FG0 feature construction
+warm_process,feature_construction,50,506.80620999999996,502.42985,536.54781,16.255268378028546,487.1883,561.6928,ms,History load plus FG0 feature construction
+warm_process,dmatrix_build,50,6.069402,6.01185,6.985965,0.7446941408828904,5.181,10.064400000000001,ms,Three five-by-96 DMatrix constructions
+warm_process,booster_predict,50,6.195032,5.9626,6.930155,1.6773193118953658,5.1251,17.2361,ms,Three native booster prediction calls
+warm_process,inference,50,12.264434,11.976,13.17988,2.3192275983400252,10.4475,27.3005,ms,DMatrix construction plus booster prediction
+warm_process,other_request,50,10.697108000000004,10.383600000000001,12.551774999999946,0.9893916840283667,9.032499999999914,13.015199999999822,ms,"Configuration, validation, result assembly, and uninstrumented request work"
+warm_process,process_cpu,50,1723.125,1734.375,2031.25,202.13011854107387,1171.875,2109.375,ms,Process CPU time consumed by one complete request
+warm_process,effective_single_core_cpu_percent,50,311.7744180947187,319.11297844407835,367.72707889040646,37.52744856785278,216.79616932846884,395.2185372319048,percent,Process CPU time divided by wall time; 100 percent approximates one fully used core
+warm_process,rss_before_model_load_bytes,50,297.10375,297.701171875,302.5462890625,4.6275487802774435,285.8125,303.56640625,MiB,RSS immediately before each model-pack load in the warm process
+warm_process,rss_after_model_load_bytes,50,297.541875,298.109375,302.632421875,4.298066859864309,286.4765625,303.6328125,MiB,RSS immediately after three verified boosters are loaded
+warm_process,model_load_rss_delta_bytes,50,0.438125,0.240234375,1.3525390624999998,0.4913360184109065,0.00390625,2.37109375,MiB,Observed RSS change across model-pack validation and three booster loads
+warm_process,peak_rss_during_request_bytes,50,334.760625,334.44921875,339.8435546875,3.427405480634446,327.7109375,340.80078125,MiB,Peak sampled RSS during one complete request
+warm_process,rss_after_request_bytes,50,297.466484375,297.78125,302.6125,4.2648833035714295,287.62890625,303.54296875,MiB,RSS after each complete warm request
+warm_process,warm_steady_state_rss,1,302.578125,302.578125,302.578125,0.0,302.578125,302.578125,MiB,Process RSS after warmups and all measured requests
+warm_process,warm_worker_process_complete_latency,1,31538.5645,31538.5645,31538.5645,0.0,31538.5645,31538.5645,ms,Parent-observed lifetime of the warm worker including warmups and measured requests
+

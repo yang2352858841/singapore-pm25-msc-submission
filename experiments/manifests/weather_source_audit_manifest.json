@@ -1,0 +1,181 @@
+{
+  "active_split_version": "phase2_chronological_v2_horizon_purged",
+  "annual_archives_downloaded": 0,
+  "audit_version": "phase3_2_weather_source_gate_v1",
+  "blocking_conditions_before_model_training": [
+    "checksummed bulk annual acquisition",
+    "complete missingness and long-gap audit",
+    "complete station lifecycle and coordinate-history audit",
+    "mapping uncertainty review",
+    "full publication-latency distribution audit",
+    "repeated Phase 3.2 gate"
+  ],
+  "coverage_ranges": {
+    "air_temperature": {
+      "end": "2024-12-31T23:59:00+08:00",
+      "start": "2016-04-15T19:13:59+08:00"
+    },
+    "rainfall": {
+      "end": "2024-12-31T23:55:00+08:00",
+      "start": "2016-12-02T21:49:59+08:00"
+    },
+    "relative_humidity": {
+      "end": "2024-12-31T23:59:00+08:00",
+      "start": "2016-05-17T14:58:59+08:00"
+    },
+    "wind_direction": {
+      "end": "2024-12-31T23:59:00+08:00",
+      "start": "2016-12-01T23:43:59+08:00"
+    },
+    "wind_speed": {
+      "end": "2024-12-31T23:59:00+08:00",
+      "start": "2016-12-08T11:03:59+08:00"
+    }
+  },
+  "final_holdout_evaluated": false,
+  "final_holdout_pm25_values_requested": false,
+  "full_archive_missingness_audit_complete": false,
+  "official_responses_preserved": 106,
+  "output_paths": {
+    "aggregation_candidates": "reports\\tables\\weather_aggregation_candidates.csv",
+    "audit_file_inventory": "reports\\tables\\weather_audit_file_inventory.csv",
+    "feasibility_report": "reports\\weather_data_feasibility_audit.md",
+    "gate_review": "reports\\weather_data_gate_review.md",
+    "mapping_uncertainty": "reports\\tables\\weather_mapping_uncertainty.csv",
+    "missingness": "reports\\tables\\weather_missingness.csv",
+    "missingness_figure": "reports\\figures\\weather_missingness_by_variable.svg",
+    "pm25_overlap": "reports\\tables\\weather_pm25_overlap.csv",
+    "publication_availability": "reports\\tables\\weather_publication_availability.csv",
+    "rq_impact": "reports\\tables\\weather_rq_impact.csv",
+    "sample_response_inventory": "reports\\tables\\weather_sample_response_inventory.csv",
+    "source_inventory": "reports\\tables\\weather_source_inventory.csv",
+    "station_inventory": "reports\\tables\\weather_station_inventory.csv",
+    "station_map": "reports\\figures\\weather_station_map.svg",
+    "station_region_mapping": "reports\\tables\\weather_station_region_mapping.csv",
+    "temporal_coverage": "reports\\tables\\weather_temporal_coverage.csv",
+    "temporal_coverage_figure": "reports\\figures\\weather_temporal_coverage.svg",
+    "timestamp_semantics": "reports\\tables\\weather_timestamp_semantics.csv",
+    "variable_gate_decisions": "reports\\tables\\weather_variable_gate_decisions.csv",
+    "variable_inventory": "reports\\tables\\weather_variable_inventory.csv"
+  },
+  "output_sha256": {
+    "aggregation_candidates": "40720b3321d7ca69e4997580ee968742b573c49a2fcc1bb3788afb7d6a8e7912",
+    "audit_file_inventory": "0394a1e02f0db885e80fe71a54fd9eaa7d60ef0540ce980ab63b441872672ae2",
+    "feasibility_report": "94eb6a3165cf68df555d870fdda4cc33b8e94f35fe202c18ad9b0ea374094bae",
+    "gate_review": "104bc24984068a5d9bb902eddd00bafff3117b7297428fbeac3b5f48ed29357a",
+    "mapping_uncertainty": "e8bf5efcae14ae20ed60d5eecde5960e1a6a4232502f0ab6c1e699e7b6cec198",
+    "missingness": "1bad2eba0fbed0907d343ee62cf1d4fbf3ee417c65068b552a3c915e115b5be3",
+    "missingness_figure": "bc28380e56d6d9c24e3e8b38c984797f7996eb1c0f6053dc3bbd3936c7af2bd4",
+    "pm25_overlap": "39da38f2cdffe1d24c42ab09abf1b71b91596dac67ac5a9bde92fac606767876",
+    "publication_availability": "3aaf25b929d67f527ccd6f439bcf30adbdb35b3236d48ac568f0125486559f94",
+    "rq_impact": "ac42e3bebbc0ac37faf3541c6b596180e75ec09c97ad288aa865ecf6e17415e7",
+    "sample_response_inventory": "a36622faa61b0c99c4c31dc1121455d2a5c8ed5e3e2b38e791f28bbfd6b06141",
+    "source_inventory": "2e3f2ad0883afc96904d74c77a5a2ee830d3c749930ef3c8db99ad11192f15a9",
+    "station_inventory": "87692b90da632a94fc999b8ad34a5ac22c5574053415c349e6ae4e1000b0bca8",
+    "station_map": "b85c6032f9e40925f3af52ffcff5402f16f5f6d6b78ad319a671c03dd42d18ae",
+    "station_region_mapping": "befb826079407612a939b1d83da2943b6760fb24ef5dbd730636a5bc21c3292d",
+    "temporal_coverage": "b43ed8a134fb3b0d792b635e98f963383404cfce80443a0297d6e1146270fb6c",
+    "temporal_coverage_figure": "c1b1925a3e0f21bb46131cc0f80ed748a1ccb20763b48abae435f53be7aad353",
+    "timestamp_semantics": "f18e9bc896e6c36baf8396405e94103219203e1823b10b1b90e433830a53a58b",
+    "variable_gate_decisions": "a1d47ae9f8bf88eed534f1c150d15dac6bfeb0fb9384312e852c450b6b4800c6",
+    "variable_inventory": "c479dc0504a62fed3312489450ea1708fb47919dd1f579d378c5603575836775"
+  },
+  "overall_verdict": "CONDITIONAL GO",
+  "phase3_3_data_ingestion_qc_approved": true,
+  "phase3_3_weather_feature_or_model_training_approved": false,
+  "primary_pm25_scenario": "scenario_b_one_hour_observation_latency",
+  "raw_pm25_sha256_after": "463bc213c94f0775358a202240f6f0d89aed1f83c9744611a068a8bc7fbe2a69",
+  "raw_pm25_sha256_before": "463bc213c94f0775358a202240f6f0d89aed1f83c9744611a068a8bc7fbe2a69",
+  "recommended_common_period": {
+    "end": "2024-12-31T23:00:00+08:00",
+    "start": "2017-01-01T00:00:00+08:00"
+  },
+  "recommended_weather_scenario": "W2",
+  "sample_manifest_path": "data\\audit\\weather_samples\\20260715T181500+0800\\sample_manifest.json",
+  "sample_manifest_sha256": "5d61d9b0eb689bbaa55eebe3bc149ad5f0ed5063909a6f705ca417acd8f1a85a",
+  "shap_performed": false,
+  "streamlit_work_performed": false,
+  "thresholds": {
+    "approval_requires_documented_timestamp_timezone": true,
+    "approval_requires_full_missingness_and_long_gap_audit": true,
+    "approval_requires_official_licence": true,
+    "approval_requires_reproducible_mapping": true,
+    "coordinate_bounds": {
+      "latitude_max": 1.5,
+      "latitude_min": 1.1,
+      "longitude_max": 104.1,
+      "longitude_min": 103.55
+    },
+    "frozen_before_data_review": true,
+    "mapping_uncertainty": {
+      "maximum_nearest_centroid_distance_km": 25.0,
+      "minimum_first_to_second_centroid_margin_km": 3.0
+    },
+    "maximum_sampled_duplicate_fraction": 0.0,
+    "minimum_full_years_overlap_for_approval": 5,
+    "minimum_full_years_overlap_for_conditional_approval": 3,
+    "minimum_fully_supported_existing_validation_folds": 3,
+    "minimum_sampled_region_coverage_fraction": 1.0,
+    "minimum_sampled_timestamp_completeness_fraction": 0.95,
+    "reject_if_timestamp_cannot_be_ordered": true,
+    "reject_if_unit_is_unverified": true
+  },
+  "variable_decisions": [
+    {
+      "approved_aggregation_rule": "regional_station_median (primary candidate)",
+      "approved_date_range": "2017-01-01T00:00:00+08:00 to 2024-12-31T23:00:00+08:00",
+      "approved_information_cutoff": "W2 observations through t-2; W1 sensitivity only after latency audit",
+      "decision": "CONDITIONALLY APPROVED",
+      "evidence": "NEA/data.gov.sg annual collection metadata, row-count queries and multi-year real-time point samples",
+      "reason": "Official bulk archive and coordinates exist for a restricted 2017-2024 common period; full missingness/long-gap scan and 2025 retrieval are not complete",
+      "restrictions": "No weather model training until bulk checksum, full station history, complete missingness/gap audit and deterministic mapping review pass",
+      "unresolved_risks": "WEATHER PUBLICATION LATENCY NOT DOCUMENTED; TIMESTAMP SEMANTICS NOT DOCUMENTED; nearest-centroid mapping is not an official membership map",
+      "variable": "air_temperature"
+    },
+    {
+      "approved_aggregation_rule": "regional_station_median (primary candidate)",
+      "approved_date_range": "2017-01-01T00:00:00+08:00 to 2024-12-31T23:00:00+08:00",
+      "approved_information_cutoff": "W2 observations through t-2; W1 sensitivity only after latency audit",
+      "decision": "CONDITIONALLY APPROVED",
+      "evidence": "NEA/data.gov.sg annual collection metadata, row-count queries and multi-year real-time point samples",
+      "reason": "Official bulk archive and coordinates exist for a restricted 2017-2024 common period; full missingness/long-gap scan and 2025 retrieval are not complete",
+      "restrictions": "No weather model training until bulk checksum, full station history, complete missingness/gap audit and deterministic mapping review pass",
+      "unresolved_risks": "WEATHER PUBLICATION LATENCY NOT DOCUMENTED; TIMESTAMP SEMANTICS NOT DOCUMENTED; nearest-centroid mapping is not an official membership map",
+      "variable": "relative_humidity"
+    },
+    {
+      "approved_aggregation_rule": "mean/max of per-station hourly sums plus recent-rain indicator",
+      "approved_date_range": "2017-01-01T00:00:00+08:00 to 2024-12-31T23:00:00+08:00",
+      "approved_information_cutoff": "W2 observations through t-2; W1 sensitivity only after latency audit",
+      "decision": "CONDITIONALLY APPROVED",
+      "evidence": "NEA/data.gov.sg annual collection metadata, row-count queries and multi-year real-time point samples",
+      "reason": "Official bulk archive and coordinates exist for a restricted 2017-2024 common period; full missingness/long-gap scan and 2025 retrieval are not complete",
+      "restrictions": "No weather model training until bulk checksum, full station history, complete missingness/gap audit and deterministic mapping review pass",
+      "unresolved_risks": "WEATHER PUBLICATION LATENCY NOT DOCUMENTED; TIMESTAMP SEMANTICS NOT DOCUMENTED; nearest-centroid mapping is not an official membership map",
+      "variable": "rainfall"
+    },
+    {
+      "approved_aggregation_rule": "regional_station_median in knots",
+      "approved_date_range": "2017-01-01T00:00:00+08:00 to 2024-12-31T23:00:00+08:00",
+      "approved_information_cutoff": "W2 observations through t-2; W1 sensitivity only after latency audit",
+      "decision": "CONDITIONALLY APPROVED",
+      "evidence": "NEA/data.gov.sg annual collection metadata, row-count queries and multi-year real-time point samples",
+      "reason": "Official bulk archive and coordinates exist for a restricted 2017-2024 common period; full missingness/long-gap scan and 2025 retrieval are not complete",
+      "restrictions": "No weather model training until bulk checksum, full station history, complete missingness/gap audit and deterministic mapping review pass",
+      "unresolved_risks": "WEATHER PUBLICATION LATENCY NOT DOCUMENTED; TIMESTAMP SEMANTICS NOT DOCUMENTED; nearest-centroid mapping is not an official membership map",
+      "variable": "wind_speed"
+    },
+    {
+      "approved_aggregation_rule": "circular sine/cosine mean plus resultant magnitude",
+      "approved_date_range": "2017-01-01T00:00:00+08:00 to 2024-12-31T23:00:00+08:00",
+      "approved_information_cutoff": "W2 observations through t-2; W1 sensitivity only after latency audit",
+      "decision": "CONDITIONALLY APPROVED",
+      "evidence": "NEA/data.gov.sg annual collection metadata, row-count queries and multi-year real-time point samples",
+      "reason": "Official bulk archive and coordinates exist for a restricted 2017-2024 common period; full missingness/long-gap scan and 2025 retrieval are not complete",
+      "restrictions": "No weather model training until bulk checksum, full station history, complete missingness/gap audit and deterministic mapping review pass",
+      "unresolved_risks": "WEATHER PUBLICATION LATENCY NOT DOCUMENTED; TIMESTAMP SEMANTICS NOT DOCUMENTED; nearest-centroid mapping is not an official membership map",
+      "variable": "wind_direction"
+    }
+  ],
+  "weather_model_training_performed": false
+}

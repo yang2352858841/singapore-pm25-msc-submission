@@ -1,0 +1,2183 @@
+{
+  "code_hash": "cc528091a2e158f843d4f3080f55446e7ef64e40d7c46fa6fea078b453cfee49",
+  "contract_path": "configs/phase5b_p1_6b2_bounded_population_v1.json",
+  "contract_sha256": "f0c1716d176f77f6716de858f5e76c350d5a35355603d30516575bae500a7f0a",
+  "definition": {
+    "boundaries": {
+      "bounded_loader_end_exclusive": "2024-12-02T19:00:00+08:00",
+      "earliest_context": "2016-12-25T00:00:00+08:00",
+      "holdout_start": "2025-05-31T19:00:00+08:00",
+      "maximum_target_time": "2024-12-02T18:00:00+08:00",
+      "maximum_validation_issue_time": "2024-12-02T12:00:00+08:00",
+      "training_issue_start": "2017-01-01T00:00:00+08:00"
+    },
+    "canonical_order": [
+      "issue_time_sgt",
+      "region_alphabetical"
+    ],
+    "configuration": "tcn_01",
+    "construction": "SequenceBuilder.targets on each hourly issue from training_issue_start through last authorised validation issue; drop missing targets only; unchanged stage partition_rows",
+    "execution_provenance": "population contract bytes + executor code + amendment + plan + required runtime bind the successor execution identity",
+    "family": "TCN",
+    "final_holdout_access_allowed": false,
+    "fit_count": 91,
+    "fit_provenance": "all 91 frozen fit records retained; 54 cell-stage identities; retained FG0 keys/targets checked for all 18 outer cells",
+    "hash_algorithm": "sha256(UTF8 compact JSON ordered columns + pandas.hash_pandas_object(index=False) uint64 little-endian bytes); runtime pandas/numpy pinned",
+    "maximum_fit_epochs": 2730,
+    "missingness": {
+      "history": "timestamp-bound uint8 observed masks; 1 finite, 0 NaN; fixed north/south/east/west/central order",
+      "mask_hash_columns": [
+        "timestamp_sgt",
+        "north_observed",
+        "south_observed",
+        "east_observed",
+        "west_observed",
+        "central_observed"
+      ],
+      "targets": "drop NaN targets only; retain missing input histories; counts and keys hash-bound"
+    },
+    "neural_order": [
+      "issue_time_sgt",
+      "north",
+      "south",
+      "east",
+      "west",
+      "central"
+    ],
+    "normalisation": {
+      "history_values": "float64; preserve NaN; no imputation",
+      "horizon_hours": "int64; exact value preserved",
+      "index": "excluded from hashes; reset after validated ordering",
+      "input_order": "reject unordered/duplicate history or neural rows before canonical comparison sort",
+      "region": "object string; fixed five-region allowlist",
+      "target_pm25_ugm3": "float64; finite and nonnegative",
+      "timestamps": "timezone-aware exact hours; datetime64[ns, Asia/Singapore]; convert via UTC; no flooring"
+    },
+    "plan_id": "7ce43090c956332242e87503c1325cd75cb221f0155c8b5d15a294409686cbe0",
+    "protocol_hash": "45f64b34cb44425c35c2d69a485cca9f265edb01374ec120210e0893b3595e54",
+    "protocol_version": "phase5b_deep_temporal_v1_1_compute_amendment",
+    "row_key_columns": [
+      "issue_time_sgt",
+      "target_time_sgt",
+      "region",
+      "horizon_hours"
+    ],
+    "schema_version": "phase5b_bounded_population_v1",
+    "stages": [
+      "epoch",
+      "inner",
+      "outer"
+    ],
+    "target_hash_columns": [
+      "issue_time_sgt",
+      "target_time_sgt",
+      "region",
+      "horizon_hours",
+      "target_pm25_ugm3"
+    ]
+  },
+  "final_holdout_accessed": false,
+  "gru_matched_population": {
+    "cell_count": 91,
+    "gru_plan_id": "5fba4f14a6716c1f53260bc78379e19e215fd4a7c35f93f48e1156df26ab79d6",
+    "only_family_configuration_and_dependency_ids_differ": true,
+    "status": "PASS",
+    "tcn_population_plan_id": "7ce43090c956332242e87503c1325cd75cb221f0155c8b5d15a294409686cbe0"
+  },
+  "identity": {
+    "history": {
+      "end": "2024-12-02T18:00:00+08:00",
+      "frame_hash": "6e7bbf35b0054a779247de44fb775da9536f13c30d799c55c0718dcdc075f232",
+      "missing_counts": {
+        "central": 4,
+        "east": 4,
+        "north": 4,
+        "south": 4,
+        "west": 4
+      },
+      "missingness_hash": "46361ebe53815cfa287a19652d4bb473f3abb6e9773b2cfbb0a5057625e61a97",
+      "row_count": 69595,
+      "start": "2016-12-25T00:00:00+08:00"
+    },
+    "population_hash": "5d6e4a52f6214b0733ea75e483452bf08c1715550fa21ed397aa7e58dc9846ae",
+    "populations": [
+      {
+        "dtypes": {
+          "horizon_hours": "int64",
+          "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+          "region": "object",
+          "target_pm25_ugm3": "float64",
+          "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+        },
+        "horizon_hours": 1,
+        "maximum_issue_time": "2024-12-02T12:00:00+08:00",
+        "maximum_target_time": "2024-12-02T13:00:00+08:00",
+        "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+        "missing_target_exclusions": 20,
+        "missing_targets": 0,
+        "row_count": 347085,
+        "row_hash": "bc9c79db91c7717ac1815e1d1aaf66c7db848ce9dbc4eb154b9c3fb6d1305903",
+        "target_hash": "ef669bbddd8ef2ffc0a8559ff0605aa1b0389bcc378be602f7c03941f7b7c995"
+      },
+      {
+        "dtypes": {
+          "horizon_hours": "int64",
+          "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+          "region": "object",
+          "target_pm25_ugm3": "float64",
+          "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+        },
+        "horizon_hours": 3,
+        "maximum_issue_time": "2024-12-02T12:00:00+08:00",
+        "maximum_target_time": "2024-12-02T15:00:00+08:00",
+        "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+        "missing_target_exclusions": 20,
+        "missing_targets": 0,
+        "row_count": 347085,
+        "row_hash": "8a1e18d5b73b777b29f9a04fc27f1a208e62f4619f22171732e8c3abd440e77d",
+        "target_hash": "e370b6702aa419bca6c3c949900a3728f3ced43cc1cef28dcd0680f872891fad"
+      },
+      {
+        "dtypes": {
+          "horizon_hours": "int64",
+          "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+          "region": "object",
+          "target_pm25_ugm3": "float64",
+          "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+        },
+        "horizon_hours": 6,
+        "maximum_issue_time": "2024-12-02T12:00:00+08:00",
+        "maximum_target_time": "2024-12-02T18:00:00+08:00",
+        "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+        "missing_target_exclusions": 20,
+        "missing_targets": 0,
+        "row_count": 347085,
+        "row_hash": "5b9d61c221a430041185f177c12024aed8f470396e49a96d69e68032b4cf15be",
+        "target_hash": "8b8b03ccc54d421c98c1e9b0660f7196855d0760580aa1c98c70d45bedb3bd38"
+      }
+    ],
+    "stages": [
+      {
+        "fold": "validation_fold_01",
+        "horizon_hours": 1,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-02-10T18:00:00+08:00",
+          "maximum_target_time": "2023-02-10T19:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 267795,
+          "row_hash": "c151da6e7ca3e581dba6bec10dc9be196d57def3ea695fb629dd0e229e544672",
+          "target_hash": "de7d6d72d2b1475c5aa0161b7f5a2e5501f3bb5b78a1f535d02e81b14b59def1"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-03-13T00:00:00+08:00",
+          "maximum_target_time": "2023-03-13T01:00:00+08:00",
+          "minimum_issue_time": "2023-02-11T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "1442e31811c15ee6645128612b434370331a9095c955b3d49efd3463dff8956a",
+          "target_hash": "8a884c0c8b3fe343897af2c669acdac58086328a70e6fc514389e643491bbfc9"
+        }
+      },
+      {
+        "fold": "validation_fold_01",
+        "horizon_hours": 1,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-03-13T00:00:00+08:00",
+          "maximum_target_time": "2023-03-13T01:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 271425,
+          "row_hash": "a6b9a914032a9f195332da8d1e02029cf1fa778ccf5555d924d955d30fde8400",
+          "target_hash": "ad26b35f210a8f69a71a84e4749f72f2dfc52a53d57a915b5d3868aaf7130e10"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T06:00:00+08:00",
+          "maximum_target_time": "2023-06-11T07:00:00+08:00",
+          "minimum_issue_time": "2023-03-13T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "42cd2a7a372ba5ecab01bcf275477309f7acfaf4dd78674c9a385524be8dbeef",
+          "target_hash": "6f1c93f7a381c6c9c7493e62f2f1b41f3347b47cdc50ff3d65d92a8467a7c974"
+        }
+      },
+      {
+        "fold": "validation_fold_01",
+        "horizon_hours": 1,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T06:00:00+08:00",
+          "maximum_target_time": "2023-06-11T07:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 282255,
+          "row_hash": "e36ea43740f0866e78b52058ddc111447258a6399e3fd3abbb7682cf3fd456c8",
+          "target_hash": "37ea7601b34ef9923b6ce00ce26d05cd129345b22dc6c43cb19997f5e0da1640"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T12:00:00+08:00",
+          "maximum_target_time": "2023-09-09T13:00:00+08:00",
+          "minimum_issue_time": "2023-06-11T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "49c29d67cc0c623d0effc3b6c5758d53713c959a68eb3d49001595753a0c39af",
+          "target_hash": "c26b912a7fb88c9a36daff78661ce9ecd8f6907bf3b2d358bccb019cd15f09a0"
+        }
+      },
+      {
+        "fold": "validation_fold_02",
+        "horizon_hours": 1,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-05-11T18:00:00+08:00",
+          "maximum_target_time": "2023-05-11T19:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 278595,
+          "row_hash": "5a9de9cead1c01121c232d8a5cb575a45f469ef301a831e12b5bec385de981b1",
+          "target_hash": "98a50f563ea958f88aae44ddec503ea06966eeef29e97cb4b14798d420522f72"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T00:00:00+08:00",
+          "maximum_target_time": "2023-06-11T01:00:00+08:00",
+          "minimum_issue_time": "2023-05-12T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "3c5a26909ff7cf73496135083a58d6ed97bccad49e96b0e494c0531a6429500b",
+          "target_hash": "b88a2713cd1ac10b47a7893a4a3d778c89d4d5f3e8e809901229ec6e9aa44ae9"
+        }
+      },
+      {
+        "fold": "validation_fold_02",
+        "horizon_hours": 1,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T00:00:00+08:00",
+          "maximum_target_time": "2023-06-11T01:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 282225,
+          "row_hash": "347ff046d2801994efdf943d5fbd9949c67746adc023bb850e0ad4224bc76f4f",
+          "target_hash": "1e60ff6ccf677740916b9615a1fe8882847cff1c08b5b4a7c1b0d529375d386e"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T06:00:00+08:00",
+          "maximum_target_time": "2023-09-09T07:00:00+08:00",
+          "minimum_issue_time": "2023-06-11T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "d87c270218ed9c65ed15fd2307cf2e1f9355eaab49bf628c40285e225126db6f",
+          "target_hash": "6fe4bdecb686725372e8dbbf7f996334f3b35ff57b367ed7a849f140d8ded955"
+        }
+      },
+      {
+        "fold": "validation_fold_02",
+        "horizon_hours": 1,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T06:00:00+08:00",
+          "maximum_target_time": "2023-09-09T07:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 293055,
+          "row_hash": "fbff40d38e6e0ef7f44597610311fed0dbb4f3bd1e5259e3c12cea17c3600ea5",
+          "target_hash": "c6803d9fbff7c8dc6738e62d1e9dc11fdb5408b9a4a297b5fc63cf0422eff2c8"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T12:00:00+08:00",
+          "maximum_target_time": "2023-12-08T13:00:00+08:00",
+          "minimum_issue_time": "2023-09-09T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "5f6cf615421a8fd73b4e749e620964a12379a4c306b8d623e2f98f25f899031c",
+          "target_hash": "146db7645e273cfd6e77bc651365045fd908df7702819272bee0c3b1a53e0adf"
+        }
+      },
+      {
+        "fold": "validation_fold_03",
+        "horizon_hours": 1,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-08-09T18:00:00+08:00",
+          "maximum_target_time": "2023-08-09T19:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 289395,
+          "row_hash": "0da849219046f84eecf852c694f81a0701052069b253b8bccc0e2bdb4f6169c4",
+          "target_hash": "ae9066c95dff64bf9a8b14f43f7b3d227440af1a64dadca028947ac246a62ef2"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T00:00:00+08:00",
+          "maximum_target_time": "2023-09-09T01:00:00+08:00",
+          "minimum_issue_time": "2023-08-10T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "5b2f944e230d4ab19f36bb64438545a4bdd3148f4e1d37a79258c48b8ed7da6b",
+          "target_hash": "53cb7dbbc9968370d10fc5ba1235ea2210c6900083f5ebe3d840f42e53e51db1"
+        }
+      },
+      {
+        "fold": "validation_fold_03",
+        "horizon_hours": 1,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T00:00:00+08:00",
+          "maximum_target_time": "2023-09-09T01:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 293025,
+          "row_hash": "6613a08d3343447d9ccc4d7fa6526937e16ef7637e757747ef88466319adbd99",
+          "target_hash": "4be6cb930322dff2043b0596838e19dbafe61507b70f24d86a9db521820fa54c"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T06:00:00+08:00",
+          "maximum_target_time": "2023-12-08T07:00:00+08:00",
+          "minimum_issue_time": "2023-09-09T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "5eb67a7092861e1856541ceefc5509f12e26ee6c33b5427b72139f345a837830",
+          "target_hash": "b76aadb3845c2bb930c695733c77f99edef717db24f0c4a3f4ba482d895b19f8"
+        }
+      },
+      {
+        "fold": "validation_fold_03",
+        "horizon_hours": 1,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T06:00:00+08:00",
+          "maximum_target_time": "2023-12-08T07:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 303855,
+          "row_hash": "64af43b142bc323c4890d6919e3d3a970fc92036f8e6c87f922067e417c58917",
+          "target_hash": "14642e84c73efdc07d89c8367dd90a2b56be0cdce8f5f61d1e6e46751f893eed"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T12:00:00+08:00",
+          "maximum_target_time": "2024-03-07T13:00:00+08:00",
+          "minimum_issue_time": "2023-12-08T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "9c3f1c3ab57d1b4195017c627aa3f66b998b86f3c220d885b61b2654d7593bc5",
+          "target_hash": "c8f9ffaee950fedb28c91a675f22e5707783f3a9c7b34dd93db675a2a54a6e28"
+        }
+      },
+      {
+        "fold": "validation_fold_04",
+        "horizon_hours": 1,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-11-07T18:00:00+08:00",
+          "maximum_target_time": "2023-11-07T19:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 300195,
+          "row_hash": "1bc48fb3e04ef569b107cc6e4fedf1479ab84b59bf8d371ec595b2eeb2734c41",
+          "target_hash": "45dd05b6c70cba8d2c52f4e88806683d2f3853a8dfa1761ac6d282405c3c183e"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T00:00:00+08:00",
+          "maximum_target_time": "2023-12-08T01:00:00+08:00",
+          "minimum_issue_time": "2023-11-08T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "4a9a222bc22e5a4d30fe13a81f4ebd98b73ffa2f51461813cee62a5a06d6169c",
+          "target_hash": "c2a0e81bfca2987a38fa82c1953475fb0bbf4778bacabccd33da857c335e57eb"
+        }
+      },
+      {
+        "fold": "validation_fold_04",
+        "horizon_hours": 1,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T00:00:00+08:00",
+          "maximum_target_time": "2023-12-08T01:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 303825,
+          "row_hash": "e81395484338b19eb521a7bb334f61d0c9ff816329df48649b650e17b4194ed6",
+          "target_hash": "6b300b755d78ff723a70fbc2a60c46bb7503508cd9ebb573c822fa36220cef06"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T06:00:00+08:00",
+          "maximum_target_time": "2024-03-07T07:00:00+08:00",
+          "minimum_issue_time": "2023-12-08T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "12b2dfb839c8bf1e4f94ea302895baa6038f113f0bfb322bb664976ef55deb0d",
+          "target_hash": "2c3a75aef2dec136e76014ea1212d8e879abcd3510de322713a4057b371f39d8"
+        }
+      },
+      {
+        "fold": "validation_fold_04",
+        "horizon_hours": 1,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T06:00:00+08:00",
+          "maximum_target_time": "2024-03-07T07:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 314655,
+          "row_hash": "4acb6d4452c2b9f6cc79f729dad2c47978d5d167062e4aff43e3e8b9a2316e2b",
+          "target_hash": "c3f760b3da3e10ac15e1fa0954fec763064043a713d21d04e2874386d506b4e6"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T12:00:00+08:00",
+          "maximum_target_time": "2024-06-05T13:00:00+08:00",
+          "minimum_issue_time": "2024-03-07T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "32c8eea89231f8b2ecbacd5c705ec9785a0a529abfa62aeb0278f216b1624613",
+          "target_hash": "7afcc627a25116ef7b0eff15e3a80e58ed2c1ca93a82d47c4133e9c462685080"
+        }
+      },
+      {
+        "fold": "validation_fold_05",
+        "horizon_hours": 1,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-02-05T18:00:00+08:00",
+          "maximum_target_time": "2024-02-05T19:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 310995,
+          "row_hash": "79e9ee4c4461ce4407addab9c8cd3ad310be428c2c0a8236f44b63808a75bbed",
+          "target_hash": "db55ebdff5185ec1abd58f0de2a8a9bf06aea637afa0f820505a8fdb01877124"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T00:00:00+08:00",
+          "maximum_target_time": "2024-03-07T01:00:00+08:00",
+          "minimum_issue_time": "2024-02-06T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "67ec3cdde2d4f6116667ffd1f3e0bd3c9796508996cbe49a02da3714d8eb472d",
+          "target_hash": "3ceddea28b5e181a3de17cb0c8226c05e8ed58ca3d38e7e5a35f1836ff274626"
+        }
+      },
+      {
+        "fold": "validation_fold_05",
+        "horizon_hours": 1,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T00:00:00+08:00",
+          "maximum_target_time": "2024-03-07T01:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 314625,
+          "row_hash": "f5d1070aee51a12529931dbac6ad33aaaab6adca49e35c0193f7ae3f69a9b2b6",
+          "target_hash": "7c3c807dcb026de7303f7e9f27468eb936cf8838bade37c81264aac2d0c23c1f"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T06:00:00+08:00",
+          "maximum_target_time": "2024-06-05T07:00:00+08:00",
+          "minimum_issue_time": "2024-03-07T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "8c65e855dfa2c4ef6d8c27e02a83428d6795a753c859be632cf5afd6110a8b0d",
+          "target_hash": "e8dfa566f38a6fa9aa73df2f4f2e992c9b9537bed62b1d465ffba8c2f046d5c0"
+        }
+      },
+      {
+        "fold": "validation_fold_05",
+        "horizon_hours": 1,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T06:00:00+08:00",
+          "maximum_target_time": "2024-06-05T07:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 325455,
+          "row_hash": "00647b57b13c375d5b936213d6128c8c02c1a3ba1794beaa55560f9436a3d50b",
+          "target_hash": "39aaa5c9527d5d663ac3bbab0d983d0c8b9f0eccf52a907ff6302b86aabac37d"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-09-03T12:00:00+08:00",
+          "maximum_target_time": "2024-09-03T13:00:00+08:00",
+          "minimum_issue_time": "2024-06-05T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "cd9875cdc197e62a75e6ed23e5f031d5ade448d8b550082ba61050726d2ba46a",
+          "target_hash": "40db1ac53591ac1781b9dbb0009ecf7aed9d4be797712a08980448f6fc6e13ed"
+        }
+      },
+      {
+        "fold": "validation_fold_06",
+        "horizon_hours": 1,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-05-05T18:00:00+08:00",
+          "maximum_target_time": "2024-05-05T19:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 321795,
+          "row_hash": "6f3d2f413eeeb4161968783061aae6446391aded8225b9705a2a40b21eb33036",
+          "target_hash": "e0a6a5b13baeeb316034859066c8eaa09fa1a5c65b0a407e479ce726ad8ad5f5"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T00:00:00+08:00",
+          "maximum_target_time": "2024-06-05T01:00:00+08:00",
+          "minimum_issue_time": "2024-05-06T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "8b8bdfcd46ebb7dc57edafb43a1a0d0b565b166ea2f6837b41e339bb1240558f",
+          "target_hash": "d7faaf65ff172aff30c457f083a4456bee8ac30dcf6d202d3d987d0c82274275"
+        }
+      },
+      {
+        "fold": "validation_fold_06",
+        "horizon_hours": 1,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T00:00:00+08:00",
+          "maximum_target_time": "2024-06-05T01:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 325425,
+          "row_hash": "3ade556b94b9da0af1f90bdfac518a6f91acf249218d620f6338b064d91e4c0a",
+          "target_hash": "efe2d7489fdb41795f5796c3499f436f64ffe8bd579cf09b68a7418b39e149a8"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-09-03T06:00:00+08:00",
+          "maximum_target_time": "2024-09-03T07:00:00+08:00",
+          "minimum_issue_time": "2024-06-05T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "fd64b077b38e0ccddbb7e54e5036539cd47ca85631c8d978133618d0749cf99a",
+          "target_hash": "46419150b8afc4ba94fadee2b943eef4fa397b529e8e8361786d165fc7afcc8b"
+        }
+      },
+      {
+        "fold": "validation_fold_06",
+        "horizon_hours": 1,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-09-03T06:00:00+08:00",
+          "maximum_target_time": "2024-09-03T07:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 336255,
+          "row_hash": "aa13ff0e8b40ba054751146c963361195a683b07218ddee77c4466a64a5e7029",
+          "target_hash": "025223a71e4a841d0317d27a1d81e5a03a03b82acb61e1327562c8d3dea0bf5b"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-12-02T12:00:00+08:00",
+          "maximum_target_time": "2024-12-02T13:00:00+08:00",
+          "minimum_issue_time": "2024-09-03T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "872947440ad6aaad653357159cb5a71fc18825f3cbc1d8eac46540f00609df6c",
+          "target_hash": "38331f1209689565c57fb18bc6b99d08986f4e66acc84e0b8ee14fc04256ad99"
+        }
+      },
+      {
+        "fold": "validation_fold_01",
+        "horizon_hours": 3,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-02-10T18:00:00+08:00",
+          "maximum_target_time": "2023-02-10T21:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 267795,
+          "row_hash": "961b56cbc6f0a6d125da8e4bae882fbd1a5bbff9021853dfd685a169dc76447f",
+          "target_hash": "f4bea0a9960dcbd1ada18632b43df9f6ee1fe4fcde18f650e52e007a85a9b3f6"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-03-13T00:00:00+08:00",
+          "maximum_target_time": "2023-03-13T03:00:00+08:00",
+          "minimum_issue_time": "2023-02-11T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "822713bad2f5be0c44b49621d64d7d4c7fa37c7182094398623310b0018877ab",
+          "target_hash": "1c021475bfaf825c6097850133c5819a5f2d5f42f8710faff9491ec4517f27b7"
+        }
+      },
+      {
+        "fold": "validation_fold_01",
+        "horizon_hours": 3,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-03-13T00:00:00+08:00",
+          "maximum_target_time": "2023-03-13T03:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 271425,
+          "row_hash": "022d67de1e48e14809bf0d559f0a32d49c2c651dd55386521d5a4f1a8b345b2f",
+          "target_hash": "777cf94ad17c4f9a4e7ad7a597059cffb14a9f4577e24cfe8c50c1389af4c23f"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T06:00:00+08:00",
+          "maximum_target_time": "2023-06-11T09:00:00+08:00",
+          "minimum_issue_time": "2023-03-13T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "f33a9d474e7f569874fccede3c89cd3fb5528bc54bc4a83dd524ea2d41c0edf4",
+          "target_hash": "346655fd67b0cbec694270cf7096237a677f4166dc4cbbfc752f470af541fbf2"
+        }
+      },
+      {
+        "fold": "validation_fold_01",
+        "horizon_hours": 3,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T06:00:00+08:00",
+          "maximum_target_time": "2023-06-11T09:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 282255,
+          "row_hash": "59fcf67c717105c92d069a73fd5298118c58bb92624376fd5eb13b573e5c880d",
+          "target_hash": "d8e8e6b78d4472dbc0d940af086ca8798c437b2a3ae35c958843d06d9672e5e7"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T12:00:00+08:00",
+          "maximum_target_time": "2023-09-09T15:00:00+08:00",
+          "minimum_issue_time": "2023-06-11T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "0e09a7cd319611579f2d2e56f870057d236d9ef6ae512441ffa642371b553985",
+          "target_hash": "f42db31f7cf250be626dac08537a25a39c537bf3b66afb9e680b5ad4e15cdab1"
+        }
+      },
+      {
+        "fold": "validation_fold_02",
+        "horizon_hours": 3,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-05-11T18:00:00+08:00",
+          "maximum_target_time": "2023-05-11T21:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 278595,
+          "row_hash": "126daa19871f9accf60a49efc6829c40ce38b8e78eae0ad5985dcb5e5a921431",
+          "target_hash": "9985771c7b4210d923b82fce908933475bd2f4a7e34c9bf7b88a3352f30fbb4b"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T00:00:00+08:00",
+          "maximum_target_time": "2023-06-11T03:00:00+08:00",
+          "minimum_issue_time": "2023-05-12T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "2449881d40ae17dd30417d6f7ddf6ab40d843af78513e684602ae682c20e5165",
+          "target_hash": "33936ab0b524de08dff7559370c75eeabf0ad8b8b2175a1b16411f9dd8db9d3a"
+        }
+      },
+      {
+        "fold": "validation_fold_02",
+        "horizon_hours": 3,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T00:00:00+08:00",
+          "maximum_target_time": "2023-06-11T03:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 282225,
+          "row_hash": "fe2f136fac57d9fa5c1a626f686184f3ce80d6a695ed68deff9e0bb9b478c332",
+          "target_hash": "2d139a239fcae4d800e82def2caaaa05a64ab332bf5e94f9d924f80f402af221"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T06:00:00+08:00",
+          "maximum_target_time": "2023-09-09T09:00:00+08:00",
+          "minimum_issue_time": "2023-06-11T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "877d1299024391fe018b7a1e0f24e5de518a25319726d207f7fcbfa874786216",
+          "target_hash": "359e4ce5d4aedd52f07c42091f8d0713c9b1ae550a7c41e0fa8c38f9db570811"
+        }
+      },
+      {
+        "fold": "validation_fold_02",
+        "horizon_hours": 3,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T06:00:00+08:00",
+          "maximum_target_time": "2023-09-09T09:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 293055,
+          "row_hash": "59f1e91a73023e0d6c7995ba412f71ebc0930a39a36178d76eb97c31b72d773a",
+          "target_hash": "373adc46a186425edc4f6c8f693f282390e551a4286e72f6d1b2458fc3c55d34"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T12:00:00+08:00",
+          "maximum_target_time": "2023-12-08T15:00:00+08:00",
+          "minimum_issue_time": "2023-09-09T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "ecd1f87b4dbd46e8bd1989f772a2b8193a6050c4f8a9412dd5a68e3b40127eac",
+          "target_hash": "e3841e2e700e699496771668c4898d677e88c9201d81b68d7c7ddcf783897273"
+        }
+      },
+      {
+        "fold": "validation_fold_03",
+        "horizon_hours": 3,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-08-09T18:00:00+08:00",
+          "maximum_target_time": "2023-08-09T21:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 289395,
+          "row_hash": "ae2e7c05017288728ce6c4db678413a2cb21c578dc5014f905741d24c6a9009e",
+          "target_hash": "17fae910d28dccac9e5bd8935d160b6cfdccf5c410309088744133834f9a4830"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T00:00:00+08:00",
+          "maximum_target_time": "2023-09-09T03:00:00+08:00",
+          "minimum_issue_time": "2023-08-10T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "11acad791f555e675282af0be6a26d12610f12b56f425babbca408d22ae0c34b",
+          "target_hash": "5108a51e2aae8c272c7eddee1414c6df5791f113dacff43ee131204fcb8edb48"
+        }
+      },
+      {
+        "fold": "validation_fold_03",
+        "horizon_hours": 3,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T00:00:00+08:00",
+          "maximum_target_time": "2023-09-09T03:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 293025,
+          "row_hash": "f2030ab492eec461408d7f3da2f795a703e34c2884cc1a8c5398fea227319dd2",
+          "target_hash": "fc5360518a7887bd7bdb9dd9cbef3b97e3fd5d28556776c96908313bd5ab7a94"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T06:00:00+08:00",
+          "maximum_target_time": "2023-12-08T09:00:00+08:00",
+          "minimum_issue_time": "2023-09-09T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "fb5377940bdedf0a0bea48a077727fb0be5d8a25338b6f2f3583bea121c62467",
+          "target_hash": "3c3891bc97230f03e6c22e643ed359d0c4a2c6184f1ab29ac6e5e5d9b31d6485"
+        }
+      },
+      {
+        "fold": "validation_fold_03",
+        "horizon_hours": 3,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T06:00:00+08:00",
+          "maximum_target_time": "2023-12-08T09:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 303855,
+          "row_hash": "c8c2cf03db309b109e3cc0f3a8eea25b731bbd20ad6d6c576976b1bdcfbe6af4",
+          "target_hash": "93859cbfb6da66cc0d4176ecce29d311acb32b258cf94afcdc9e6f08a7a4a82e"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T12:00:00+08:00",
+          "maximum_target_time": "2024-03-07T15:00:00+08:00",
+          "minimum_issue_time": "2023-12-08T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "6e5b20ea49d3022a9e15e7cb75a15befb12e84d3c70e63ec683660fa720cd989",
+          "target_hash": "7c779fa42da95502daf240b1929f821d7f1e4197ae799d1e62d98c86b19bab1f"
+        }
+      },
+      {
+        "fold": "validation_fold_04",
+        "horizon_hours": 3,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-11-07T18:00:00+08:00",
+          "maximum_target_time": "2023-11-07T21:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 300195,
+          "row_hash": "4e091cf122abfc238e96edd883023f087297b001cd854e619492c1be97423c96",
+          "target_hash": "7b624ed2e4542b77dfbfd8485fdfbfc62a338ccd1ee643d1e9c42f9b3def92d4"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T00:00:00+08:00",
+          "maximum_target_time": "2023-12-08T03:00:00+08:00",
+          "minimum_issue_time": "2023-11-08T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "b85f647ff32667ecad96fe7ef02983dd905a97c8b73c3e433395490f4cf67013",
+          "target_hash": "734e0e8c7573b1e67f7609c0e4cccbac5b599d058cde5137ecf3809df0bc9f57"
+        }
+      },
+      {
+        "fold": "validation_fold_04",
+        "horizon_hours": 3,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T00:00:00+08:00",
+          "maximum_target_time": "2023-12-08T03:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 303825,
+          "row_hash": "09cb1fd25f5bbd208b442811d5deabbb41ed04850ac93d36cd5284a147316495",
+          "target_hash": "d655cefa4e4b0459e9d731c206f9aeb42d55c87774866de6b9b7198577d73d8c"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T06:00:00+08:00",
+          "maximum_target_time": "2024-03-07T09:00:00+08:00",
+          "minimum_issue_time": "2023-12-08T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "28082d6e336f403e3a326f378905a3d2cf0cae407cdf9d026a22c17b2aa11535",
+          "target_hash": "710e30b247dd4069bd840d33efba82278c5332b25474f96989fcb406a80422b4"
+        }
+      },
+      {
+        "fold": "validation_fold_04",
+        "horizon_hours": 3,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T06:00:00+08:00",
+          "maximum_target_time": "2024-03-07T09:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 314655,
+          "row_hash": "e4e7afda24cbbcfcf8a7d364d7e11a1f2cd1f01c256d4329a4b9ba13452ab684",
+          "target_hash": "096defbd2e0194c0217102b8e14e865811ba72eb24ceab1fae3c0b7841b5ec04"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T12:00:00+08:00",
+          "maximum_target_time": "2024-06-05T15:00:00+08:00",
+          "minimum_issue_time": "2024-03-07T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "4f53319a8f98494e9ee1dc0891c527a2c9188f0386b10f1df3aa75e56fa71e73",
+          "target_hash": "9750b6e5830be3d753136d902aeeed465a8dae478cc3c4ee36e49a0245d09b59"
+        }
+      },
+      {
+        "fold": "validation_fold_05",
+        "horizon_hours": 3,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-02-05T18:00:00+08:00",
+          "maximum_target_time": "2024-02-05T21:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 310995,
+          "row_hash": "47eb2edaab45fddfbfebb48677f11c8244b68e8407a6f3f6657adec2df26c32b",
+          "target_hash": "7b56e460d00bf576359fe9defcf570e3c9f3f6f22f80d43708dbccec7addeee2"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T00:00:00+08:00",
+          "maximum_target_time": "2024-03-07T03:00:00+08:00",
+          "minimum_issue_time": "2024-02-06T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "5dfd4d60473c6ffb56569f4e66684723d4a9148ca53eb4edb0653dd24722d088",
+          "target_hash": "b61bdfc39f653bb846c64eeb435cad8e8c1526f3577dd4dd0eca2ac6250096c7"
+        }
+      },
+      {
+        "fold": "validation_fold_05",
+        "horizon_hours": 3,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T00:00:00+08:00",
+          "maximum_target_time": "2024-03-07T03:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 314625,
+          "row_hash": "b2b74957d5fe02538412c25ae71dde7c5e6c21b29273d08c913a4ffc1c3307ee",
+          "target_hash": "ae371ee0d69add8cb0026f620b7ae39a7cd0ccff684087dddfe37a497fa7d6bf"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T06:00:00+08:00",
+          "maximum_target_time": "2024-06-05T09:00:00+08:00",
+          "minimum_issue_time": "2024-03-07T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "5a36fdb899f5e6cb14cbd854570b2ffe4a68b4fa995276ee9e577aed0b4b8e48",
+          "target_hash": "9a0f6b90465b2507fb7d4ce907633e0706e146064aa036403dea136e5ebc8bc3"
+        }
+      },
+      {
+        "fold": "validation_fold_05",
+        "horizon_hours": 3,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T06:00:00+08:00",
+          "maximum_target_time": "2024-06-05T09:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 325455,
+          "row_hash": "fb07d7c4865602993f8eb1bcd80395c5f5e4af9c8d4d6474c12def7c89b1d712",
+          "target_hash": "5f4f5afd6bd8beb7bdfd135e568e517fbd1e6ed544a3a5fcf9990c309cb4a712"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-09-03T12:00:00+08:00",
+          "maximum_target_time": "2024-09-03T15:00:00+08:00",
+          "minimum_issue_time": "2024-06-05T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "13dd01e9341246d538571da9ece3866dce9a8aebfc77bba2108e4e2fd87785f8",
+          "target_hash": "ff3d3a8dd059d34ec07327f9c38ea3f0274b2e21cbe1a2ea17ab1162f0d88f99"
+        }
+      },
+      {
+        "fold": "validation_fold_06",
+        "horizon_hours": 3,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-05-05T18:00:00+08:00",
+          "maximum_target_time": "2024-05-05T21:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 321795,
+          "row_hash": "fd7aa2385f83d945467924c8b0759e406d21013f56bd2006f0ab80bb8e17f7c2",
+          "target_hash": "a40340cc22efd83a7bf6113b69a488d3be48fbea3786fa94d02ae9361dc25e5e"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T00:00:00+08:00",
+          "maximum_target_time": "2024-06-05T03:00:00+08:00",
+          "minimum_issue_time": "2024-05-06T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "8c0dd932f6c6e65fd2f69d945a69cd45ec984cbabcc25cb980c1a994030191f4",
+          "target_hash": "b5d70001afe90464f5f938ab90c947924ef17e94e279bc46ee2298210d165cb2"
+        }
+      },
+      {
+        "fold": "validation_fold_06",
+        "horizon_hours": 3,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T00:00:00+08:00",
+          "maximum_target_time": "2024-06-05T03:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 325425,
+          "row_hash": "05f20935c128cb491fa0c7dcea3dbd1cbca6d8e244fc330af550334354d7b0ed",
+          "target_hash": "54899357e209674bd3a97425b98b7d443d8bdda9ce5c06f75338cca742444760"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-09-03T06:00:00+08:00",
+          "maximum_target_time": "2024-09-03T09:00:00+08:00",
+          "minimum_issue_time": "2024-06-05T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "9b6bdda5e8d2b0796a11afd9597e6bb39114d066f36b21d1bb86ff19a5f27f54",
+          "target_hash": "e7d847522a05963ac7325707344c243ad2119c35bbb1c41abd50cbe6f0394b85"
+        }
+      },
+      {
+        "fold": "validation_fold_06",
+        "horizon_hours": 3,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-09-03T06:00:00+08:00",
+          "maximum_target_time": "2024-09-03T09:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 336255,
+          "row_hash": "f709a51fc344e66de76c24bbac6c1afd2ab19960729c4a0e74b0a0c0663b9d37",
+          "target_hash": "ddeb4c11ac705b6e17f4a07be82aa92269a313f333bc4f62755497858936ad80"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-12-02T12:00:00+08:00",
+          "maximum_target_time": "2024-12-02T15:00:00+08:00",
+          "minimum_issue_time": "2024-09-03T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "baddf38f820b8771de35e3686b20959a69098089959004990148724599cff4a3",
+          "target_hash": "b1c843ac69ffe4f788106e146fb85e18dca2152cd7ca77ca3ba40ad86ed365ac"
+        }
+      },
+      {
+        "fold": "validation_fold_01",
+        "horizon_hours": 6,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-02-10T18:00:00+08:00",
+          "maximum_target_time": "2023-02-11T00:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 267795,
+          "row_hash": "96e4daa3c279cfc2dc29f82980170d2a6a39d9d81263c3dbd3b9336273738da2",
+          "target_hash": "8224bca80a7fe95c33103f56d52bb4936af4945d318d5ae01af821ca323cd5d7"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-03-13T00:00:00+08:00",
+          "maximum_target_time": "2023-03-13T06:00:00+08:00",
+          "minimum_issue_time": "2023-02-11T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "e985dfbf4147023a1d83266e19f562d45a23ec1e2134d01fb49c0cbd7d3e5958",
+          "target_hash": "dd085ddbe97a7579c76c18f66ba9aa4f4490c0fa9bb24b26f84251b8fe3e5faf"
+        }
+      },
+      {
+        "fold": "validation_fold_01",
+        "horizon_hours": 6,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-03-13T00:00:00+08:00",
+          "maximum_target_time": "2023-03-13T06:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 271425,
+          "row_hash": "775d431a82e9d033b44ec3c8d89af40a786704dae854147dcaad1feb0be337bf",
+          "target_hash": "2531ed76df819e4828e9081ba4556be80958db1f65740675f61649430fa8219b"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T06:00:00+08:00",
+          "maximum_target_time": "2023-06-11T12:00:00+08:00",
+          "minimum_issue_time": "2023-03-13T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "231e7fec2092c9bdc4125e3d687a6cd6447b6aae732def1c36b61814e4b7fc06",
+          "target_hash": "d46f0a7e8ad494b5bbbce27f5cbfc888f2f4f162151bd383fe8b0dcba6c1d9c2"
+        }
+      },
+      {
+        "fold": "validation_fold_01",
+        "horizon_hours": 6,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T06:00:00+08:00",
+          "maximum_target_time": "2023-06-11T12:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 282255,
+          "row_hash": "547d313af01601f03cf4c9bc2170af9bd6499302c46b926c76cbcb6442095bb8",
+          "target_hash": "5d92837ce604f39208e0b3aa2627e49f5f4273c5a78b19619b1c8e8032e39885"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T12:00:00+08:00",
+          "maximum_target_time": "2023-09-09T18:00:00+08:00",
+          "minimum_issue_time": "2023-06-11T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "3da43f8fdcc3a19d75d413fd3b9ef272503b92d675ab959b2c234b4ca2374f53",
+          "target_hash": "3917dfb12a11acf6ee2540335dbed2ab319dc9e015e50c6dc1b02802b8acb6ec"
+        }
+      },
+      {
+        "fold": "validation_fold_02",
+        "horizon_hours": 6,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-05-11T18:00:00+08:00",
+          "maximum_target_time": "2023-05-12T00:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 278595,
+          "row_hash": "a72eae6e44b846517ccc531f4fa43ff42a6916d11735535f2f962f8581fd63fb",
+          "target_hash": "06000dd1fa806ac018f0b5ed59902c077a65b8a4fc2e9d563206df14306b3629"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T00:00:00+08:00",
+          "maximum_target_time": "2023-06-11T06:00:00+08:00",
+          "minimum_issue_time": "2023-05-12T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "d41df709273b9bff03442faf3322364287269213a3c6f7e975bf7eea783b3761",
+          "target_hash": "4de473db54842fb4034fc735877111fa570664cd0ee4c331168077a5df3e3b6c"
+        }
+      },
+      {
+        "fold": "validation_fold_02",
+        "horizon_hours": 6,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-06-11T00:00:00+08:00",
+          "maximum_target_time": "2023-06-11T06:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 282225,
+          "row_hash": "b5642998686e671c18128b1515360c02b22e092fa42476c111c20a32761411cd",
+          "target_hash": "6e5d1c705c21c6ee92d618e8added8db3ad7247896686793039ee1c80b3a20cb"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T06:00:00+08:00",
+          "maximum_target_time": "2023-09-09T12:00:00+08:00",
+          "minimum_issue_time": "2023-06-11T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "a68d73064cde84928bc8e716a2e160f0c4503d6145cf4ee898051f2a7446eb9a",
+          "target_hash": "85df7b7a90e40316f9e51746e58fb68b3afd2397c41680b8674a77b0320deb32"
+        }
+      },
+      {
+        "fold": "validation_fold_02",
+        "horizon_hours": 6,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T06:00:00+08:00",
+          "maximum_target_time": "2023-09-09T12:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 293055,
+          "row_hash": "f7b26ab32b8eb8e23551438cf395f52950dd9e16f4cd3b9dc94709744be4e0ca",
+          "target_hash": "154f3368e1a816acde5240eb8fe16492ca43de68cf3937e8055856bbefe7f64c"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T12:00:00+08:00",
+          "maximum_target_time": "2023-12-08T18:00:00+08:00",
+          "minimum_issue_time": "2023-09-09T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "5d6d18341fe6a1f0abe8077757660908e5a5388b3e48db745a3e464def09b476",
+          "target_hash": "616f0adea080eaa1b3ddb04a20cbf6727d15e13082688e9235b4800e3e524d24"
+        }
+      },
+      {
+        "fold": "validation_fold_03",
+        "horizon_hours": 6,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-08-09T18:00:00+08:00",
+          "maximum_target_time": "2023-08-10T00:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 289395,
+          "row_hash": "53ec2f07beccbe7c5304a383cfeb47fb40fd60ebbf1c960a0ef45c9b8e44c20b",
+          "target_hash": "66eeeeafb4295a0d574f6e2e54befa1f875719493a3414f24614ce44d3db5f57"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T00:00:00+08:00",
+          "maximum_target_time": "2023-09-09T06:00:00+08:00",
+          "minimum_issue_time": "2023-08-10T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "2918c1df2d6667ef193f4b871c46f426ec1a0d9fcb764120f6e5c354fb4e85ed",
+          "target_hash": "3692ed818abd76db499c5fc23d053a06a0ea5671c91810a6e63114ed5203f812"
+        }
+      },
+      {
+        "fold": "validation_fold_03",
+        "horizon_hours": 6,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-09-09T00:00:00+08:00",
+          "maximum_target_time": "2023-09-09T06:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 293025,
+          "row_hash": "47f337209144f0afda6d4e91c2bfcae0e2f8549259bde8cf75e8c68f472466c8",
+          "target_hash": "94afda7d09c63f22f747b1c5f707f5fccd045769d3971c9fa71b654f6bb19b24"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T06:00:00+08:00",
+          "maximum_target_time": "2023-12-08T12:00:00+08:00",
+          "minimum_issue_time": "2023-09-09T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "c351ae58f6eadcfe362df3dd7c57c03a9ed8ef34e9bb8aeb743b2c11de4063c7",
+          "target_hash": "61f25e9c0e0c215b17f020f4fe1a7ab93718809bb9c1e93a9da5f11059e32870"
+        }
+      },
+      {
+        "fold": "validation_fold_03",
+        "horizon_hours": 6,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T06:00:00+08:00",
+          "maximum_target_time": "2023-12-08T12:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 303855,
+          "row_hash": "986ae55c091750195630f8c55fd5b73e2aa38739443e0645316683b9d81b0fb5",
+          "target_hash": "7129b536e11509c899b9dc61946a467b992c77b2de8dff8ed611e5b49a7dc10e"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T12:00:00+08:00",
+          "maximum_target_time": "2024-03-07T18:00:00+08:00",
+          "minimum_issue_time": "2023-12-08T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "e4bb1c94d68cd33cb6822d9c32080abc49f6f558e04413a61fd0fb1bccf1e76f",
+          "target_hash": "c6e02d458d4c95fac0c2e295a0359e503bf0a90727dfd7f870204e97362fc701"
+        }
+      },
+      {
+        "fold": "validation_fold_04",
+        "horizon_hours": 6,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-11-07T18:00:00+08:00",
+          "maximum_target_time": "2023-11-08T00:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 300195,
+          "row_hash": "e16cfadc903fb3ccf30bd7df81d5cb4c5f0bb37032ab696bf611c3d60c958964",
+          "target_hash": "d5e8e0be04d5e9d095885b73efafcabe0b095b2af80ce8bf313eb58312be8749"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T00:00:00+08:00",
+          "maximum_target_time": "2023-12-08T06:00:00+08:00",
+          "minimum_issue_time": "2023-11-08T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "24d74ff4708756d5c6b361e31cd0e14704b4c878dd86ea3ab7802b55fb38b41f",
+          "target_hash": "92b02c8df86e760e61d6060165e13e8fa765a80c9d101d48ca1167314928499a"
+        }
+      },
+      {
+        "fold": "validation_fold_04",
+        "horizon_hours": 6,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2023-12-08T00:00:00+08:00",
+          "maximum_target_time": "2023-12-08T06:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 303825,
+          "row_hash": "b777c94357aa4f407367b4f7f43d839bb49cffb745df4d58568fc6cacce99988",
+          "target_hash": "67c7e90494ed263bf77d3bfa000987af37b4c84b5e8db1172449fdc53a2153df"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T06:00:00+08:00",
+          "maximum_target_time": "2024-03-07T12:00:00+08:00",
+          "minimum_issue_time": "2023-12-08T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "372bd449df13340ff3608db1a1a3a48fa78992d48a11240160b2a77e80c381c2",
+          "target_hash": "4b15ab1a81674b757abf7d0575daf07e64fee7e2f372c3d3231dc3a75174f268"
+        }
+      },
+      {
+        "fold": "validation_fold_04",
+        "horizon_hours": 6,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T06:00:00+08:00",
+          "maximum_target_time": "2024-03-07T12:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 314655,
+          "row_hash": "88c4d38567bf8e3f196d9ff5c28c2cc8762d9f472f1817847afb2320759dfe33",
+          "target_hash": "b940218c9842529ab40cc1eb156ec54788c0f30b5a60d0bc8143ceec6bd16712"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T12:00:00+08:00",
+          "maximum_target_time": "2024-06-05T18:00:00+08:00",
+          "minimum_issue_time": "2024-03-07T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "7b136d869324afaed4a0474b4c774df03216d9251ab87a9f16edbc93063f2679",
+          "target_hash": "57af16a1ff079b10f920c0009654a5b28d178050e8781f637f723897890619ec"
+        }
+      },
+      {
+        "fold": "validation_fold_05",
+        "horizon_hours": 6,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-02-05T18:00:00+08:00",
+          "maximum_target_time": "2024-02-06T00:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 310995,
+          "row_hash": "b4cf9db4988dccdf865bc46bec3b04fb62db698eb13d2a42765bb742faa84366",
+          "target_hash": "b1d79fd5bba3d2901071477cf5016c6733fd91ecad8258a753691ca408e4424e"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T00:00:00+08:00",
+          "maximum_target_time": "2024-03-07T06:00:00+08:00",
+          "minimum_issue_time": "2024-02-06T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "860d9df804544c5f1a2e6ffe2390793d2035693dfee5eb9119677905f04a70cc",
+          "target_hash": "8cfc1ff0de26dc38e07b630769d7f9fab961a37afbd74b1a3a109c09f56d4a95"
+        }
+      },
+      {
+        "fold": "validation_fold_05",
+        "horizon_hours": 6,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-03-07T00:00:00+08:00",
+          "maximum_target_time": "2024-03-07T06:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 314625,
+          "row_hash": "c11b8cc34ef8b20eb1b5ceabec67e4209d081592cbe7e778f40571e1616a9f3a",
+          "target_hash": "3338fdbeec72dcc2a0ab568c939a836f9be5258718aa253f02b36dc6d8109633"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T06:00:00+08:00",
+          "maximum_target_time": "2024-06-05T12:00:00+08:00",
+          "minimum_issue_time": "2024-03-07T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "3582cb5f39a01f777ad4b0b664b1ea9c3505fe509177222ae5beb16ae6850447",
+          "target_hash": "d91dea2b1749c9a5364a9d8b2d2bd4da79bc533ddd54cae5809fb62dc286b09b"
+        }
+      },
+      {
+        "fold": "validation_fold_05",
+        "horizon_hours": 6,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T06:00:00+08:00",
+          "maximum_target_time": "2024-06-05T12:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 325455,
+          "row_hash": "8f3098b9591494a96006e2a9a6809bf7a8c854d1d621e080004f2bf867dda7ff",
+          "target_hash": "e336f465b108019b4b210a3160b6f287a1e2b85c01073dfb75b7e3cedd07063f"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-09-03T12:00:00+08:00",
+          "maximum_target_time": "2024-09-03T18:00:00+08:00",
+          "minimum_issue_time": "2024-06-05T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "00d5a8f22fe5c5a7a981f1fb7e50b649cb03ee56153160d0bc18645a71b5b19a",
+          "target_hash": "f28b82f72160cf1a1ee48c28e0e825ff78fa8720e474e44ae3ac2e65d36ecda6"
+        }
+      },
+      {
+        "fold": "validation_fold_06",
+        "horizon_hours": 6,
+        "stage": "epoch",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-05-05T18:00:00+08:00",
+          "maximum_target_time": "2024-05-06T00:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 321795,
+          "row_hash": "4f4d48c9782b79abe806afaf7e58fa82e8a3e69976d326893a2e681f696cf76b",
+          "target_hash": "6930a348724c8ddbbdd729384807621fca745638b675a6c0bf7d50af94f70fec"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T00:00:00+08:00",
+          "maximum_target_time": "2024-06-05T06:00:00+08:00",
+          "minimum_issue_time": "2024-05-06T01:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 3600,
+          "row_hash": "963216efd8018a169c79f10600b5488be9a2db603b34d0cfa6b9b5e3adb24ef0",
+          "target_hash": "6cf011636682560f5c1a288a7492c7a893e25807d01865d4c0ac3d2733e64859"
+        }
+      },
+      {
+        "fold": "validation_fold_06",
+        "horizon_hours": 6,
+        "stage": "inner",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-06-05T00:00:00+08:00",
+          "maximum_target_time": "2024-06-05T06:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 325425,
+          "row_hash": "829fd149c1322b245e6c320bf98988d532876bb2b8b64e69d62dd29e584f3e37",
+          "target_hash": "40064a91457adb60f4809d684f8bffafbe87f65f1eac5a0ee6454354cec3447a"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-09-03T06:00:00+08:00",
+          "maximum_target_time": "2024-09-03T12:00:00+08:00",
+          "minimum_issue_time": "2024-06-05T07:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "c60609f22068dace6b2a3cc168ac7cfec6286ecacc773f71c58824235f5ae002",
+          "target_hash": "cbb4f8a2147b785b377f967ef517beea71c8cd9d849d3ba618b4e22e84bc8224"
+        }
+      },
+      {
+        "fold": "validation_fold_06",
+        "horizon_hours": 6,
+        "stage": "outer",
+        "training": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-09-03T06:00:00+08:00",
+          "maximum_target_time": "2024-09-03T12:00:00+08:00",
+          "minimum_issue_time": "2017-01-01T00:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 336255,
+          "row_hash": "3aaa77b92b35f034bf931d5e99896a05fa02e6deef37968dfd2b9dd36002c9c8",
+          "target_hash": "f44077875dbec04e59a5c5c68944e2b6bea44b4d46c3fa09a66dcdfd6d775575"
+        },
+        "validation": {
+          "dtypes": {
+            "horizon_hours": "int64",
+            "issue_time_sgt": "datetime64[ns, Asia/Singapore]",
+            "region": "object",
+            "target_pm25_ugm3": "float64",
+            "target_time_sgt": "datetime64[ns, Asia/Singapore]"
+          },
+          "maximum_issue_time": "2024-12-02T12:00:00+08:00",
+          "maximum_target_time": "2024-12-02T18:00:00+08:00",
+          "minimum_issue_time": "2024-09-03T13:00:00+08:00",
+          "missing_targets": 0,
+          "row_count": 10800,
+          "row_hash": "386c4c07fb03d291a20b840022c226b98124d02f06fc5c0973691619d076684b",
+          "target_hash": "9ba4cb497e76d86121c4758e331f4990feef0f5b165c1eef01260dd16ffdd1e9"
+        }
+      }
+    ]
+  },
+  "outer_values_used_for_selection": false,
+  "p1_stage_checks": 54,
+  "retained_fg0_keys_targets_checks": 18,
+  "schema_version": "phase5b_bounded_population_v1",
+  "scientific_fits": 0,
+  "source_lineage": {
+    "access": "bounded_development_prefix_only_no_whole_container_hash",
+    "end": "2024-12-02T18:00:00+08:00",
+    "frame_hash": "6e7bbf35b0054a779247de44fb775da9536f13c30d799c55c0718dcdc075f232",
+    "missing_counts": {
+      "central": 4,
+      "east": 4,
+      "north": 4,
+      "south": 4,
+      "west": 4
+    },
+    "missingness_hash": "46361ebe53815cfa287a19652d4bb473f3abb6e9773b2cfbb0a5057625e61a97",
+    "population_contract_sha256": "f0c1716d176f77f6716de858f5e76c350d5a35355603d30516575bae500a7f0a",
+    "row_count": 69595,
+    "source": "data/processed/pm25/pm25_regional_hourly_wide.csv",
+    "start": "2016-12-25T00:00:00+08:00"
+  },
+  "status": "PASS"
+}

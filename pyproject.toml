@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "singapore-pm25-forecasting"
+version = "0.2.0"
+description = "Leakage-safe 1h/3h/6h regional PM2.5 concentration forecasting for Singapore using pooled XGBoost, rolling validation and availability-aware weather features."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "altair==6.3.0",
+  "joblib==1.5.2",
+  "numpy==2.2.6",
+  "paho-mqtt==2.1.0",
+  "pandas==2.3.3",
+  "scikit-learn==1.7.2",
+  "streamlit==1.63.0",
+  "xgboost-cpu==3.1.2; sys_platform == 'win32' or sys_platform == 'linux'",
+  "xgboost==3.1.2; sys_platform == 'darwin'",
+]
+
+[dependency-groups]
+research = [
+  "matplotlib==3.10.7",
+  "shap==0.52.0",
+]
+dev = [
+  "pytest==8.4.2",
+  "ruff==0.14.3",
+]
+
+[tool.uv]
+default-groups = []
+environments = [
+  "sys_platform == 'win32'",
+  "sys_platform == 'linux'",
+  "sys_platform == 'darwin'",
+]
+
+[tool.uv.dependency-groups]
+research = { requires-python = ">=3.12" }
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+exclude = ["data", "models", "reports"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*.py" = ["E402"]
+"tests/*.py" = ["E402"]

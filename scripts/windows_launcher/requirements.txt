@@ -1,0 +1,10 @@
+# Launcher-only CPU runtime subset. Versions copied from the existing project
+# requirements.txt / pyproject.toml; shared research dependencies are not edited.
+# Same XGBoost 3.1.2 runtime, official small CPU-only Windows distribution.
+joblib==1.5.2
+numpy==2.2.6
+paho-mqtt==2.1.0
+pandas==2.3.3
+scikit-learn==1.7.2
+streamlit==1.63.0
+xgboost-cpu==3.1.2

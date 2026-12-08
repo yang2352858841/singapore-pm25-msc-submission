@@ -1,0 +1,10 @@
+{
+  "fit_id": "fit_696ca8953dc980cf8cc6b6ef43658ba6b96538ce59523157a3ef369ebdd8f195",
+  "maximum_absolute_difference": 0.0,
+  "outer_scores_used_for_selection": false,
+  "pass": true,
+  "repeat_of_fit_id": "fit_61c70f35170d32c44079f0248907311b1dcc09df9575fbc1342b20350a7ac90b",
+  "row_count": 10800,
+  "schema_version": "phase5b_gru_repeat_check_v1",
+  "tolerance": 1e-06
+}

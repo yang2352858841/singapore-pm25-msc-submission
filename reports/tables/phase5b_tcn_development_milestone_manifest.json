@@ -1,0 +1,58 @@
+{
+  "schema_version": "phase5b_tcn_development_milestone_manifest_v1",
+  "milestone_name": "PHASE 5B TCN DEVELOPMENT COMPLETE",
+  "generated_at": "2026-09-16T16:00:00.1349127+08:00",
+  "plan_id": "7ce43090c956332242e87503c1325cd75cb221f0155c8b5d15a294409686cbe0",
+  "protocol_version": "phase5b_deep_temporal_v1_1_compute_amendment",
+  "configuration_id": "tcn_01",
+  "run_lineage": [
+    {
+      "run_id": "run_1e686ddb6cd861d97591",
+      "role": "initial executor identity",
+      "status": "FAILED_BEFORE_FIRST_FIT_PRESERVED"
+    },
+    {
+      "run_id": "run_cb3acf5a487bfdb9b829",
+      "role": "corrected bounded-population predecessor",
+      "status": "57_COMPLETE_1_INTERRUPTED_33_PENDING_PRESERVED"
+    },
+    {
+      "run_id": "run_ceffc178f5554b5bf5b4",
+      "role": "attested successor and final TCN development run",
+      "status": "91_COMPLETE_AGGREGATION_VALIDATED"
+    }
+  ],
+  "fit_count": 91,
+  "fit_status": {
+    "COMPLETE": 91,
+    "PENDING": 0,
+    "RUNNING": 0,
+    "INTERRUPTED": 0,
+    "FAILED": 0
+  },
+  "checkpoint_file_count": 364,
+  "checkpoint_integrity": "BYTE_IDENTICAL",
+  "scientific_fits_retrained_during_recovery": 0,
+  "outer_cells": 54,
+  "metric_rows": 972,
+  "summary_rows": 54,
+  "repeat_maximum_absolute_difference": 0.0,
+  "reports": [
+    "reports/phase5b_tcn_development_milestone_summary.md",
+    "reports/phase5b_p1_6b5_windows_metrics_publication_recovery.md",
+    "Singapore_PM25_Short_Horizon_Forecasting_Report_v0.5_A5.docx"
+  ],
+  "metric_tables": [
+    "reports/tables/phase5b_tcn_vs_fg0_persistence.csv",
+    "experiments/deep/phase5b_tcn/phase5b_deep_temporal_v1_1_compute_amendment/run_ceffc178f5554b5bf5b4/metrics/outer_metric_summary.csv",
+    "experiments/deep/phase5b_tcn/phase5b_deep_temporal_v1_1_compute_amendment/run_ceffc178f5554b5bf5b4/metrics/outer_metrics.csv"
+  ],
+  "final_validation_evidence": {
+    "path": "reports/tables/phase5b_p1_6b5_final_validation.json",
+    "verdict": "P1.6B5 TCN AGGREGATION COMPLETE",
+    "tests_passed": 137,
+    "tests_failed": 0
+  },
+  "holdout_status": "sealed for scientific evaluation with a recorded byte-level access incident",
+  "holdout_accessed_by_archive_task": false
+}

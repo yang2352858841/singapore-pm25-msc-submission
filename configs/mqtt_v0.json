@@ -1,0 +1,17 @@
+{
+  "config_version": "mqtt_transport_v0_config_v1",
+  "mqtt_schema_version": "pm25_mqtt_transport_v0",
+  "message_schema_version": "pm25_forecast_message_v1",
+  "host": "localhost",
+  "port": 1883,
+  "keepalive_seconds": 60,
+  "qos": 1,
+  "base_topic": "pm25/v0/forecast",
+  "client_ids": {
+    "publisher": "pm25-v0-forecast-publisher",
+    "subscriber": "pm25-v0-debug-subscriber"
+  },
+  "retain": false,
+  "connect_timeout_seconds": 5.0,
+  "publish_timeout_seconds": 5.0
+}

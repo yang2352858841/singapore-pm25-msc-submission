@@ -1,0 +1,8 @@
+# Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore
+
+Trend Interpretation with Leakage-Safe and Availability-Aware Weather Features  
+新加坡区域 PM2.5 短时浓度预测与趋势解释
+
+Appendix E Evaluation access history and P001
+Two issues qualify the final evaluation’s access history. The earlier byte-level procedural incident was recorded in the project records and v0.9.3. Separately, the 28 October source-integrity audit recorded P001 after a broad text search included the protected final-prediction file. The audit did not establish the extent of rows exposed or inspected. P001 remains open for independent review.
+The reported final results come from released aggregates. Independent review is needed to determine whether the recorded exposure affects the assessment of final-evaluation independence. No remedial retraining, rescoring or new holdout experiment was authorised or performed. The one-time scientific evaluation and model-selection records are reported with this access qualification.

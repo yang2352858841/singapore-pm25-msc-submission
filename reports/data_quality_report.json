@@ -1,0 +1,115 @@
+{
+  "blocking_or_warning_issues": [
+    "Found missing or non-numeric PM2.5 values",
+    "Inferred 1 unparseable timestamp(s) from neighboring hourly rows",
+    "Represented 3 conflicting duplicate source timestamp(s) as missing values",
+    "Inserted 3 missing source timestamp row(s) with missing values"
+  ],
+  "dataset_id": "d_6c0d5fc34838b12472475fdb73c0af29",
+  "invalid_values_by_region": {
+    "central": 6,
+    "east": 6,
+    "north": 6,
+    "south": 6,
+    "west": 6
+  },
+  "licence": "Singapore Open Data Licence",
+  "missing_values_by_region": {
+    "central": 6,
+    "east": 6,
+    "north": 6,
+    "south": 6,
+    "west": 6
+  },
+  "negative_values_by_region": {
+    "central": 0,
+    "east": 0,
+    "north": 0,
+    "south": 0,
+    "west": 0
+  },
+  "non_numeric_values_by_region": {
+    "central": 6,
+    "east": 6,
+    "north": 6,
+    "south": 6,
+    "west": 6
+  },
+  "official_source_url": "https://data.gov.sg/datasets/d_6c0d5fc34838b12472475fdb73c0af29/view",
+  "quality_flag_counts": {
+    "ambiguous_duplicate_timestamp": 3,
+    "missing_source_timestamp": 3,
+    "ok": 106649,
+    "timestamp_parse_corrected": 1
+  },
+  "row_count": 106656,
+  "schema": [
+    "timestamp_sgt",
+    "north",
+    "south",
+    "east",
+    "west",
+    "central",
+    "timestamp_raw",
+    "timestamp_parse_note",
+    "source_dataset_id",
+    "source_snapshot_id",
+    "retrieved_at_sgt",
+    "source_record_count",
+    "quality_flag"
+  ],
+  "source_name": "Historical 1-hr PM2.5",
+  "spatial_coverage": [
+    "north",
+    "south",
+    "east",
+    "west",
+    "central"
+  ],
+  "status": "warning",
+  "temporal_coverage": {
+    "end": "2026-06-01T00:00:00+08:00",
+    "expected_rows_for_complete_hourly_range": 106656,
+    "start": "2014-04-01T01:00:00+08:00"
+  },
+  "timestamp_validation": {
+    "duplicate_row_count": 0,
+    "duplicate_timestamp_count": 0,
+    "first_missing_timestamps": [],
+    "monotonic_increasing": true,
+    "non_hourly_interval_count": 0,
+    "timestamp_parse_correction_count": 1,
+    "timestamp_parse_correction_examples": [
+      {
+        "timestamp_parse_note": "inferred_from_neighboring_hourly_sequence",
+        "timestamp_raw": "2016-04-04 010:00:00",
+        "timestamp_sgt": "2016-04-04T00:00:00+08:00"
+      }
+    ],
+    "unexpected_gap_count": 0
+  },
+  "timezone": "Asia/Singapore",
+  "unit": "ug/m3",
+  "value_ranges_by_region": {
+    "central": {
+      "max": 267.0,
+      "min": 1.0
+    },
+    "east": {
+      "max": 339.0,
+      "min": 1.0
+    },
+    "north": {
+      "max": 284.0,
+      "min": 1.0
+    },
+    "south": {
+      "max": 353.0,
+      "min": 1.0
+    },
+    "west": {
+      "max": 471.0,
+      "min": 1.0
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "horizons_hours": [
+    1,
+    3,
+    6
+  ],
+  "regions": [
+    "north",
+    "south",
+    "east",
+    "west",
+    "central"
+  ],
+  "rolling_median_window_hours": 24,
+  "evaluation_policy": {
+    "minimum_training_days": 730,
+    "validation_window_days": 90,
+    "validation_step_days": 90,
+    "validation_folds": 8,
+    "final_holdout_days": 365,
+    "evaluate_final_holdout": false,
+    "note": "Phase 2 reports validation-fold baseline metrics only. The final holdout split is written but intentionally not evaluated here."
+  }
+}

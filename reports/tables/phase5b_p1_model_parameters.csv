@@ -1,0 +1,7 @@
+candidate,family,width,layers,trainable_parameters,parameter_ceiling,within_ceiling
+tcn_01,TCN,32,6,37345,200000,true
+tcn_02,TCN,64,6,141825,200000,true
+tcn_03,TCN,64,6,141825,200000,true
+gru_01,GRU,64,1,17089,200000,true
+gru_02,GRU,128,1,58305,200000,true
+gru_03,GRU,128,2,157377,200000,true

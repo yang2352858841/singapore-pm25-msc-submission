@@ -1,0 +1,88 @@
+{
+  "deployment_model_identity": "fg0_pm25_deployment_refit_v1",
+  "former_final_holdout_observations_included": true,
+  "future_or_unobserved_data_included": false,
+  "horizons": [
+    {
+      "deterministic_persisted_inference": true,
+      "feature_count": 96,
+      "feature_hash": "9fba69ac579fd1d88ccff18783376444a723b0ccf34991a148958bcda47f74b4",
+      "fit_seconds": 14.610262499991222,
+      "horizon_hours": 1,
+      "issue_time_end_sgt": "2026-05-31T23:00:00+08:00",
+      "issue_time_start_sgt": "2014-04-01T01:00:00+08:00",
+      "model_identifier": "fg0_pm25_deployment_refit_v1|h1",
+      "model_path": "fg0_pm25_deployment_refit_h1.ubj",
+      "model_sha256": "fc9c6290a927d060127b18a5f0e74479e179e4aa1ca4b3d4f3fa2384eba717db",
+      "persisted_prediction_max_abs_difference": 0.0,
+      "row_key_target_sha256": "cad8cdb2cfb5eca23d8f062401f3d8e736bfdf27af8f4efcdc0d9656f1ea6d9d",
+      "target_time_end_sgt": "2026-06-01T00:00:00+08:00",
+      "target_time_start_sgt": "2014-04-01T02:00:00+08:00",
+      "training_rows": 533245,
+      "training_rows_by_region": {
+        "central": 106649,
+        "east": 106649,
+        "north": 106649,
+        "south": 106649,
+        "west": 106649
+      }
+    },
+    {
+      "deterministic_persisted_inference": true,
+      "feature_count": 96,
+      "feature_hash": "9fba69ac579fd1d88ccff18783376444a723b0ccf34991a148958bcda47f74b4",
+      "fit_seconds": 13.730738099999144,
+      "horizon_hours": 3,
+      "issue_time_end_sgt": "2026-05-31T21:00:00+08:00",
+      "issue_time_start_sgt": "2014-04-01T01:00:00+08:00",
+      "model_identifier": "fg0_pm25_deployment_refit_v1|h3",
+      "model_path": "fg0_pm25_deployment_refit_h3.ubj",
+      "model_sha256": "9260951b1d973bb9786e0250de9f8f916505d44d8c3b0fdf61b42706782b1671",
+      "persisted_prediction_max_abs_difference": 0.0,
+      "row_key_target_sha256": "9e611dd782c70a7456977ec1b958308ba7db92ffc1ae9c4da64bb9edf1902026",
+      "target_time_end_sgt": "2026-06-01T00:00:00+08:00",
+      "target_time_start_sgt": "2014-04-01T04:00:00+08:00",
+      "training_rows": 533235,
+      "training_rows_by_region": {
+        "central": 106647,
+        "east": 106647,
+        "north": 106647,
+        "south": 106647,
+        "west": 106647
+      }
+    },
+    {
+      "deterministic_persisted_inference": true,
+      "feature_count": 96,
+      "feature_hash": "9fba69ac579fd1d88ccff18783376444a723b0ccf34991a148958bcda47f74b4",
+      "fit_seconds": 14.049946400002227,
+      "horizon_hours": 6,
+      "issue_time_end_sgt": "2026-05-31T18:00:00+08:00",
+      "issue_time_start_sgt": "2014-04-01T01:00:00+08:00",
+      "model_identifier": "fg0_pm25_deployment_refit_v1|h6",
+      "model_path": "fg0_pm25_deployment_refit_h6.ubj",
+      "model_sha256": "9f3e21d6c2f3f667dda728ddd7c8e715cb6f3583c10aa526a44bcc3f6b55b811",
+      "persisted_prediction_max_abs_difference": 0.0,
+      "row_key_target_sha256": "584f6e1fda002f0bb4954943c6270c51df8147c40cc83494d82c346c393a9670",
+      "target_time_end_sgt": "2026-06-01T00:00:00+08:00",
+      "target_time_start_sgt": "2014-04-01T07:00:00+08:00",
+      "training_rows": 533220,
+      "training_rows_by_region": {
+        "central": 106644,
+        "east": 106644,
+        "north": 106644,
+        "south": 106644,
+        "west": 106644
+      }
+    }
+  ],
+  "issue_time_start_sgt": "2014-04-01T01:00:00+08:00",
+  "last_observed_target_time_sgt": "2026-06-01T00:00:00+08:00",
+  "missing_target_rule": "exclude",
+  "schema_version": "phase7c_training_population_v1",
+  "scientific_evaluation_completed_before_refit": true,
+  "source_grid_rows": 106656,
+  "source_path": "data/processed/pm25/pm25_regional_hourly_wide.csv",
+  "source_time_end_sgt": "2026-06-01T00:00:00+08:00",
+  "source_time_start_sgt": "2014-04-01T01:00:00+08:00"
+}

@@ -1,0 +1,49 @@
+{
+  "config_version": "phase7c_live_pm25_runtime_v1",
+  "schema_version": "live_pm25_runtime_v1",
+  "mode": "LIVE",
+  "timezone": "Asia/Singapore",
+  "source": {
+    "registry_path": "configs/data_sources.json",
+    "registry_key": "current_pm25",
+    "api_key_environment_variable": "DATA_GOV_SG_API_KEY",
+    "timeout_seconds": 20.0,
+    "history_hours": 168,
+    "maximum_pages_per_day": 4,
+    "minimum_request_interval_seconds_without_key": 1.8,
+    "minimum_request_interval_seconds_with_key": 0.4,
+    "fallback": null
+  },
+  "freshness": {
+    "stale_after_minutes": 90.0,
+    "future_clock_skew_tolerance_seconds": 60.0,
+    "policy_status": "PROVISIONAL_OPERATIONAL_DEFAULT",
+    "policy_note": "The qualitative stale-anchor rule is frozen. The 90-minute product threshold is an explicit provisional operational default and is not represented as supervisor-approved."
+  },
+  "runtime": {
+    "strict_replay_config_path": "configs/forecast_vertical_slice_v0.json",
+    "model_pack_mode": "DEPLOYMENT_REFIT",
+    "operational_model_identity": "fg0_pm25_deployment_refit_v1",
+    "operational_model_role": "DEPLOYMENT_REFIT_NOT_SCIENTIFIC_EVALUATION_MODEL",
+    "scientific_model_identity": "phase6a_fg0_pm25_final_evaluation_v1",
+    "scientific_model_configuration": "FG0_PM25 / xgb_p03_deeper_regularized / seed 20260713",
+    "same_model_artifacts": false,
+    "deployment_refit_performed": true,
+    "deployment_model_pack": {
+      "path": "models/deployment/fg0_pm25_deployment_refit_v1",
+      "manifest": "manifest.json",
+      "manifest_version": "fg0_pm25_deployment_refit_v1",
+      "manifest_sha256": "83f60b196f1ecc190c22b407baa72be2224c4d02deb3d3766e4c575ccc87ecf0",
+      "expected_filename_by_horizon": {
+        "1": "fg0_pm25_deployment_refit_h1.ubj",
+        "3": "fg0_pm25_deployment_refit_h3.ubj",
+        "6": "fg0_pm25_deployment_refit_h6.ubj"
+      },
+      "expected_sha256_by_horizon": {
+        "1": "fc9c6290a927d060127b18a5f0e74479e179e4aa1ca4b3d4f3fa2384eba717db",
+        "3": "9260951b1d973bb9786e0250de9f8f916505d44d8c3b0fdf61b42706782b1671",
+        "6": "9f3e21d6c2f3f667dda728ddd7c8e715cb6f3583c10aa526a44bcc3f6b55b811"
+      }
+    }
+  }
+}

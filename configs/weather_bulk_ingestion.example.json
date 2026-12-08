@@ -1,0 +1,57 @@
+{
+  "config_version": "phase3_3a_weather_bulk_v1",
+  "approved_years": {"start": 2017, "end": 2024},
+  "variable_order": [
+    "air_temperature",
+    "relative_humidity",
+    "rainfall",
+    "wind_speed",
+    "wind_direction"
+  ],
+  "data_root": "data/raw/weather",
+  "collection_metadata_snapshot": "data/audit/weather_samples/20260715T181500+0800",
+  "source_config": "configs/weather_sources.json",
+  "download_manifest": "experiments/manifests/weather_bulk_download_manifest.json",
+  "file_inventory": "reports/tables/weather_bulk_file_inventory.csv",
+  "required_columns": [
+    "date",
+    "timestamp",
+    "update_timestamp",
+    "station_id",
+    "station_name",
+    "location_longitude",
+    "location_latitude",
+    "reading_update_timestamp",
+    "reading_value",
+    "reading_unit"
+  ],
+  "download": {
+    "chunk_bytes": 8388608,
+    "request_timeout_seconds": 180,
+    "poll_interval_seconds": 10,
+    "poll_attempts": 30,
+    "max_retries": 4,
+    "retry_backoff_seconds": 10,
+    "api_key_environment_variable": "DATA_GOV_SG_API_KEY"
+  },
+  "storage": {
+    "temporary_processing_gib": 5.0,
+    "processed_output_gib": 5.0,
+    "safety_margin_fraction": 0.2,
+    "minimum_free_after_completion_gib": 50.0
+  },
+  "qc": {
+    "weather_scenario": "W2",
+    "minimum_observation_lag_hours": 2,
+    "require_reading_update_at_or_before_issue": true,
+    "latency_bins_minutes": [0, 5, 10, 15, 30, 60, 180, 360, 720, 1440, 10080]
+  },
+  "scope_controls": {
+    "weather_modelling_allowed": false,
+    "weather_feature_generation_allowed": false,
+    "shap_allowed": false,
+    "streamlit_allowed": false,
+    "final_pm25_holdout_access_allowed": false
+  },
+  "local_override_note": "For storage outside the repository, copy this file to configs/weather_bulk_ingestion.local.json and change data_root. The local file is ignored by Git."
+}

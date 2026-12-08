@@ -1,0 +1,28 @@
+{
+  "checkpoint_tensor_arrays_identical": true,
+  "failed_default_repeat": {
+    "fit_id": "fit_8d0b707dd92ad3da3e05aeebe1ec8b9e2ddc3d5d14d6963693df4e0c3ca8e88d",
+    "maximum_absolute_difference": 0.002986907958984375,
+    "outer_scores_used_for_selection": false,
+    "pass": false,
+    "repeat_of_fit_id": "fit_c463effaee1f16d759e04fa5f946e258344dd478705db723789f49ada298c771",
+    "row_count": 10800,
+    "schema_version": "phase5b_tcn_repeat_check_v1",
+    "tolerance": 1e-06
+  },
+  "final_holdout_accessed": false,
+  "fresh_process_defaults": {
+    "cudnn_tf32": true,
+    "deterministic": false,
+    "matmul_tf32": false
+  },
+  "frozen_primary_vs_preserved_original_max_abs": 0.0,
+  "frozen_repeat_vs_primary_max_abs": 0.0,
+  "frozen_settings": {
+    "cudnn_tf32": false,
+    "deterministic": true,
+    "matmul_tf32": false
+  },
+  "schema_version": "phase5b_b5_inference_profile_diagnostic_v1",
+  "scientific_fits_executed": 0
+}

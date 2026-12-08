@@ -1,0 +1,19 @@
+{
+  "deployment_refits": 0,
+  "feature_sha256": "9fba69ac579fd1d88ccff18783376444a723b0ccf34991a148958bcda47f74b4",
+  "fit_count": 3,
+  "hyperparameter_search_count": 0,
+  "input_container_hashed": false,
+  "neural_models_fit": 0,
+  "parameter_set_id": "xgb_p03_deeper_regularized",
+  "prediction_rows": 131400,
+  "protocol_id": "phase6a_fg0_pm25_final_evaluation_v1",
+  "row_counts_by_horizon": {
+    "1": 43800,
+    "3": 43800,
+    "6": 43800
+  },
+  "seed": 20260713,
+  "strategy_freeze_sha256": "311e1ce54068c8c9b3aaf9149ab9bf9d727d2568459aafaf16b3c89a27da7a0c",
+  "weather_models_fit": 0
+}

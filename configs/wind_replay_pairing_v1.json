@@ -1,0 +1,27 @@
+{
+  "version": "wind_replay_pairing_v1",
+  "fold": "validation_fold_06",
+  "wind_manifest_sha256": "bbaa975b7100f134146c65d637032e2742ac6913e93483159885719d531063a2",
+  "shared_evidence": [
+    "research_extensions/wind_momentum/REUSED_INPUT_IDENTITY.json",
+    "research_extensions/wind_momentum/CANDIDATE_INPUT_MANIFEST.json",
+    "models/strict_replay/fg0_validation_fold_06/manifest.json"
+  ],
+  "horizons": {
+    "1": {
+      "row_checksum": "b7261c1612eaebc9cb860b4c020bdd01fb145527642a310d038145348e2c6348",
+      "target_checksum": "9795bc300d5ad8be24f135c96820d7f47c989510ada3cb69f020231cd6249704",
+      "maximum_training_target": "2024-09-03T07:00:00+08:00"
+    },
+    "3": {
+      "row_checksum": "45df260c72a6965ec5b244c4e8f9eb74af81c98047544681b0e8db9b0a1b3202",
+      "target_checksum": "4ad088231c831314298443bf0792bd6ed4d483c7889497d8c5a7228c365378bb",
+      "maximum_training_target": "2024-09-03T09:00:00+08:00"
+    },
+    "6": {
+      "row_checksum": "5a35fd6bf236f4af75d2695bb6c0603a2cf49d4860375163e0020bcc63e79bb8",
+      "target_checksum": "a3913b6af384a32341a5b5fc3376334c9288f75013aa31389732739d5307ff30",
+      "maximum_training_target": "2024-09-03T12:00:00+08:00"
+    }
+  }
+}

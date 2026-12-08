@@ -1,0 +1,96 @@
+{
+  "data_end": "2026-06-01T00:00:00+08:00",
+  "data_start": "2014-04-01T01:00:00+08:00",
+  "final_holdout": {
+    "end": "2026-05-31T18:00:00+08:00",
+    "evaluated_in_phase2": false,
+    "note": "Reserved for later final evaluation; not used for Phase 2 baseline result claims.",
+    "split_id": "final_holdout",
+    "split_role": "final_holdout",
+    "start": "2025-05-31T19:00:00+08:00"
+  },
+  "latest_issue_time_with_all_configured_horizons": "2026-05-31T18:00:00+08:00",
+  "max_horizon_hours": 6,
+  "policy": {
+    "evaluate_final_holdout": false,
+    "final_holdout_days": 365,
+    "minimum_training_days": 730,
+    "note": "Phase 2 reports validation-fold baseline metrics only. The final holdout split is written but intentionally not evaluated here.",
+    "validation_folds": 8,
+    "validation_step_days": 90,
+    "validation_window_days": 90
+  },
+  "purge_policy": {
+    "note": "A shared max-horizon purge is conservative for shorter horizons.",
+    "strict_inequality": "max(training target_time) < min(validation issue_time)",
+    "training_to_validation_embargo_issue_rows": 6,
+    "validation_to_holdout_embargo_issue_rows": 6
+  },
+  "split_version": "phase2_chronological_v2_horizon_purged",
+  "validation_folds": [
+    {
+      "split_id": "validation_fold_01",
+      "split_role": "validation",
+      "test_end": "2023-09-09T12:00:00+08:00",
+      "test_start": "2023-06-11T13:00:00+08:00",
+      "train_end": "2023-06-11T06:00:00+08:00",
+      "train_start": "2014-04-01T01:00:00+08:00"
+    },
+    {
+      "split_id": "validation_fold_02",
+      "split_role": "validation",
+      "test_end": "2023-12-08T12:00:00+08:00",
+      "test_start": "2023-09-09T13:00:00+08:00",
+      "train_end": "2023-09-09T06:00:00+08:00",
+      "train_start": "2014-04-01T01:00:00+08:00"
+    },
+    {
+      "split_id": "validation_fold_03",
+      "split_role": "validation",
+      "test_end": "2024-03-07T12:00:00+08:00",
+      "test_start": "2023-12-08T13:00:00+08:00",
+      "train_end": "2023-12-08T06:00:00+08:00",
+      "train_start": "2014-04-01T01:00:00+08:00"
+    },
+    {
+      "split_id": "validation_fold_04",
+      "split_role": "validation",
+      "test_end": "2024-06-05T12:00:00+08:00",
+      "test_start": "2024-03-07T13:00:00+08:00",
+      "train_end": "2024-03-07T06:00:00+08:00",
+      "train_start": "2014-04-01T01:00:00+08:00"
+    },
+    {
+      "split_id": "validation_fold_05",
+      "split_role": "validation",
+      "test_end": "2024-09-03T12:00:00+08:00",
+      "test_start": "2024-06-05T13:00:00+08:00",
+      "train_end": "2024-06-05T06:00:00+08:00",
+      "train_start": "2014-04-01T01:00:00+08:00"
+    },
+    {
+      "split_id": "validation_fold_06",
+      "split_role": "validation",
+      "test_end": "2024-12-02T12:00:00+08:00",
+      "test_start": "2024-09-03T13:00:00+08:00",
+      "train_end": "2024-09-03T06:00:00+08:00",
+      "train_start": "2014-04-01T01:00:00+08:00"
+    },
+    {
+      "split_id": "validation_fold_07",
+      "split_role": "validation",
+      "test_end": "2025-03-02T12:00:00+08:00",
+      "test_start": "2024-12-02T13:00:00+08:00",
+      "train_end": "2024-12-02T06:00:00+08:00",
+      "train_start": "2014-04-01T01:00:00+08:00"
+    },
+    {
+      "split_id": "validation_fold_08",
+      "split_role": "validation",
+      "test_end": "2025-05-31T12:00:00+08:00",
+      "test_start": "2025-03-02T13:00:00+08:00",
+      "train_end": "2025-03-02T06:00:00+08:00",
+      "train_start": "2014-04-01T01:00:00+08:00"
+    }
+  ]
+}

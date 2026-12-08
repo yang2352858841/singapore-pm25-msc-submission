@@ -1,0 +1,35 @@
+{
+  "schema_version": "phase7d_visual_qa_v1",
+  "date_sgt": "2026-09-19",
+  "streamlit_url": "http://127.0.0.1:8501",
+  "launch_status": "PASS",
+  "listener_address": "127.0.0.1",
+  "canonical_browser_title": true,
+  "historical_replay": {
+    "status": "PASS",
+    "issue_time": "2024-10-15T14:00:00+08:00",
+    "persistent_not_live_label": true,
+    "five_regions_visible": true,
+    "three_horizons_per_region_visible": true,
+    "model_identity": "strict_replay_fg0_fold06_model_pack_v1",
+    "no_application_exception": true
+  },
+  "live_current": {
+    "status": "PASS",
+    "source_observation_time": "2026-09-19T10:00:00+08:00",
+    "freshness": "FRESH",
+    "five_official_observations_visible": true,
+    "fifteen_project_forecasts_visible": true,
+    "official_and_project_values_separate": true,
+    "operational_model_identity": "fg0_pm25_deployment_refit_v1",
+    "scientific_model_identity": "phase6a_fg0_pm25_final_evaluation_v1",
+    "elevated_cue_visible_when_applicable": true,
+    "non_warning_language_visible": true,
+    "no_application_exception": true
+  },
+  "failure_state": {
+    "status": "PASS_BY_AUTOMATED_UI_TEST",
+    "diagnostic_visible": true,
+    "fabricated_region_cards_absent": true
+  }
+}

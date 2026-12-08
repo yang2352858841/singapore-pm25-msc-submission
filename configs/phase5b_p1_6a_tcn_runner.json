@@ -1,0 +1,72 @@
+{
+  "schema_version": "phase5b_p1_6a_tcn_runner_v1",
+  "project_title": "Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore",
+  "active_amendment": "configs/phase5b_deep_temporal_amended.json",
+  "active_amendment_sha256": "8219887977f35a217f0903605637d5d1a3e29d48a7c2a32e7d88f3cb8d0033ba",
+  "authorised_family": "TCN",
+  "authorised_configuration": "tcn_01",
+  "expected_fit_count": 91,
+  "expected_maximum_fit_epochs": 2730,
+  "expected_plan_id": "7ce43090c956332242e87503c1325cd75cb221f0155c8b5d15a294409686cbe0",
+  "stage_order": [
+    "epoch_selection",
+    "full_inner_refit",
+    "outer_refit",
+    "repeat"
+  ],
+  "stage_fit_counts": {
+    "epoch_selection": 18,
+    "full_inner_refit": 18,
+    "outer_refit": 54,
+    "repeat": 1
+  },
+  "scientific_execution_authorised_by_p1_6a": false,
+  "future_execution_authorisation_schema": "phase5b_p1_6b_execution_authorisation_v1",
+  "outer_score_release_requires_complete_family_lock": true,
+  "outer_score_may_change_plan": false,
+  "final_holdout_access_allowed": false,
+  "checkpoint": {
+    "strategy": "fit_atomic_directory_publish_then_transactional_ledger_completion",
+    "incomplete_fit_resume": "quarantine_partial_and_restart_same_fit_id_from_fresh_state",
+    "completed_fit_resume": "validate_all_member_hashes_then_skip",
+    "automatic_failed_fit_retry": false,
+    "measured_tcn_checkpoint_bytes": 168873
+  },
+  "disk": {
+    "expected_typical_generated_bytes": 82476307,
+    "expected_maximum_generated_artifact_gib": 5,
+    "required_post_run_free_floor_gib": 5,
+    "required_start_free_gib": 10
+  },
+  "budget": {
+    "global_ceiling_hours": 48,
+    "tcn_training_hours": 21.873778937479948,
+    "variable_overhead_multiplier": 1.25,
+    "tcn_fixed_overhead_hours": 1.5,
+    "reserved_gru_hours": 11.399307110549397,
+    "projected_global_hours_at_start": 40.24153078239934,
+    "planned_safety_margin_hours": 7.758469217600663,
+    "per_fit_ceiling_hours": 2,
+    "process_rss_ceiling_gib": 12
+  },
+  "development_orchestration_proof": {
+    "job_count": 3,
+    "uses_model_training": false,
+    "uses_observational_data": false,
+    "uses_outer_validation": false,
+    "uses_final_holdout": false
+  },
+  "output_layout": {
+    "root": "experiments/deep/phase5b_tcn/<protocol>/<run_id>",
+    "run_manifest": "manifest/run_manifest.json",
+    "fit_plan": "manifest/fit_plan.json",
+    "fit_ledger": "ledger/fit_ledger.sqlite",
+    "fit_ledger_snapshot": "ledger/fit_ledger_snapshot.json",
+    "checkpoints": "checkpoints/<fit_id>/",
+    "metrics": "metrics/",
+    "logs": "logs/",
+    "failures": "failures/",
+    "summaries": "summaries/",
+    "family_locks": "locks/"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": "phase5b_p1_implementation_validation_v1",
+  "project": "Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore",
+  "protocol": "phase5b_deep_temporal_v1",
+  "validation_date_sgt": "2026-09-06",
+  "verdict": "PHASE 5B-P1 IMPLEMENTATION CONDITIONALLY READY",
+  "completed_run": "experiments/deep/phase5b_p1/20260906T030416",
+  "preflight_run": "experiments/deep/phase5b_p1/20260906T030241",
+  "smoke_fits_completed_before_interruption": ["tcn_01", "gru_01"],
+  "environment": {
+    "virtual_environment": ".venv-neural",
+    "python": "3.12.10",
+    "torch": "2.14.0+cu126",
+    "cuda_runtime": "12.6",
+    "cudnn": 91002,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_mib": 8188,
+    "nvidia_driver": "616.56",
+    "pip_check": "PASS"
+  },
+  "preflight": {
+    "initial_only_mismatch": "timezone dtype UTC+08:00 versus Asia/Singapore",
+    "timestamp_or_target_value_mismatch": false,
+    "timezone_dtype_normalized": true,
+    "fg0_fold_horizon_identity_checks_passed": 18,
+    "nested_stage_chronology_checks_passed": 54,
+    "sequence_window": "t-168h through t-1h",
+    "outer_validation_used_for_fit_or_selection": false,
+    "final_holdout_accessed_read_hashed_or_scored": false
+  },
+  "tests": {
+    "focused_phase5b_tests_passed": 35,
+    "guarded_full_collection_passed": 251,
+    "guarded_prohibited_container_checks_blocked": 37,
+    "holdout_safe_repository_tests_passed": 251,
+    "holdout_safe_main_selection_passed": 228,
+    "holdout_safe_phase4b_selection_passed": 23,
+    "sequence_chronology": "PASS",
+    "scaler_isolation": "PASS",
+    "tcn_causality": "PASS",
+    "model_shapes": "PASS",
+    "checkpoint_inference": "PASS"
+  },
+  "quality": {
+    "ruff_complete_lint": "PASS",
+    "ruff_phase5b_p1_format": "PASS",
+    "repository_wide_format_baseline_nonconforming_files": 52,
+    "environment_dependency_checks": "PASS",
+    "report_table_validation": "PASS"
+  },
+  "smoke_policy": {
+    "horizon_hours": 1,
+    "seed": 20260713,
+    "training_rows": 10240,
+    "internal_tail_rows": 3600,
+    "batch_size": 256,
+    "maximum_epochs_per_model": 2,
+    "fit_count": 2,
+    "scientific_result": false,
+    "smoke_mae_reported_or_used": false
+  },
+  "resource_condition": {
+    "frozen_total_training_ceiling_hours": 48,
+    "tcn_01_projected_163fit_hours": 78.36101025954355,
+    "gru_01_projected_163fit_hours": 31.236695543200913,
+    "projection_limit": "Smallest configurations only; linear largest-fold 60-epoch estimate; excludes validation, I/O, input construction, thermal variability, early stopping and wider-model effects; not a measured upper bound.",
+    "full_search_authorized": false
+  },
+  "evidence_tables": [
+    "reports/tables/phase5b_p1_smoke_benchmark.csv",
+    "reports/tables/phase5b_p1_model_parameters.csv"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "governance_amendment_id": "phase6b1_supervisor_unavailable_contingency_amendment_v1",
+  "governance_amendment_sha256": "cc95c1f59667694e556dfda87f697f42b98394d0adae1f4bf0915ff0eeec83f7",
+  "protocol_id": "phase6a_fg0_pm25_final_evaluation_v1",
+  "started_at_sgt": "2026-09-18T16:33:56+08:00",
+  "state": "ONE_TIME_EXECUTION_STARTED_DO_NOT_RERUN",
+  "strategy_freeze_sha256": "311e1ce54068c8c9b3aaf9149ab9bf9d727d2568459aafaf16b3c89a27da7a0c"
+}

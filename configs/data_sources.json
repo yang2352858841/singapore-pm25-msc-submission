@@ -1,0 +1,62 @@
+{
+  "historical_pm25": {
+    "source_name": "Historical 1-hr PM2.5",
+    "agency": "National Environment Agency",
+    "dataset_id": "d_6c0d5fc34838b12472475fdb73c0af29",
+    "official_source_url": "https://data.gov.sg/datasets/d_6c0d5fc34838b12472475fdb73c0af29/view",
+    "datastore_api_url": "https://data.gov.sg/api/action/datastore_search",
+    "expected_file_name": "Historical1hrPM2.5.csv",
+    "expected_format": "CSV",
+    "expected_size": "approximately 3 MB",
+    "expected_rows": "approximately 106.7K",
+    "expected_temporal_coverage": "April 2014 to May 2026",
+    "expected_last_updated": "2026-06-15",
+    "metadata_last_reverified": "2026-07-13",
+    "metadata_reverification_result": "Matched the current official data.gov.sg dataset page; no metadata difference found.",
+    "timezone": "Asia/Singapore",
+    "unit": "ug/m3",
+    "spatial_coverage": [
+      "north",
+      "south",
+      "east",
+      "west",
+      "central"
+    ],
+    "expected_schema": [
+      "1hr_pm25",
+      "north",
+      "south",
+      "east",
+      "west",
+      "central"
+    ],
+    "licence": "Singapore Open Data Licence",
+    "licence_url": "https://data.gov.sg/open-data-licence",
+    "retrieval_notes": "Use the official data.gov.sg datastore_search API to retrieve the verified historical dataset. Preserve every downloaded response and the reconstructed CSV as an immutable timestamped raw snapshot."
+  },
+  "current_pm25": {
+    "source_id": "data_gov_sg_nea_pm25_v2",
+    "source_name": "Official data.gov.sg / NEA PM2.5 real-time API",
+    "agency": "National Environment Agency",
+    "endpoint": "https://api-open.data.gov.sg/v2/real-time/api/pm25",
+    "endpoint_identity": "GET /v2/real-time/api/pm25",
+    "documentation_url": "https://guide.data.gov.sg/developer-guide/real-time-apis",
+    "timezone": "Asia/Singapore",
+    "unit": "ug/m3",
+    "spatial_coverage": [
+      "north",
+      "south",
+      "east",
+      "west",
+      "central"
+    ],
+    "observation_field": "data.items[].readings.pm25_one_hourly",
+    "observation_timestamp_field": "data.items[].timestamp",
+    "update_timestamp_field": "data.items[].updatedTimestamp",
+    "cadence": "hourly",
+    "authentication": "Public testing access works without a key; DATA_GOV_SG_API_KEY is supported for higher documented rate limits.",
+    "licence": "Singapore Open Data Licence",
+    "licence_url": "https://data.gov.sg/open-data-licence",
+    "last_live_verified": "2026-09-19"
+  }
+}

@@ -1,0 +1,139 @@
+Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore
+Reviewer installation record | 7 December 2026 SGT | Windows 11 x64 build 26300
+Fresh staged Git checkout with new .venv and empty uv cache.
+Selected console lines are shown with host-specific paths omitted.
+
+$ uv --version
+uv 0.12.18 (01cb90c1a 2026-09-22 x86_64-pc-windows-msvc)
+$ uv run --locked --offline --no-sync python --version
+Python 3.12.10
+
+$ uv lock --check
+Resolved 66 packages in 1ms
+
+$ uv sync --locked
+Creating virtual environment at: .venv
+Resolved 66 packages in 0.90ms
+Prepared 44 packages in 3.04s
+Installed 44 packages in 595ms
+ + altair==6.3.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + h11==0.16.0
+ + httptools==0.9.0
+ + idna==3.21
+ + itsdangerous==2.2.0
+ + jinja2==3.1.6
+ + joblib==1.5.2
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + markupsafe==3.0.4
+ + narwhals==2.30.0
+ + numpy==2.2.6
+ + packaging==26.4
+ + paho-mqtt==2.1.0
+ + pandas==2.3.3
+ + pillow==12.3.0
+ + protobuf==7.36.2
+ + pyarrow==25.0.1
+ + pydeck==0.9.3
+ + python-dateutil==4.0.0
+ + python-multipart==0.0.34
+ + pytz==2026.6
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rpds-py==2026.9.1
+ + scikit-learn==1.7.2
+ + scipy==1.18.1
+ + singapore-pm25-forecasting==0.2.0 (from [local source checkout])
+ + starlette==1.10.0
+ + streamlit==1.63.0
+ + threadpoolctl==3.8.0
+ + toml==0.10.2
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uvicorn==0.55.0
+ + watchdog==6.0.0
+ + websockets==16.1.1
+ + xgboost-cpu==3.1.2
+
+$ uv pip check
+Checked 44 packages in 135ms
+All installed packages are compatible
+
+Installed versions from uv pip list
+altair==6.3.0
+anyio==4.16.0
+attrs==26.1.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+h11==0.16.0
+httptools==0.9.0
+idna==3.21
+itsdangerous==2.2.0
+jinja2==3.1.6
+joblib==1.5.2
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+markupsafe==3.0.4
+narwhals==2.30.0
+numpy==2.2.6
+packaging==26.4
+paho-mqtt==2.1.0
+pandas==2.3.3
+pillow==12.3.0
+protobuf==7.36.2
+pyarrow==25.0.1
+pydeck==0.9.3
+python-dateutil==4.0.0
+python-multipart==0.0.34
+pytz==2026.6
+referencing==0.37.0
+requests==2.34.2
+rpds-py==2026.9.1
+scikit-learn==1.7.2
+scipy==1.18.1
+singapore-pm25-forecasting==0.2.0
+starlette==1.10.0
+streamlit==1.63.0
+threadpoolctl==3.8.0
+toml==0.10.2
+typing-extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+uvicorn==0.55.0
+watchdog==6.0.0
+websockets==16.1.1
+xgboost-cpu==3.1.2
+
+Fallback in a second clean Python 3.12 virtual environment
+$ python -m pip install -r requirements.txt
+Successfully installed altair-6.3.0 anyio-4.16.0 attrs-26.1.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.5.1 h11-0.16.0 httptools-0.9.0 idna-3.21 itsdangerous-2.2.0 jinja2-3.1.6 joblib-1.5.2 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 markupsafe-3.0.4 narwhals-2.30.0 numpy-2.2.6 packaging-26.4 paho-mqtt-2.1.0 pandas-2.3.3 pillow-12.3.0 protobuf-7.36.2 pyarrow-25.0.1 pydeck-0.9.3 python-dateutil-4.0.0 python-multipart-0.0.34 pytz-2026.6 referencing-0.37.0 requests-2.34.2 rpds-py-2026.9.1 scikit-learn-1.7.2 scipy-1.18.1 starlette-1.10.0 streamlit-1.63.0 threadpoolctl-3.8.0 toml-0.10.2 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 uvicorn-0.55.0 watchdog-6.0.0 websockets-16.1.1 xgboost-cpu-3.1.2
+Offline model and application preflight passed with the pip environment.
+
+Cross-platform binary wheel resolution from an empty environment
+x86_64-manylinux_2_28: Resolved 43 packages in 22ms; Would install 43 packages
+aarch64-manylinux_2_28: Resolved 43 packages in 21ms; Would install 43 packages
+aarch64-apple-darwin: Resolved 42 packages in 22ms; Would install 42 packages
+x86_64-apple-darwin: Resolved 42 packages in 21ms; Would install 42 packages
+
+Optional verification environment
+Resolved 66 packages in 0.81ms
+Installed 50 packages in 1.04s
+
+Focused regression
+SKIPPED [1] tests\test_historical_forecast.py:51: Authorised development checkpoints are local
+159 passed, 1 skipped, 1 warning in 24.55s
+
+Windows runtime and asset checks
+- uv launch, Git Bash wrapper and START_PM25.bat each returned HTTP health status ok.
+- Batch launcher reused the locked .venv read-only and verified 12 UBJs.
+- Online Edge run rendered fresh official LIVE input for five regions and both development replay modes.
+- With external source access blocked, Edge rendered the unavailable diagnostic with zero LIVE cards.
+- Both offline Wind Momentum exports matched all 90 frozen values. Local artwork and charts rendered with zero external browser requests.
+- SHA-256 matched for all 23 inventoried resources in the Windows checkout.

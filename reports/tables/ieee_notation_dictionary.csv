@@ -1,0 +1,47 @@
+symbol_id,latex_symbol,definition,unit_or_domain,equation_ids,implementation_status
+t,t,Forecast issue time at an exact hourly boundary,SGT timestamp,FCAST-001; INFO-001; WEATHER-TIME-002,VERIFIED_NOTATION
+r,r,Row/target region,"{north,south,east,west,central}",FCAST-001; TARGET-H01; REGION-ONEHOT-001,VERIFIED_NOTATION
+s,s,Source region or weather station (context distinguishes),region or station identifier,PM25-CROSS-L001; WEATHER-STATION-MEDIAN,VERIFIED_NOTATION
+R,\mathcal{R},Frozen five-region set,5 regions,FCAST-001; METRIC-MACRO,VERIFIED_NOTATION
+h,h,Direct forecast horizon,"hours; {1,3,6}",FCAST-001; TARGET-H01; SPLIT-EMBARGO,VERIFIED_NOTATION
+y,"y_{r,t}",Observed regional one-hour PM2.5 concentration,ug/m^3,FCAST-001; INFO-001; METRIC-MAE,VERIFIED_NOTATION
+yhat,"\widehat y_{r,t+h\mid t}",Project forecast issued at t for t+h,ug/m^3,FCAST-001; BASE-PERSIST; XGB-PRED,VERIFIED_NOTATION
+x,"\mathbf{x}_{r,t}",Predictor vector available at issue time under the active cutoffs,mixed by feature,FCAST-001; XGB-PRED,VERIFIED_NOTATION
+e_r,\mathbf{e}_r,Five-column one-hot region identity,unitless binary,FCAST-001; REGION-ONEHOT-001,VERIFIED_NOTATION
+f_h,f_h,Horizon-specific pooled XGBoost regressor,function,FCAST-001,VERIFIED_NOTATION
+tau,\tau_j,Observation source timestamp for feature j,SGT timestamp,INFO-001,VERIFIED_NOTATION
+o,o,Native weather observation timestamp,SGT timestamp,WEATHER-TIME-001; WEATHER-TIME-003,VERIFIED_NOTATION
+u,u,Weather reading update timestamp,SGT timestamp,WEATHER-TIME-004; WEATHER-ASOF-DUPLICATE,VERIFIED_NOTATION
+H,H,Left-labelled weather-hour start,SGT timestamp,WEATHER-TIME-001; WEATHER-STATION-MEDIAN,VERIFIED_NOTATION
+I(o),I(o),Half-open weather-hour interval,"[H,H+1h)",WEATHER-TIME-001,VERIFIED_NOTATION
+ell,\ell,PM2.5 lag,"hours; {1,2,3,6,12,24,48,72,168}",PM25-OWN-L001; PM25-CROSS-L001,VERIFIED_NOTATION
+w,w,Rolling-window size,"hours/readings; {3,6,12,24,48,168}",PM25-ROLL-W003-MEAN,VERIFIED_NOTATION
+q_t,q_t,Issue-time hour of day,integer 0..23,CAL-HOUR-SIN; CAL-HOUR-COS,VERIFIED_NOTATION
+d_t,d_t,Pandas day-of-week index (Monday=0),integer 0..6,CAL-DOW-SIN; CAL-DOW-COS; CAL-WEEKEND,VERIFIED_NOTATION
+m_t,m_t,Issue-time calendar month,integer 1..12,CAL-MONTH-SIN; CAL-MONTH-COS,VERIFIED_NOTATION
+z,z,Generic native numeric weather measurement,"deg C, %, or knots",WEATHER-CLEAN-FINITE; WEATHER-STATION-MEDIAN,VERIFIED_NOTATION
+RH,RH,Relative humidity,%,WEATHER-CLEAN-HUMIDITY,VERIFIED_NOTATION
+v,v,Wind speed,knots,WEATHER-CLEAN-WIND-SPEED; WEATHER-WIND-PAIR,VERIFIED_NOTATION
+theta,\theta,Wind direction,degrees; valid 0..360,WEATHER-WIND-PAIR; WEATHER-WIND-NATIVE-SIN,VERIFIED_NOTATION
+n_sH,"n_{s,H}",Valid native reading/pair count in station-hour,count,WEATHER-STATION-MIN30; WEATHER-WIND-STATION-SIN,VERIFIED_NOTATION
+m_rH,"m_{r,H}",Distinct valid station count in region-hour,stations,WEATHER-WIND-REGION-SIN; WEATHER-WIND-REGION-MIN2,VERIFIED_NOTATION
+S_valid,"\mathcal{S}_{r,H}^{\mathrm{valid}}",Set of valid station-hours for region r and hour H,set of stations,WEATHER-REGION-MEDIAN,VERIFIED_NOTATION
+R_sH,"R_{s,H}",Station-hour circular resultant magnitude,unitless nominal 0..1,WEATHER-WIND-STATION-R,VERIFIED_NOTATION
+R_rH,"R_{r,H}",Regional circular resultant magnitude,unitless nominal 0..1,WEATHER-WIND-REGION-R,VERIFIED_NOTATION
+K,K,Number of boosted trees,trees; selected historical value 150,XGB-PRED; XGB-OBJ,VERIFIED_NOTATION
+f_k,f_k,Regression tree k,function/output ug/m^3,XGB-PRED; XGB-OBJ,VERIFIED_NOTATION
+Omega,\Omega,XGBoost tree regularisation penalty,objective units,XGB-OBJ; XGB-REG,VERIFIED_NOTATION
+alpha,\alpha,L1 leaf-weight regularisation coefficient,unitless hyperparameter; selected 0.1,XGB-REG,VERIFIED_NOTATION
+lambda,\lambda,L2 leaf-weight regularisation coefficient,unitless hyperparameter; selected 2.0,XGB-REG,VERIFIED_NOTATION
+gamma,\gamma,Tree/split complexity coefficient,project numeric value not pinned,XGB-REG,VERIFIED_NOTATION
+T,T,Number of leaves in one tree,leaves,XGB-REG,VERIFIED_NOTATION
+w_leaf,\mathbf{w},Vector of tree leaf weights,model-output units,XGB-REG,VERIFIED_NOTATION
+n,n,Number of evaluated rows,count,METRIC-MAE; METRIC-RMSE,VERIFIED_NOTATION
+M,M,Evaluation metric (MAE or RMSE),ug/m^3,METRIC-MACRO; OUTER-EVAL,VERIFIED_NOTATION
+j,j,Outer validation fold index,fold 01..06 for weather design,SPLIT-EMBARGO; NESTED-SELECT; OUTER-EVAL,VERIFIED_NOTATION
+p,p,Candidate XGBoost parameter-set identifier,one of three frozen IDs,NESTED-SELECT,VERIFIED_NOTATION
+p_star,"p^*_{j,h}",Inner-selected parameter set for outer fold j and horizon h,parameter-set ID,NESTED-SELECT; OUTER-EVAL,VERIFIED_NOTATION
+g,g,Feature-group identifier,FG0_PM25 or approved weather group,OUTER-EVAL,VERIFIED_NOTATION
+phi_j,\phi_j,SHAP contribution of feature j,ug/m^3 model-output contribution,SHAP-DECOMP,VERIFIED_NOTATION
+E_f,\mathbb{E}[f(\mathbf{X})],SHAP baseline expected model output,ug/m^3,SHAP-DECOMP,VERIFIED_NOTATION
+NaN,\mathrm{NaN},Analytical missing value,unit follows variable,PM25-CROSS-MASK; WEATHER-REGION-MIN2; XGB-MISSING,VERIFIED_NOTATION

@@ -1,0 +1,1001 @@
+{
+  "additivity": {
+    "all_18_pass": true,
+    "maximum_error": 5.848082946613431e-05,
+    "tolerance": 0.0001
+  },
+  "deterministic_local_explanation": {
+    "additivity_reconstruction": 38.89828425041742,
+    "base_value": 12.814393043518066,
+    "fold": "validation_fold_06",
+    "horizon_hours": 1,
+    "issue_time_sgt": "2024-10-31T06:00:00+08:00",
+    "prediction": 38.898284912109375,
+    "region": "west",
+    "selection_rule": "maximum target PM2.5 in frozen 1h outer fold 06",
+    "target_pm25_ugm3": 91.0,
+    "target_time_sgt": "2024-10-31T07:00:00+08:00",
+    "top_contributions": [
+      {
+        "absolute_shap": 14.331875801086426,
+        "feature_family": "own_region_pm25_lags",
+        "feature_name": "own_pm25_lag_1h",
+        "feature_value": 54.0,
+        "rank": 1,
+        "signed_shap": 14.331875801086426
+      },
+      {
+        "absolute_shap": 5.903350353240967,
+        "feature_family": "shifted_rolling_pm25",
+        "feature_name": "own_pm25_roll_3h_mean",
+        "feature_value": 41.333332,
+        "rank": 2,
+        "signed_shap": 5.903350353240967
+      },
+      {
+        "absolute_shap": 1.8803834915161133,
+        "feature_family": "cross_region_pm25_lags",
+        "feature_name": "cross_north_pm25_lag_1h",
+        "feature_value": 32.0,
+        "rank": 3,
+        "signed_shap": 1.8803834915161133
+      },
+      {
+        "absolute_shap": 1.8278135061264038,
+        "feature_family": "cross_region_pm25_lags",
+        "feature_name": "cross_central_pm25_lag_1h",
+        "feature_value": 44.0,
+        "rank": 4,
+        "signed_shap": 1.8278135061264038
+      },
+      {
+        "absolute_shap": 1.3459415435791016,
+        "feature_family": "cross_region_pm25_lags",
+        "feature_name": "cross_east_pm25_lag_1h",
+        "feature_value": 49.0,
+        "rank": 5,
+        "signed_shap": 1.3459415435791016
+      },
+      {
+        "absolute_shap": 1.2830249071121216,
+        "feature_family": "shifted_rolling_pm25",
+        "feature_name": "own_pm25_roll_3h_min",
+        "feature_value": 27.0,
+        "rank": 6,
+        "signed_shap": 1.2830249071121216
+      },
+      {
+        "absolute_shap": 1.0634924173355103,
+        "feature_family": "cross_region_pm25_lags",
+        "feature_name": "cross_south_pm25_lag_1h",
+        "feature_value": 51.0,
+        "rank": 7,
+        "signed_shap": 1.0634924173355103
+      },
+      {
+        "absolute_shap": 0.8940848708152771,
+        "feature_family": "shifted_rolling_pm25",
+        "feature_name": "own_pm25_roll_168h_median",
+        "feature_value": 18.0,
+        "rank": 8,
+        "signed_shap": -0.8940848708152771
+      },
+      {
+        "absolute_shap": 0.6536675095558167,
+        "feature_family": "cross_region_pm25_lags",
+        "feature_name": "cross_central_pm25_lag_12h",
+        "feature_value": 30.0,
+        "rank": 9,
+        "signed_shap": -0.6536675095558167
+      },
+      {
+        "absolute_shap": 0.6068667769432068,
+        "feature_family": "own_region_pm25_lags",
+        "feature_name": "own_pm25_lag_168h",
+        "feature_value": 29.0,
+        "rank": 10,
+        "signed_shap": 0.6068667769432068
+      }
+    ]
+  },
+  "exact_models_explained": {
+    "architecture": "pooled_regional_direct_model_per_horizon",
+    "feature_group": "FG_WIND",
+    "horizons_hours": [
+      1,
+      3,
+      6
+    ],
+    "mapping_sensitivity_model_count": 18,
+    "models_refitted": true,
+    "outer_folds": [
+      "validation_fold_01",
+      "validation_fold_02",
+      "validation_fold_03",
+      "validation_fold_04",
+      "validation_fold_05",
+      "validation_fold_06"
+    ],
+    "parameter_selection_performed": false,
+    "parameter_set_id": "xgb_p03_deeper_regularized",
+    "primary_model_count": 18
+  },
+  "execution_timestamp": "2026-07-29T15:06:48.669053+08:00",
+  "feature_family_inventory": [
+    {
+      "feature_family": "region_identity",
+      "feature_name": "region_north",
+      "feature_position": 1,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "region_identity",
+      "feature_name": "region_south",
+      "feature_position": 2,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "region_identity",
+      "feature_name": "region_east",
+      "feature_position": 3,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "region_identity",
+      "feature_name": "region_west",
+      "feature_position": 4,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "region_identity",
+      "feature_name": "region_central",
+      "feature_position": 5,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "own_region_pm25_lags",
+      "feature_name": "own_pm25_lag_1h",
+      "feature_position": 6,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "own_region_pm25_lags",
+      "feature_name": "own_pm25_lag_2h",
+      "feature_position": 7,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "own_region_pm25_lags",
+      "feature_name": "own_pm25_lag_3h",
+      "feature_position": 8,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "own_region_pm25_lags",
+      "feature_name": "own_pm25_lag_6h",
+      "feature_position": 9,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "own_region_pm25_lags",
+      "feature_name": "own_pm25_lag_12h",
+      "feature_position": 10,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "own_region_pm25_lags",
+      "feature_name": "own_pm25_lag_24h",
+      "feature_position": 11,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "own_region_pm25_lags",
+      "feature_name": "own_pm25_lag_48h",
+      "feature_position": 12,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "own_region_pm25_lags",
+      "feature_name": "own_pm25_lag_72h",
+      "feature_position": 13,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "own_region_pm25_lags",
+      "feature_name": "own_pm25_lag_168h",
+      "feature_position": 14,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_3h_mean",
+      "feature_position": 15,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_3h_median",
+      "feature_position": 16,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_3h_std",
+      "feature_position": 17,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_3h_min",
+      "feature_position": 18,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_3h_max",
+      "feature_position": 19,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_6h_mean",
+      "feature_position": 20,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_6h_median",
+      "feature_position": 21,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_6h_std",
+      "feature_position": 22,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_6h_min",
+      "feature_position": 23,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_6h_max",
+      "feature_position": 24,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_12h_mean",
+      "feature_position": 25,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_12h_median",
+      "feature_position": 26,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_12h_std",
+      "feature_position": 27,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_12h_min",
+      "feature_position": 28,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_12h_max",
+      "feature_position": 29,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_24h_mean",
+      "feature_position": 30,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_24h_median",
+      "feature_position": 31,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_24h_std",
+      "feature_position": 32,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_24h_min",
+      "feature_position": 33,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_24h_max",
+      "feature_position": 34,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_48h_mean",
+      "feature_position": 35,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_48h_median",
+      "feature_position": 36,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_48h_std",
+      "feature_position": 37,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_48h_min",
+      "feature_position": 38,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_48h_max",
+      "feature_position": 39,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_168h_mean",
+      "feature_position": 40,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_168h_median",
+      "feature_position": 41,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_168h_std",
+      "feature_position": 42,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_168h_min",
+      "feature_position": 43,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "shifted_rolling_pm25",
+      "feature_name": "own_pm25_roll_168h_max",
+      "feature_position": 44,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cyclical_calendar",
+      "feature_name": "calendar_hour_sin",
+      "feature_position": 45,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cyclical_calendar",
+      "feature_name": "calendar_hour_cos",
+      "feature_position": 46,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cyclical_calendar",
+      "feature_name": "calendar_day_of_week_sin",
+      "feature_position": 47,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cyclical_calendar",
+      "feature_name": "calendar_day_of_week_cos",
+      "feature_position": 48,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cyclical_calendar",
+      "feature_name": "calendar_weekend",
+      "feature_position": 49,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cyclical_calendar",
+      "feature_name": "calendar_month_sin",
+      "feature_position": 50,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cyclical_calendar",
+      "feature_name": "calendar_month_cos",
+      "feature_position": 51,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_north_pm25_lag_1h",
+      "feature_position": 52,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_north_pm25_lag_2h",
+      "feature_position": 53,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_north_pm25_lag_3h",
+      "feature_position": 54,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_north_pm25_lag_6h",
+      "feature_position": 55,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_north_pm25_lag_12h",
+      "feature_position": 56,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_north_pm25_lag_24h",
+      "feature_position": 57,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_north_pm25_lag_48h",
+      "feature_position": 58,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_north_pm25_lag_72h",
+      "feature_position": 59,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_north_pm25_lag_168h",
+      "feature_position": 60,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_south_pm25_lag_1h",
+      "feature_position": 61,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_south_pm25_lag_2h",
+      "feature_position": 62,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_south_pm25_lag_3h",
+      "feature_position": 63,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_south_pm25_lag_6h",
+      "feature_position": 64,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_south_pm25_lag_12h",
+      "feature_position": 65,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_south_pm25_lag_24h",
+      "feature_position": 66,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_south_pm25_lag_48h",
+      "feature_position": 67,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_south_pm25_lag_72h",
+      "feature_position": 68,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_south_pm25_lag_168h",
+      "feature_position": 69,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_east_pm25_lag_1h",
+      "feature_position": 70,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_east_pm25_lag_2h",
+      "feature_position": 71,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_east_pm25_lag_3h",
+      "feature_position": 72,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_east_pm25_lag_6h",
+      "feature_position": 73,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_east_pm25_lag_12h",
+      "feature_position": 74,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_east_pm25_lag_24h",
+      "feature_position": 75,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_east_pm25_lag_48h",
+      "feature_position": 76,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_east_pm25_lag_72h",
+      "feature_position": 77,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_east_pm25_lag_168h",
+      "feature_position": 78,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_west_pm25_lag_1h",
+      "feature_position": 79,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_west_pm25_lag_2h",
+      "feature_position": 80,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_west_pm25_lag_3h",
+      "feature_position": 81,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_west_pm25_lag_6h",
+      "feature_position": 82,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_west_pm25_lag_12h",
+      "feature_position": 83,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_west_pm25_lag_24h",
+      "feature_position": 84,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_west_pm25_lag_48h",
+      "feature_position": 85,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_west_pm25_lag_72h",
+      "feature_position": 86,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_west_pm25_lag_168h",
+      "feature_position": 87,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_central_pm25_lag_1h",
+      "feature_position": 88,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_central_pm25_lag_2h",
+      "feature_position": 89,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_central_pm25_lag_3h",
+      "feature_position": 90,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_central_pm25_lag_6h",
+      "feature_position": 91,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_central_pm25_lag_12h",
+      "feature_position": 92,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_central_pm25_lag_24h",
+      "feature_position": 93,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_central_pm25_lag_48h",
+      "feature_position": 94,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_central_pm25_lag_72h",
+      "feature_position": 95,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "cross_region_pm25_lags",
+      "feature_name": "cross_central_pm25_lag_168h",
+      "feature_position": 96,
+      "is_wind_control": false,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_speed_measurement",
+      "feature_name": "weather_wind_speed_latest_completed_hour_knots",
+      "feature_position": 97,
+      "is_wind_control": false,
+      "is_wind_measurement": true
+    },
+    {
+      "feature_family": "wind_direction_measurement",
+      "feature_name": "weather_wind_direction_latest_completed_hour_sin",
+      "feature_position": 98,
+      "is_wind_control": false,
+      "is_wind_measurement": true
+    },
+    {
+      "feature_family": "wind_direction_measurement",
+      "feature_name": "weather_wind_direction_latest_completed_hour_cos",
+      "feature_position": 99,
+      "is_wind_control": false,
+      "is_wind_measurement": true
+    },
+    {
+      "feature_family": "wind_direction_measurement",
+      "feature_name": "weather_wind_direction_latest_completed_hour_resultant_magnitude",
+      "feature_position": 100,
+      "is_wind_control": false,
+      "is_wind_measurement": true
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_speed_native_valid_reading_count",
+      "feature_position": 101,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_speed_valid_station_count",
+      "feature_position": 102,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_speed_missing_flag",
+      "feature_position": 103,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_speed_invalid_value_flag",
+      "feature_position": 104,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_speed_update_time_failure_flag",
+      "feature_position": 105,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_speed_duplicate_conflict_flag",
+      "feature_position": 106,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_speed_insufficient_station_count_flag",
+      "feature_position": 107,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_direction_native_valid_reading_count",
+      "feature_position": 108,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_direction_valid_station_count",
+      "feature_position": 109,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_direction_missing_flag",
+      "feature_position": 110,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_direction_invalid_value_flag",
+      "feature_position": 111,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_direction_update_time_failure_flag",
+      "feature_position": 112,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_direction_duplicate_conflict_flag",
+      "feature_position": 113,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    },
+    {
+      "feature_family": "wind_availability_controls",
+      "feature_name": "weather_wind_direction_insufficient_station_count_flag",
+      "feature_position": 114,
+      "is_wind_control": true,
+      "is_wind_measurement": false
+    }
+  ],
+  "final_holdout_evaluated": false,
+  "final_holdout_loaded": false,
+  "git_commit_at_execution": "fd1650e0b46cfd4479d647e1712ffd918bf2e515",
+  "later_phase_started": false,
+  "manifest_version": "phase4_shap_model_manifest_v1",
+  "prediction_reproduction": {
+    "all_pass": true,
+    "maximum_difference": 7.105427357601002e-15
+  },
+  "rainfall_used": false,
+  "reproducibility": {
+    "all_pass": true,
+    "maximum_shap_difference": 0.0,
+    "maximum_summary_difference": 0.0
+  },
+  "runtime": {
+    "aggregation_seconds": 0.720996499992907,
+    "final_execution_wall_clock_seconds_across_resumptions": 739.7,
+    "final_execution_resumption_count": 1,
+    "checkpoint_count": 54,
+    "checkpoints_created_this_invocation": 0,
+    "checkpoints_reused_this_invocation": 54,
+    "independent_primary_runs": 2,
+    "invocation_seconds": 39.46369470003992,
+    "mapping_sensitivity_models": 18,
+    "primary_models": 18,
+    "summed_model_refit_seconds": 467.7859266991727,
+    "summed_shap_calculation_seconds": 177.62016030051745,
+    "total_explained_primary_rows": 194400
+  },
+  "scientific_verdict": {
+    "all_18_additivity_pass": true,
+    "all_18_prediction_reproduction_pass": true,
+    "central_mapping_material": true,
+    "family_stability_pass": true,
+    "median_family_spearman_by_horizon": {
+      "1": 0.9761904761904763,
+      "3": 1.0,
+      "6": 1.0
+    },
+    "no_single_fold_driver": true,
+    "nontrivial_observed_wind_attribution": true,
+    "observed_wind_attribution_share": 0.06585808344825315,
+    "reproducibility_pass": true,
+    "single_fold_driver_exclusions": [
+      {
+        "first": "region_identity",
+        "horizon_hours": 1,
+        "normalized_importance_mean": 2.5673274187225256e-06
+      },
+      {
+        "first": "region_identity",
+        "horizon_hours": 3,
+        "normalized_importance_mean": 0.0
+      },
+      {
+        "first": "region_identity",
+        "horizon_hours": 6,
+        "normalized_importance_mean": 8.576548595581649e-07
+      }
+    ],
+    "technical_validity_pass": true,
+    "verdict": "SHAP EXPLANATIONS ARE PARTIALLY STABLE AND REGION-DEPENDENT"
+  },
+  "shap_configuration": {
+    "additivity_absolute_tolerance": 0.0001,
+    "check_additivity_argument": false,
+    "display_sample_only": true,
+    "display_sample_seed": 20260713,
+    "explainer_type": "shap.TreeExplainer",
+    "explanation_population": "all untouched outer-validation rows",
+    "feature_perturbation": "tree_path_dependent",
+    "model_output": "raw",
+    "output_dtype": "float32",
+    "package_version": "0.52.0"
+  },
+  "weather_2025_2026_acquired": false
+}

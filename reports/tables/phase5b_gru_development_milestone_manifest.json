@@ -1,0 +1,166 @@
+{
+  "schema_version": "phase5b_gru_development_milestone_manifest_v1",
+  "milestone_name": "PHASE 5B LEARNED-TEMPORAL COMPARISON CLOSED",
+  "generated_at": "2026-09-17T10:17:21.3436010+08:00",
+  "project": "Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore",
+  "subtitle": "Trend Interpretation with Leakage-Safe and Availability-Aware Weather Features",
+  "protocol_version": "phase5b_deep_temporal_v1_1_compute_amendment",
+  "split_version": "phase2_chronological_v2_horizon_purged",
+  "scenario": "B",
+  "family": "GRU",
+  "configuration_id": "gru_01",
+  "run_id": "run_06f0a0b2aa6619352b63",
+  "plan_id": "5fba4f14a6716c1f53260bc78379e19e215fd4a7c35f93f48e1156df26ab79d6",
+  "configuration_hash": "68fea378800b5f629ca70cb2da8b7cc89f374bfd566d75efa86b3a92efd41ba3",
+  "protocol_hash": "45f64b34cb44425c35c2d69a485cca9f265edb01374ec120210e0893b3595e54",
+  "runtime_provenance_hash": "cb6efe239c204671ce501a7108fd769650c3908f375c2a13fc24789a305ab910",
+  "family_lock_hash": "f7a7e3d27fbf5b25f14114b56d90a26858c5e4a87edaf5900766dd8f4155ea71",
+  "fit_count": 91,
+  "fit_schedule": {
+    "epoch_selection": 18,
+    "full_inner_refit": 18,
+    "outer_refit": 54,
+    "fixed_repeat": 1,
+    "maximum_fit_epochs": 2730
+  },
+  "fit_status": {
+    "COMPLETE": 91,
+    "PENDING": 0,
+    "RUNNING": 0,
+    "INTERRUPTED": 0,
+    "FAILED": 0
+  },
+  "checkpoint_integrity": {
+    "fit_directories": 91,
+    "member_files": 273,
+    "total_files_including_manifests": 364,
+    "partial_files": 0,
+    "failure_files": 0,
+    "canonical_manifest_hashes_match_ledger": 91,
+    "member_sizes_and_sha256_match": 273,
+    "family_lock_checkpoint_order_matches_plan": true
+  },
+  "outer_release": {
+    "released_after_family_lock": true,
+    "outer_cells": 54,
+    "prediction_rows": 583200,
+    "metric_rows": 972,
+    "summary_rows": 54,
+    "plan_mutated": false,
+    "continuation_changed_by_outer_scores": false,
+    "outer_predictions_sha256": "02a23f6839ef050ba8ba107714a2e7c5f4608b0240a2a0d4e05fe31c1976eee4",
+    "outer_metrics_sha256": "fcba6a2ea4e9154778fb06541fc0331c63c937650646852f000a338b51c483b7",
+    "outer_metric_summary_sha256": "e4c71566059e582d0af333dae436e9321d40cb44eee2f4d94a8ce72bc9cf3738"
+  },
+  "reconciliation": {
+    "tcn_gru_reference_metric_rows_each": 648,
+    "tcn_gru_fg0_and_persistence_reference_rows_match_exactly": true,
+    "aggregate_predictions_equal_outer_cell_union": true,
+    "aggregate_metrics_equal_outer_cell_union": true,
+    "prediction_key_duplicates": 0,
+    "maximum_metric_difference_recomputed_from_serialized_predictions": 2.3743156107869368e-08,
+    "maximum_summary_difference_recomputed_from_authoritative_metrics": 1.7763568394002505e-15,
+    "serialized_prediction_precision_note": "The released metrics were computed from in-memory predictions before CSV serialization; the bounded difference is serialization precision, not a row or identity mismatch."
+  },
+  "repeat_check": {
+    "fit_id": "fit_696ca8953dc980cf8cc6b6ef43658ba6b96538ce59523157a3ef369ebdd8f195",
+    "repeat_of_fit_id": "fit_61c70f35170d32c44079f0248907311b1dcc09df9575fbc1342b20350a7ac90b",
+    "row_count": 10800,
+    "maximum_absolute_difference": 0.0,
+    "tolerance": 1e-06,
+    "pass": true,
+    "outer_scores_used_for_selection": false
+  },
+  "macro_metrics": [
+    {
+      "horizon_hours": 1,
+      "gru_mae": 3.7778868596310975,
+      "gru_rmse": 5.057037263165736,
+      "fg0_mae": 3.5021036884151857,
+      "fg0_rmse": 4.6599147770803775,
+      "persistence_mae": 3.9726388888888895,
+      "persistence_rmse": 5.42483481860695,
+      "relative_gru_vs_fg0_mae_percent": 7.874786007284453,
+      "relative_gru_vs_persistence_mae_percent": -4.902334058162088
+    },
+    {
+      "horizon_hours": 3,
+      "gru_mae": 4.454445056852736,
+      "gru_rmse": 5.874566984000205,
+      "fg0_mae": 3.9935488039512688,
+      "fg0_rmse": 5.269040400582385,
+      "persistence_mae": 4.793364197530864,
+      "persistence_rmse": 6.463636253885353,
+      "relative_gru_vs_fg0_mae_percent": 11.541019667656249,
+      "relative_gru_vs_persistence_mae_percent": -7.070590230817658
+    },
+    {
+      "horizon_hours": 6,
+      "gru_mae": 4.832043424287941,
+      "gru_rmse": 6.344363604647134,
+      "fg0_mae": 4.317477660466123,
+      "fg0_rmse": 5.672794267423248,
+      "persistence_mae": 5.399151234567901,
+      "persistence_rmse": 7.213694924836533,
+      "relative_gru_vs_fg0_mae_percent": 11.91820327256227,
+      "relative_gru_vs_persistence_mae_percent": -10.503647437194743
+    }
+  ],
+  "promotion_rule": {
+    "minimum_gain_vs_fg0_each_horizon_percent": 1.0,
+    "gru_gain_vs_fg0_percent": {
+      "1h": -7.874786007284453,
+      "3h": -11.541019667656249,
+      "6h": -11.91820327256227
+    },
+    "fold_wins_vs_fg0": {
+      "1h": "0/6",
+      "3h": "0/6",
+      "6h": "0/6"
+    },
+    "positive_gain_seeds_vs_fg0": {
+      "1h": "0/3",
+      "3h": "0/3",
+      "6h": "0/3"
+    },
+    "macro_fold_seed_mae_wins_vs_fg0": {
+      "1h": "0/18",
+      "3h": "0/18",
+      "6h": "0/18"
+    },
+    "relative_rmse_degradation_vs_fg0_percent": {
+      "1h": 8.52209761514504,
+      "3h": 11.492160571607888,
+      "6h": 11.838422223073724
+    },
+    "regions_triggering_disallowed_systematic_degradation": [
+      "north",
+      "south",
+      "east",
+      "west",
+      "central"
+    ],
+    "integrity_and_reproducibility": "PASS",
+    "overall": "FAIL"
+  },
+  "phase5b_conclusion": {
+    "tcn_status": "COMPLETE_DOES_NOT_REPLACE_FG0",
+    "gru_status": "COMPLETE_DOES_NOT_REPLACE_FG0",
+    "phase5b_status": "CLOSED",
+    "selected_pm25_only_development_candidate": "FG0_PM25",
+    "additional_neural_tuning_authorized": false,
+    "next_gate": "STRATEGY_FREEZE"
+  },
+  "holdout_status": "sealed for scientific evaluation with a recorded byte-level access incident",
+  "final_holdout_accessed_by_closure_task": false,
+  "reports": [
+    "reports/phase5b_gru_development_milestone_summary.md",
+    "reports/phase5b_learned_temporal_comparison_closure.md"
+  ],
+  "metric_tables": [
+    "reports/tables/phase5b_gru_vs_fg0_tcn_persistence.csv",
+    "experiments/deep/phase5b_gru/phase5b_deep_temporal_v1_1_compute_amendment/run_06f0a0b2aa6619352b63/metrics/outer_metric_summary.csv",
+    "experiments/deep/phase5b_gru/phase5b_deep_temporal_v1_1_compute_amendment/run_06f0a0b2aa6619352b63/metrics/outer_metrics.csv",
+    "experiments/deep/phase5b_gru/phase5b_deep_temporal_v1_1_compute_amendment/run_06f0a0b2aa6619352b63/metrics/outer_predictions.csv"
+  ]
+}

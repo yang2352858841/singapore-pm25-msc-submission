@@ -1,0 +1,117 @@
+{
+  "config_version": "phase4_shap_stability_v1",
+  "scope": {
+    "common_period_start": "2017-01-01T00:00:00+08:00",
+    "common_period_end": "2024-12-31T23:00:00+08:00",
+    "horizons_hours": [1, 3, 6],
+    "outer_folds": [
+      "validation_fold_01",
+      "validation_fold_02",
+      "validation_fold_03",
+      "validation_fold_04",
+      "validation_fold_05",
+      "validation_fold_06"
+    ],
+    "regions": ["north", "south", "east", "west", "central"],
+    "scenario": "B",
+    "weather_timing_rule": "LATENCY_T_MINUS_2",
+    "mapping": "primary",
+    "final_holdout_access_allowed": false,
+    "weather_2025_2026_acquisition_allowed": false,
+    "rainfall_allowed": false,
+    "parameter_selection_allowed": false
+  },
+  "frozen_model": {
+    "feature_group": "FG_WIND",
+    "feature_count": 114,
+    "ordered_feature_hash": "051c56b6d0f1d8795fbf24051fbdc5fcbe2c9bf49eab5950572af20fe87e81d2",
+    "fg0_feature_count": 96,
+    "fg0_ordered_feature_hash": "9fba69ac579fd1d88ccff18783376444a723b0ccf34991a148958bcda47f74b4",
+    "parameter_set_id": "xgb_p03_deeper_regularized",
+    "parameter_config": "configs/phase3_xgboost.json",
+    "architecture": "pooled_regional_direct_model_per_horizon",
+    "random_seed": 20260713,
+    "n_jobs": 1,
+    "tree_method": "hist",
+    "input_dtype": "float32",
+    "prediction_tolerance": 1e-12
+  },
+  "shap": {
+    "package_version": "0.52.0",
+    "explainer_type": "shap.TreeExplainer",
+    "feature_perturbation": "tree_path_dependent",
+    "model_output": "raw",
+    "check_additivity_argument": false,
+    "output_dtype": "float32",
+    "additivity_absolute_tolerance": 0.0001,
+    "explanation_population": "all untouched outer-validation rows",
+    "display_sample_only": true,
+    "display_sample_seed": 20260713
+  },
+  "feature_families": [
+    "region_identity",
+    "own_region_pm25_lags",
+    "cross_region_pm25_lags",
+    "shifted_rolling_pm25",
+    "cyclical_calendar",
+    "wind_speed_measurement",
+    "wind_direction_measurement",
+    "wind_availability_controls"
+  ],
+  "wind_analysis": {
+    "speed_bins_knots": [0.0, 2.0, 4.0, 6.0, 8.0, 12.0, 30.0],
+    "minimum_bin_support": 30,
+    "direction_sector_count": 8,
+    "low_resultant_threshold": 0.2,
+    "availability_strata": {
+      "A": "wind speed and direction both usable",
+      "B": "wind speed usable but direction unavailable",
+      "C": "wind direction usable but speed unavailable",
+      "D": "neither wind speed nor direction usable"
+    }
+  },
+  "stability": {
+    "top_k": [10, 20],
+    "family_stable_median_spearman_minimum": 0.8,
+    "single_fold_dominance_fraction": 0.5,
+    "material_family_share_minimum": 0.001,
+    "nontrivial_observed_wind_share_minimum": 0.001,
+    "central_mapping_material_mae_threshold": 0.01,
+    "strict_summary_tolerance": 1e-12
+  },
+  "reproducibility": {
+    "runs": ["run_1", "run_2"],
+    "recompute_models_and_shap_each_run": true,
+    "shap_absolute_tolerance": 0.0,
+    "summary_absolute_tolerance": 1e-12
+  },
+  "inputs": {
+    "phase3b2_config": "configs/phase3b2_weather_model_comparison.json",
+    "phase3b2_config_sha256": "bc7abeaf4eba2a807c61eac07ee9fd6baaf1b59824a6125f1bee45fb8d74251d",
+    "phase3b2_input_manifest": "experiments/manifests/phase3b2_model_input_manifest.json",
+    "phase3b2_input_manifest_sha256": "68edd4ef4f1e8917c8e407f6c801b0250bc415335dbefa0063a3eb0679e0c8fd",
+    "phase3b2_model_manifest": "experiments/manifests/phase3b2_model_manifest.json",
+    "phase3b2_model_manifest_sha256": "349e224f2a7f3076c9126db301603fe859568875f155ec5c1400342d4d3b7ef5",
+    "phase3b2_fold_metrics": "reports/tables/phase3b2_fold_metrics.csv",
+    "phase3b2_fold_metrics_sha256": "db1b9d25a91f957ade51ce28c99a0a8a0109bfd103e592b401163b63482d67b5",
+    "phase3b2_mapping_sensitivity": "reports/tables/phase3b2_mapping_sensitivity.csv",
+    "phase3b2_mapping_sensitivity_sha256": "4871656ee9375d554a71536370ab16edc9051ec2c5cb77539bee89f09e358c8f",
+    "phase3b2_checkpoint_database": "experiments/checkpoints/phase3b2/checkpoints.sqlite",
+    "phase3b2a_model_manifest": "experiments/manifests/phase3b2a_model_manifest.json",
+    "phase3b2a_model_manifest_sha256": "789cd5f4654786b5ffe2264a951711eb69a9f4df4fc79a1a2bd9f28b90ba8847",
+    "phase3b2a_feature_inventory": "reports/tables/phase3b2a_feature_inventory.csv",
+    "phase3b2a_feature_inventory_sha256": "8a88b92b8b636f9b045882fbe13169a7494c2d607e44c8e9a1ef55a8cf9ccb87",
+    "raw_pm25_path": "data/raw/pm25/20260710T175440+0800/Historical1hrPM2.5.csv",
+    "raw_pm25_sha256": "463bc213c94f0775358a202240f6f0d89aed1f83c9744611a068a8bc7fbe2a69"
+  },
+  "artifacts": {
+    "directory": "experiments/shap/phase4",
+    "checkpoint_schema_version": "phase4_shap_checkpoint_v1",
+    "compression": "numpy savez_compressed",
+    "atomic_write": true
+  },
+  "references": {
+    "shap_pypi": "https://pypi.org/project/shap/",
+    "tree_explainer_documentation": "https://shap.readthedocs.io/en/latest/generated/shap.TreeExplainer.html"
+  }
+}

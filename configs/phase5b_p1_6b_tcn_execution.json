@@ -1,0 +1,88 @@
+{
+  "schema_version": "phase5b_p1_6b0_tcn_execution_v1",
+  "project_title": "Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore",
+  "implementation_scope": "SCIENTIFIC_EXECUTOR_AND_CLI_INTEGRATION_ONLY",
+  "scientific_execution_default": false,
+  "active_amendment": "configs/phase5b_deep_temporal_amended.json",
+  "active_amendment_sha256": "8219887977f35a217f0903605637d5d1a3e29d48a7c2a32e7d88f3cb8d0033ba",
+  "p1_6a_runner_contract": "configs/phase5b_p1_6a_tcn_runner.json",
+  "p1_6a_runner_contract_sha256": "0a57f43d2b46a12f1a18bf501523252e369a4b4eb375fa16ea36655c3c05a6ff",
+  "frozen_plan": "experiments/manifests/phase5b_p1_6a_tcn_authorised_fit_plan.json",
+  "frozen_plan_file_sha256": "4dba557abc74f1e277de0af92d2df68a6ff59ccf01c2d974c35e6c93fa48c78e",
+  "authorised_family": "TCN",
+  "authorised_configuration": "tcn_01",
+  "expected_fit_count": 91,
+  "expected_maximum_fit_epochs": 2730,
+  "expected_plan_id": "7ce43090c956332242e87503c1325cd75cb221f0155c8b5d15a294409686cbe0",
+  "stage_fit_counts": {
+    "epoch_selection": 18,
+    "full_inner_refit": 18,
+    "outer_refit": 54,
+    "repeat": 1
+  },
+  "required_acknowledgement": "AUTHORISE_TCN_tcn_01_91_FITS_PLAN_7ce43090c956332242e87503c1325cd75cb221f0155c8b5d15a294409686cbe0",
+  "environment": {
+    "required_python": "3.12.10",
+    "required_torch": "2.14.0+cu126",
+    "required_cuda_available": true,
+    "required_cuda_runtime": "12.6",
+    "required_gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "required_venv_executable": ".venv-neural/Scripts/python.exe",
+    "required_runtime_provenance_hash": "640138e6003d28933f7278780484960c04afa6c09d135eb87c887a05d97ebc5e"
+  },
+  "budget": {
+    "global_ceiling_hours": 48.0,
+    "tcn_training_hours": 21.873778937479948,
+    "variable_overhead_multiplier": 1.25,
+    "tcn_variable_overhead_hours": 5.468444734369987,
+    "tcn_fixed_overhead_hours": 1.5,
+    "tcn_reserved_hours": 28.842223671849936,
+    "reserved_gru_hours": 11.399307110549397,
+    "projected_global_hours_at_start": 40.24153078239934,
+    "planned_safety_margin_hours": 7.758469217600663,
+    "per_fit_ceiling_hours": 2.0,
+    "process_rss_ceiling_gib": 12
+  },
+  "disk": {
+    "expected_typical_generated_bytes": 82476307,
+    "expected_maximum_generated_artifact_gib": 5,
+    "required_post_run_free_floor_gib": 5,
+    "required_start_free_gib": 10
+  },
+  "run_identity": {
+    "schema_version": "phase5b_p1_6b_tcn_run_identity_v1",
+    "executor_code_files": [
+      "src/pm25_forecasting/deep/data.py",
+      "src/pm25_forecasting/deep/models.py",
+      "src/pm25_forecasting/deep/training.py",
+      "src/pm25_forecasting/deep/orchestration.py",
+      "src/pm25_forecasting/deep/scientific.py",
+      "scripts/run_phase5b_p1_6b_tcn.py"
+    ],
+    "required_executor_code_hash": "4918b8c285705f33571377202d63a24a43542c051728885e832288ac9f7c5a1c",
+    "expected_identity_hash": "1e686ddb6cd861d975913761abc825c3f0dd3265678abe624de4ad6690b3f062",
+    "expected_run_id": "run_1e686ddb6cd861d97591",
+    "root_template": "experiments/deep/phase5b_tcn/<protocol_version>/<run_id>"
+  },
+  "output_files": {
+    "run_manifest": "manifest/run_manifest.json",
+    "fit_plan": "manifest/fit_plan.json",
+    "ledger": "ledger/fit_ledger.sqlite",
+    "ledger_snapshot": "ledger/fit_ledger_snapshot.json",
+    "checkpoints": "checkpoints/<fit_id>/",
+    "logs": "logs/runner.log",
+    "failures": "failures/",
+    "fit_metrics": "metrics/outer/<fit_id>/",
+    "outer_metrics": "metrics/outer_metrics.csv",
+    "outer_predictions": "metrics/outer_predictions.csv",
+    "outer_metric_summary": "metrics/outer_metric_summary.csv",
+    "final_summary": "summaries/tcn_scientific_run_summary.json",
+    "family_lock": "locks/tcn_family.lock.json",
+    "outer_score_release": "locks/tcn_outer_score_release.json"
+  },
+  "outer_score_release_requires_complete_family_lock": true,
+  "outer_score_may_change_plan": false,
+  "final_holdout_access_allowed": false,
+  "development_prefix_last_issue": "2024-12-02T12:00:00+08:00",
+  "development_prefix_loader_end": "2024-12-02T19:00:00+08:00"
+}

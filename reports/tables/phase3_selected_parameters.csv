@@ -1,0 +1,4 @@
+split_version,horizon_hours,calendar_encoding,colsample_bytree,learning_rate,max_depth,min_child_weight,n_estimators,parameter_set_id,reg_alpha,reg_lambda,subsample,macro_validation_mae_mean,macro_validation_mae_std,macro_validation_rmse_mean
+phase2_chronological_v2_horizon_purged,1,cyclical,0.8,0.08,5,5,150,xgb_p03_deeper_regularized,0.1,2.0,0.85,3.4929478214,0.4107685676405,4.6477094796875
+phase2_chronological_v2_horizon_purged,3,cyclical,0.8,0.08,5,5,150,xgb_p03_deeper_regularized,0.1,2.0,0.85,4.019285536025,0.5210114201562359,5.305857583675
+phase2_chronological_v2_horizon_purged,6,cyclical,0.8,0.08,5,5,150,xgb_p03_deeper_regularized,0.1,2.0,0.85,4.3384087065375,0.5946196114988083,5.6915695331125

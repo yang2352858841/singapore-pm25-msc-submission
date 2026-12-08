@@ -1,0 +1,19 @@
+horizon_hours,fold,total_rows,usable_wind_rows,missing_wind_rows,usable_percentage,wind_measurement_attribution,wind_control_attribution,fg_wind_minus_fg0_mae_delta,observed_row_delta,missing_row_delta,evidence_type
+1,validation_fold_01,2160,0,2160,0.0,0.12162056582109708,0.013882506771693039,-0.03809007041984147,,-0.03809007041984147,missing-path attribution and pooled-model structural effects
+1,validation_fold_02,2160,0,2160,0.0,0.12472723445481716,0.02511099401843458,-0.010392012198766398,,-0.010392012198766398,missing-path attribution and pooled-model structural effects
+1,validation_fold_03,2160,0,2160,0.0,0.1264530714276555,0.023125242745320268,-0.027586428324381185,,-0.027586428324381185,missing-path attribution and pooled-model structural effects
+1,validation_fold_04,2160,0,2160,0.0,0.15622156456070957,0.042003741518662235,-0.03345097899436933,,-0.03345097899436933,missing-path attribution and pooled-model structural effects
+1,validation_fold_05,2160,0,2160,0.0,0.17414522873558344,0.025804271326670562,-0.03542704913351269,,-0.03542704913351269,missing-path attribution and pooled-model structural effects
+1,validation_fold_06,2160,0,2160,0.0,0.17800218592111478,0.029539374743109404,-0.020739448732800092,,-0.020739448732800092,missing-path attribution and pooled-model structural effects
+3,validation_fold_01,2160,0,2160,0.0,0.1305965281175203,0.01381027077368681,-0.016601735794985917,,-0.016601735794985917,missing-path attribution and pooled-model structural effects
+3,validation_fold_02,2160,0,2160,0.0,0.13971286149919454,0.019572815570440813,-0.03129418139104523,,-0.03129418139104523,missing-path attribution and pooled-model structural effects
+3,validation_fold_03,2160,0,2160,0.0,0.12314061569594978,0.025231176356747813,-0.010871780139428466,,-0.010871780139428466,missing-path attribution and pooled-model structural effects
+3,validation_fold_04,2160,0,2160,0.0,0.18280469689988996,0.06695744965866618,-0.03427755192474047,,-0.03427755192474047,missing-path attribution and pooled-model structural effects
+3,validation_fold_05,2160,0,2160,0.0,0.11572815514180008,0.022198953321188767,-0.002534518197730762,,-0.002534518197730762,missing-path attribution and pooled-model structural effects
+3,validation_fold_06,2160,0,2160,0.0,0.2193784552087453,0.031200620414660485,-0.045225137913668334,,-0.045225137913668334,missing-path attribution and pooled-model structural effects
+6,validation_fold_01,2160,0,2160,0.0,0.1053191951402739,0.018848730872499195,-0.027868806653552625,,-0.027868806653552625,missing-path attribution and pooled-model structural effects
+6,validation_fold_02,2160,0,2160,0.0,0.14240524000781618,0.03335766024559769,-0.0020356911200063443,,-0.0020356911200063443,missing-path attribution and pooled-model structural effects
+6,validation_fold_03,2160,0,2160,0.0,0.07842046436100511,0.01810914473109093,0.0011014971468181756,,0.0011014971468181756,missing-path attribution and pooled-model structural effects
+6,validation_fold_04,2160,0,2160,0.0,0.12189206558519648,0.018806189751681072,0.006247506539027281,,0.006247506539027281,missing-path attribution and pooled-model structural effects
+6,validation_fold_05,2160,0,2160,0.0,0.20304292149048705,0.033520361362614,-0.039097664753596106,,-0.039097664753596106,missing-path attribution and pooled-model structural effects
+6,validation_fold_06,2160,0,2160,0.0,0.16919015500858828,0.042382543455719485,-0.015649824451517524,,-0.015649824451517524,missing-path attribution and pooled-model structural effects

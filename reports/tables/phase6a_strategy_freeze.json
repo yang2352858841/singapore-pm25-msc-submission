@@ -1,0 +1,195 @@
+{
+  "schema_version": "phase6a_strategy_freeze_v1",
+  "freeze_id": "phase6a_pre_final_strategy_freeze_v1",
+  "status": "COMPLETE",
+  "freeze_date_sgt": "2026-09-17",
+  "project": {
+    "title": "Short-Horizon Regional PM2.5 Concentration Forecasting in Singapore",
+    "subtitle": "Trend Interpretation with Leakage-Safe and Availability-Aware Weather Features",
+    "target": "regional 1-hour PM2.5 concentration in ug/m3",
+    "horizons_hours": [1, 3, 6],
+    "regions": ["north", "south", "east", "west", "central"]
+  },
+  "selected_pm25_only_model_family": {
+    "family": "XGBoost pooled direct regression",
+    "feature_group": "FG0_PM25",
+    "feature_count": 96,
+    "ordered_feature_sha256": "9fba69ac579fd1d88ccff18783376444a723b0ccf34991a148958bcda47f74b4",
+    "scenario": "B",
+    "latest_input_at_issue_time": "y(t-1)",
+    "parameter_set_id": "xgb_p03_deeper_regularized",
+    "parameter_source": "configs/phase3_xgboost.json",
+    "parameters": {
+      "n_estimators": 150,
+      "learning_rate": 0.08,
+      "max_depth": 5,
+      "min_child_weight": 5,
+      "subsample": 0.85,
+      "colsample_bytree": 0.8,
+      "reg_alpha": 0.1,
+      "reg_lambda": 2.0,
+      "objective": "reg:squarederror",
+      "eval_metric": "mae",
+      "random_state": 20260713,
+      "seed": 20260713,
+      "tree_method": "hist",
+      "n_jobs": 1,
+      "missing": "NaN"
+    },
+    "selection_procedure": {
+      "source": "phase3b2_weather_model_comparison_v1",
+      "candidate_parameter_sets": [
+        "xgb_p01_balanced",
+        "xgb_p02_shallow_regularized",
+        "xgb_p03_deeper_regularized"
+      ],
+      "inner_validation_days": 90,
+      "minimum_inner_training_days": 730,
+      "shared_embargo_hours": 6,
+      "ranking": ["lowest inner equal-region macro MAE", "lowest inner macro RMSE", "declared parameter order"],
+      "outer_validation_used_for_selection": false,
+      "selected_in_all_fg0_fold_horizon_cells": "18/18",
+      "rerun_search_for_phase6": false
+    },
+    "tcn_replaces_fg0": false,
+    "gru_replaces_fg0": false,
+    "additional_neural_modelling_authorised": false,
+    "post_hoc_tuning_authorised": false
+  },
+  "modality_policy": {
+    "primary_final_scientific_route": "PM2.5-only FG0_PM25",
+    "weather_required": false,
+    "unresolved_weather_provenance_blocks_final_evaluation": false,
+    "mix_pm25_only_and_weather_results": false
+  },
+  "weather_policy": {
+    "fg_wind_status": "development-stage explanatory and predictive evidence only",
+    "final_weather_route_status": "INELIGIBLE_UNLESS_SEPARATELY_RESOLVED_AND_FROZEN_BEFORE_HOLDOUT_ACCESS",
+    "current_final_period_provenance_status": "UNRESOLVED"
+  },
+  "live_source_policy": {
+    "implementation_status": "DOWNSTREAM_NOT_IMPLEMENTED",
+    "preferred_source": "official Singapore current PM2.5 source",
+    "third_party_fallback": "allowed only if necessary and clearly labelled",
+    "display_required": ["source", "exact observation timestamp", "issue time", "target times", "age/freshness"],
+    "fabricate_unseen_observations": false,
+    "forward_fill_unknown_future_hours": false,
+    "pm25_only_live_mode_allowed": true,
+    "may_change_final_scientific_scores": false
+  },
+  "stale_data_policy": {
+    "status": "FROZEN_IMPLEMENTATION_TARGET_PENDING_SUPERVISOR_CONFIRMATION",
+    "forecast_from_latest_valid_available_history_allowed": true,
+    "stale_trigger": "latest observation older than expected Scenario B cutoff t-1",
+    "forecast_anchor": "last valid observation-derived issue time",
+    "prominent_stale_label_required": true,
+    "exact_source_timestamp_required": true,
+    "age_required": true,
+    "represent_as_current": false,
+    "fabricate_or_forward_fill": false,
+    "internal_required_feature_gap_action": "FAIL_CLOSED",
+    "broader_elapsed_age_threshold": "DOWNSTREAM_UNFROZEN"
+  },
+  "uncertainty_policy": {
+    "method": "descriptive empirical residual evidence",
+    "formal_conformal_or_probabilistic_guarantee": false,
+    "aggregate_coverage_characterisation": "near nominal in development",
+    "conditional_coverage_characterisation": "poor during rapid rises, high/extreme PM2.5 and some region/fold conditions",
+    "existing_band_model": "FG_WIND development route",
+    "apply_existing_fg_wind_bands_to_fg0": false,
+    "new_uncertainty_method_created": false,
+    "fg0_communication": "development MAE/RMSE and descriptive error quantiles with explicit no-guarantee limitation"
+  },
+  "risk_cue_policy": {
+    "full_warning_system": false,
+    "allowed": ["derived trend direction or rise cue", "supported elevated-value cue", "caution label for rapid-rise, stale-input or weak-confidence conditions"],
+    "preferred_terms": ["caution", "risk cue"],
+    "official_alert_language": false,
+    "medical_advice": false,
+    "causal_source_attribution": false
+  },
+  "regional_policy": {
+    "north": "no observed local-wind support in development validation",
+    "central": "mapping-sensitive",
+    "south": "stronger observed-wind support",
+    "east": "stronger observed-wind support",
+    "west": "stronger observed-wind support",
+    "status": "interpretation evidence only",
+    "region_specific_weather_substitution_required": false,
+    "mixed_fg_wind_fg0_routing": "OPTIONAL_EXPLORATORY_NOT_FINAL_SCIENTIFIC_ROUTE"
+  },
+  "final_holdout_protocol": {
+    "protocol_id": "phase6a_fg0_pm25_final_evaluation_v1",
+    "status": "FROZEN_NOT_EXECUTED",
+    "separate_execution_authorisation_required": true,
+    "split_version": "phase2_chronological_v2_horizon_purged",
+    "shared_embargo_hours": 6,
+    "scientific_training_issue_time_start_sgt": "2014-04-01T01:00:00+08:00",
+    "scientific_training_issue_time_end_sgt": "2025-05-31T12:00:00+08:00",
+    "scientific_training_target_time_latest_sgt": "2025-05-31T18:00:00+08:00",
+    "holdout_issue_time_start_sgt": "2025-05-31T19:00:00+08:00",
+    "holdout_issue_time_end_sgt": "2026-05-31T18:00:00+08:00",
+    "model_inputs": "exact 96 ordered FG0_PM25 predictors under Scenario B",
+    "horizons_hours": [1, 3, 6],
+    "regions": ["north", "south", "east", "west", "central"],
+    "primary_metrics": ["MAE", "RMSE"],
+    "secondary_descriptive_metrics": ["mean residual bias", "median absolute error", "p90 absolute error", "p95 absolute error"],
+    "required_summaries": ["region by horizon with n", "equal-region macro by horizon", "matched persistence by region and horizon", "MAE persistence skill by region and macro"],
+    "macro_definition": "arithmetic mean of the five regional metric values",
+    "persistence_definition": "Scenario B y(t-1) evaluated on identical valid target rows",
+    "allowed_failure_event_summaries": [
+      "fixed target >55 ug/m3 support, confusion matrix, precision, recall, F1 and average precision",
+      "pre-holdout q50/q75/q90/q95 target strata",
+      "pre-holdout absolute-change q50/q90 ramp strata and frozen +/-0.5 ug/m3 direction tolerance",
+      "rapid-rise and rapid-fall MAE/RMSE/bias with support",
+      "largest absolute-error examples",
+      "month-level drift summaries"
+    ],
+    "threshold_optimisation_allowed": false,
+    "tuning_after_score_release": false,
+    "routing_change_after_score_release": false,
+    "modality_change_after_score_release": false
+  },
+  "deployment_refit_distinction": {
+    "scientific_evaluation_model": "pre-holdout-only fit under frozen protocol",
+    "later_deployment_refit_allowed": "only after final evaluation and separate authorisation",
+    "deployment_refit_may_use_all_historical_data": true,
+    "new_identity_and_label_required": true,
+    "required_label": "DEPLOYMENT REFIT - NOT THE SCIENTIFIC EVALUATION MODEL",
+    "may_retroactively_change_scientific_claims": false,
+    "performed_in_phase6a": false
+  },
+  "report_successor_plan": {
+    "current_report": "Singapore_PM25_Short_Horizon_Forecasting_Report_v0.5.1_A5.docx",
+    "overwrite_current_report": false,
+    "likely_successor": "v0.6",
+    "include": ["completed GRU results", "Phase 5B closure", "FG0 selection", "Strategy Freeze policy"],
+    "include_final_holdout_results_now": false
+  },
+  "supervisor_confirmation_items": [
+    "PM2.5-only FG0 final fallback if weather provenance remains unresolved",
+    "stale-live-input policy",
+    "lightweight caution/risk-cue depth",
+    "whether optional edge/hardware work should continue after final evaluation"
+  ],
+  "non_blockers": ["optional hardware", "Vision"],
+  "holdout_status": {
+    "wording": "sealed for scientific evaluation with a recorded byte-level access incident",
+    "scientific_evaluation_started": false,
+    "accessed_in_phase6a": false,
+    "zero_byte_access_claim": false
+  },
+  "evidence": [
+    "reports/phase5b_learned_temporal_comparison_closure.md",
+    "reports/phase5b_gru_development_milestone_summary.md",
+    "reports/phase5b_tcn_development_milestone_summary.md",
+    "configs/phase3b2_weather_model_comparison.json",
+    "configs/phase3_xgboost.json",
+    "reports/tables/phase3b2_selected_parameters.csv",
+    "reports/tables/phase3b1_pm25_reference_spec.csv",
+    "experiments/manifests/phase2_chronological_splits.json",
+    "reports/phase4b_failure_and_uncertainty.md",
+    "reports/phase4bc_credibility_and_alignment_patch.md",
+    "reports/final_holdout_byte_access_incident_2026-09-05.md"
+  ]
+}

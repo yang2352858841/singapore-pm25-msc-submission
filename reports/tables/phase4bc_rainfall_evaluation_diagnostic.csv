@@ -1,0 +1,2 @@
+status,reason,missing_frozen_input,blocks_patch
+RAINFALL FAILURE-SLICE PATCH NOT EXECUTABLE FROM FROZEN ARTEFACTS,No predeclared issue-time-safe evaluation-only rainfall stratifier is present in the frozen Phase 4B prediction artefacts.,predeclared rainfall category per frozen outer-validation row,False

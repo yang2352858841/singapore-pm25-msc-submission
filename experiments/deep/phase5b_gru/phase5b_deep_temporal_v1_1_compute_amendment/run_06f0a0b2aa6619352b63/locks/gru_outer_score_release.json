@@ -1,0 +1,12 @@
+{
+  "continuation_changed_by_outer_scores": false,
+  "family_lock_hash": "f7a7e3d27fbf5b25f14114b56d90a26858c5e4a87edaf5900766dd8f4155ea71",
+  "final_holdout_accessed": false,
+  "outer_fit_count": 54,
+  "outer_metric_summary_sha256": "e4c71566059e582d0af333dae436e9321d40cb44eee2f4d94a8ce72bc9cf3738",
+  "outer_metrics_sha256": "fcba6a2ea4e9154778fb06541fc0331c63c937650646852f000a338b51c483b7",
+  "outer_predictions_sha256": "02a23f6839ef050ba8ba107714a2e7c5f4608b0240a2a0d4e05fe31c1976eee4",
+  "plan_id": "5fba4f14a6716c1f53260bc78379e19e215fd4a7c35f93f48e1156df26ab79d6",
+  "plan_mutated": false,
+  "schema_version": "phase5b_gru_outer_score_release_v1"
+}

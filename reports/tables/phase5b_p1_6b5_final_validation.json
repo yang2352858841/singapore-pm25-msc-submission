@@ -1,0 +1,99 @@
+{
+  "aggregation_definition": "Equal-region macro metrics averaged over six folds and three seeds; RMSE is mean regional RMSE, not pooled row RMSE. Skill here is ratio of summary mean MAEs.",
+  "all_91_checkpoint_integrity_pass": true,
+  "all_original_files_preserved_or_identically_published": 423,
+  "all_training_bound_source_files_unchanged": true,
+  "checkpoint_files_byte_identical": 364,
+  "compilation": "PASS",
+  "counts": {
+    "COMPLETE": 91,
+    "FAILED": 0,
+    "INTERRUPTED": 0,
+    "PENDING": 0,
+    "RUNNING": 0
+  },
+  "failed_inference_cells_preserved_byte_identical": 37,
+  "final_holdout_accessed": false,
+  "generated_at_utc": "2026-09-16T07:32:16.980253+00:00",
+  "horizon_results": [
+    {
+      "fg0_mae": 3.5021036884151857,
+      "fg0_rmse": 4.6599147770803775,
+      "horizon_hours": 1,
+      "macro_cells": 18,
+      "persistence_mae": 3.9726388888888895,
+      "persistence_rmse": 5.42483481860695,
+      "tcn_macro_cells_better_than_fg0": 0,
+      "tcn_mae": 3.7436371590853224,
+      "tcn_minus_fg0_mae": 0.24153347067013664,
+      "tcn_persistence_mae_skill_from_summary_means": 0.05764473847448459,
+      "tcn_rmse": 4.994892433276633
+    },
+    {
+      "fg0_mae": 3.9935488039512688,
+      "fg0_rmse": 5.269040400582385,
+      "horizon_hours": 3,
+      "macro_cells": 18,
+      "persistence_mae": 4.793364197530864,
+      "persistence_rmse": 6.463636253885353,
+      "tcn_macro_cells_better_than_fg0": 0,
+      "tcn_mae": 4.344195069351804,
+      "tcn_minus_fg0_mae": 0.35064626540053556,
+      "tcn_persistence_mae_skill_from_summary_means": 0.09370644701073072,
+      "tcn_rmse": 5.759804426318668
+    },
+    {
+      "fg0_mae": 4.317477660466123,
+      "fg0_rmse": 5.672794267423248,
+      "horizon_hours": 6,
+      "macro_cells": 18,
+      "persistence_mae": 5.399151234567901,
+      "persistence_rmse": 7.213694924836533,
+      "tcn_macro_cells_better_than_fg0": 0,
+      "tcn_mae": 4.689418712319661,
+      "tcn_minus_fg0_mae": 0.371941051853538,
+      "tcn_persistence_mae_skill_from_summary_means": 0.1314526101258655,
+      "tcn_rmse": 6.197936641385416
+    }
+  ],
+  "metric_rows_independently_recomputed_exactly": 972,
+  "original_17_metric_cells_byte_identical": true,
+  "outer_cells": 54,
+  "prediction_rows": 583200,
+  "pytest": {
+    "failed": 0,
+    "passed": 137,
+    "seconds": 26.68
+  },
+  "repeat": {
+    "fit_id": "fit_8d0b707dd92ad3da3e05aeebe1ec8b9e2ddc3d5d14d6963693df4e0c3ca8e88d",
+    "maximum_absolute_difference": 0.0,
+    "outer_scores_used_for_selection": false,
+    "pass": true,
+    "repeat_of_fit_id": "fit_c463effaee1f16d759e04fa5f946e258344dd478705db723789f49ada298c771",
+    "row_count": 10800,
+    "schema_version": "phase5b_tcn_repeat_check_v1",
+    "tolerance": 1e-06
+  },
+  "repository_checks": {
+    "b5_production_hashes_match_report": true,
+    "commit_or_push_performed": false,
+    "existing_governance_entries_preserved": true,
+    "frozen_continuation_context": "PASS",
+    "git_diff_check": "PASS",
+    "git_status_and_stat_reviewed": true,
+    "preexisting_b4_preflight_change_preserved": true
+  },
+  "ruff_format": {
+    "files": 11,
+    "status": "PASS"
+  },
+  "ruff_lint": "PASS",
+  "run_id": "run_ceffc178f5554b5bf5b4",
+  "schema_version": "phase5b_p1_6b5_final_validation_v1",
+  "scientific_fits_executed": 0,
+  "summary_rows_exactly_validated": 54,
+  "training_ledger_byte_identical": true,
+  "unique_forecast_targets": 194400,
+  "verdict": "P1.6B5 TCN AGGREGATION COMPLETE"
+}

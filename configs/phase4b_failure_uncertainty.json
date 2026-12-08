@@ -1,0 +1,88 @@
+{
+  "config_version": "phase4b_failure_uncertainty_v1",
+  "scope": {
+    "common_period_start": "2017-01-01T00:00:00+08:00",
+    "common_period_end": "2024-12-31T23:00:00+08:00",
+    "horizons_hours": [1, 3, 6],
+    "outer_folds": [
+      "validation_fold_01",
+      "validation_fold_02",
+      "validation_fold_03",
+      "validation_fold_04",
+      "validation_fold_05",
+      "validation_fold_06"
+    ],
+    "regions": ["north", "south", "east", "west", "central"],
+    "scenario": "B",
+    "weather_timing_rule": "LATENCY_T_MINUS_2",
+    "mapping": "primary",
+    "final_holdout_access_allowed": false,
+    "weather_2025_2026_acquisition_allowed": false,
+    "rainfall_allowed": false,
+    "parameter_selection_allowed": false,
+    "shap_recalculation_allowed": false
+  },
+  "frozen_model": {
+    "feature_group": "FG_WIND",
+    "feature_count": 114,
+    "ordered_feature_hash": "051c56b6d0f1d8795fbf24051fbdc5fcbe2c9bf49eab5950572af20fe87e81d2",
+    "fg0_feature_count": 96,
+    "fg0_ordered_feature_hash": "9fba69ac579fd1d88ccff18783376444a723b0ccf34991a148958bcda47f74b4",
+    "parameter_set_id": "xgb_p03_deeper_regularized",
+    "parameter_config": "configs/phase3_xgboost.json",
+    "random_seed": 20260713,
+    "n_jobs": 1,
+    "tree_method": "hist",
+    "matrix_dtype": "float32",
+    "prediction_dtype": "float64",
+    "prediction_tolerance": 1e-12
+  },
+  "failure_analysis": {
+    "stable_change_tolerance_ugm3": 0.5,
+    "high_error_tail_quantile": 0.95,
+    "target_quantiles": [0.5, 0.75, 0.9, 0.95],
+    "ramp_quantiles": [0.5, 0.9],
+    "worst_cases_per_category_horizon": 50
+  },
+  "bootstrap": {
+    "repetitions": 1000,
+    "block_lengths_hours": [24, 168],
+    "random_seed": 20260729
+  },
+  "calibration": {
+    "tail_days": 90,
+    "shared_embargo_hours": 6,
+    "nominal_coverages": [0.8, 0.9, 0.95],
+    "primary_method": "horizon_symmetric_absolute_residual",
+    "secondary_methods": [
+      "region_symmetric_absolute_residual",
+      "horizon_asymmetric_signed_residual"
+    ],
+    "finite_sample_rule": "k=ceil((n+1)*coverage), capped at n",
+    "region_minimum_support": 30
+  },
+  "reproducibility": {
+    "runs": ["run_1", "run_2"],
+    "floating_point_tolerance": 1e-12
+  },
+  "inputs": {
+    "phase4_config": "configs/phase4_shap_stability.json",
+    "phase3b2_config": "configs/phase3b2_weather_model_comparison.json",
+    "phase3b2_input_manifest": "experiments/manifests/phase3b2_model_input_manifest.json",
+    "phase3b2_model_manifest": "experiments/manifests/phase3b2_model_manifest.json",
+    "phase3b2_checkpoint_database": "experiments/checkpoints/phase3b2/checkpoints.sqlite",
+    "phase3b2_selected_parameters": "reports/tables/phase3b2_selected_parameters.csv",
+    "phase3b2_reproducibility": "reports/tables/phase3b2_reproducibility.csv",
+    "phase4_model_manifest": "experiments/manifests/phase4_shap_model_manifest.json",
+    "phase4_reproducibility": "reports/tables/phase4_shap_reproducibility.csv",
+    "phase4_north_diagnostic": "reports/tables/phase4_north_diagnostic.csv",
+    "phase4_central_diagnostic": "reports/tables/phase4_central_mapping_sensitivity.csv",
+    "raw_pm25_path": "data/raw/pm25/20260710T175440+0800/Historical1hrPM2.5.csv",
+    "raw_pm25_sha256": "463bc213c94f0775358a202240f6f0d89aed1f83c9744611a068a8bc7fbe2a69"
+  },
+  "artifacts": {
+    "directory": "experiments/uncertainty/phase4b",
+    "checkpoint_schema_version": "phase4b_checkpoint_v1",
+    "atomic_write": true
+  }
+}

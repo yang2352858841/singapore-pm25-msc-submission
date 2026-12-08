@@ -1,0 +1,132 @@
+{
+  "audit_version": "phase3_2_weather_source_gate_v1",
+  "frozen_at_sgt": "2026-07-15T17:30:00+08:00",
+  "licence": {
+    "name": "Singapore Open Data Licence",
+    "url": "https://data.gov.sg/open-data-licence"
+  },
+  "pm25_controls": {
+    "development_start": "2014-04-01T01:00:00+08:00",
+    "development_end": "2025-05-31T18:00:00+08:00",
+    "final_holdout_start": "2025-05-31T19:00:00+08:00",
+    "immutable_raw_path": "data/raw/pm25/20260710T175440+0800/Historical1hrPM2.5.csv",
+    "immutable_raw_sha256": "463bc213c94f0775358a202240f6f0d89aed1f83c9744611a068a8bc7fbe2a69",
+    "active_split_version": "phase2_chronological_v2_horizon_purged",
+    "primary_information_scenario": "scenario_b_one_hour_observation_latency"
+  },
+  "official_endpoints": {
+    "collection_metadata_template": "https://api-production.data.gov.sg/v2/public/api/collections/{collection_id}/metadata?withDatasetMetadata=true",
+    "dataset_metadata_template": "https://api-production.data.gov.sg/v2/public/api/datasets/{dataset_id}/metadata",
+    "datastore_search": "https://data.gov.sg/api/action/datastore_search",
+    "dataset_download_initiate_template": "https://api-open.data.gov.sg/v1/public/api/datasets/{dataset_id}/initiate-download",
+    "dataset_download_poll_template": "https://api-open.data.gov.sg/v1/public/api/datasets/{dataset_id}/poll-download",
+    "realtime_template": "https://api-open.data.gov.sg/v2/real-time/api/{api_path}"
+  },
+  "variables": {
+    "air_temperature": {
+      "display_name": "Air temperature",
+      "historical_collection_id": 2246,
+      "historical_collection_url": "https://data.gov.sg/collections/2246/view",
+      "realtime_dataset_id": "d_66b77726bbae1b33f218db60ff5861f0",
+      "realtime_dataset_url": "https://data.gov.sg/datasets/d_66b77726bbae1b33f218db60ff5861f0/view",
+      "api_path": "air-temperature",
+      "expected_reading_type": "DBT 1M F",
+      "expected_unit": "deg C",
+      "native_interval_minutes": 1
+    },
+    "relative_humidity": {
+      "display_name": "Relative humidity",
+      "historical_collection_id": 2278,
+      "historical_collection_url": "https://data.gov.sg/collections/2278/view",
+      "realtime_dataset_id": "d_2d3b0c4da128a9a59efca806441e1429",
+      "realtime_dataset_url": "https://data.gov.sg/datasets/d_2d3b0c4da128a9a59efca806441e1429/view",
+      "api_path": "relative-humidity",
+      "expected_reading_type": "RH 1M F",
+      "expected_unit": "percentage",
+      "native_interval_minutes": 1
+    },
+    "rainfall": {
+      "display_name": "Rainfall",
+      "historical_collection_id": 2279,
+      "historical_collection_url": "https://data.gov.sg/collections/2279/view",
+      "realtime_dataset_id": "d_6580738cdd7db79374ed3152159fbd69",
+      "realtime_dataset_url": "https://data.gov.sg/datasets/d_6580738cdd7db79374ed3152159fbd69/view",
+      "api_path": "rainfall",
+      "expected_reading_type": "TB1 Rainfall 5 Minute Total F",
+      "expected_unit": "mm",
+      "native_interval_minutes": 5
+    },
+    "wind_speed": {
+      "display_name": "Wind speed",
+      "historical_collection_id": 2280,
+      "historical_collection_url": "https://data.gov.sg/collections/2280/view",
+      "realtime_dataset_id": "d_7677738484067741bf3b56ab5d69c7e9",
+      "realtime_dataset_url": "https://data.gov.sg/datasets/d_7677738484067741bf3b56ab5d69c7e9/view",
+      "api_path": "wind-speed",
+      "expected_reading_type": "Wind Speed AVG(S)10M M1M",
+      "expected_unit": "knots",
+      "native_interval_minutes": 1
+    },
+    "wind_direction": {
+      "display_name": "Wind direction",
+      "historical_collection_id": 2281,
+      "historical_collection_url": "https://data.gov.sg/collections/2281/view",
+      "realtime_dataset_id": "d_534cf203023b51f51f879145ccc56ff9",
+      "realtime_dataset_url": "https://data.gov.sg/datasets/d_534cf203023b51f51f879145ccc56ff9/view",
+      "api_path": "wind-direction",
+      "expected_reading_type": "Wind Dir AVG (S) 10M M1M",
+      "expected_unit": "degrees",
+      "native_interval_minutes": 1
+    }
+  },
+  "sample_timestamps_sgt": [
+    "2017-01-01T00:00:00",
+    "2018-07-01T12:00:00",
+    "2019-07-01T12:00:00",
+    "2020-07-01T12:00:00",
+    "2021-01-01T00:00:00",
+    "2022-07-01T12:00:00",
+    "2023-06-11T12:00:00",
+    "2024-12-31T23:00:00",
+    "2025-05-31T18:00:00"
+  ],
+  "official_pm25_region_centroids": {
+    "source_url": "https://api-open.data.gov.sg/v2/real-time/api/pm25?date=2024-01-01T00:00:00",
+    "central": {"latitude": 1.35735, "longitude": 103.82},
+    "east": {"latitude": 1.35735, "longitude": 103.94},
+    "north": {"latitude": 1.41803, "longitude": 103.82},
+    "south": {"latitude": 1.29587, "longitude": 103.82},
+    "west": {"latitude": 1.35735, "longitude": 103.7}
+  },
+  "feasibility_thresholds": {
+    "frozen_before_data_review": true,
+    "minimum_full_years_overlap_for_conditional_approval": 3,
+    "minimum_full_years_overlap_for_approval": 5,
+    "minimum_fully_supported_existing_validation_folds": 3,
+    "minimum_sampled_region_coverage_fraction": 1.0,
+    "minimum_sampled_timestamp_completeness_fraction": 0.95,
+    "maximum_sampled_duplicate_fraction": 0.0,
+    "coordinate_bounds": {
+      "latitude_min": 1.1,
+      "latitude_max": 1.5,
+      "longitude_min": 103.55,
+      "longitude_max": 104.1
+    },
+    "mapping_uncertainty": {
+      "maximum_nearest_centroid_distance_km": 25.0,
+      "minimum_first_to_second_centroid_margin_km": 3.0
+    },
+    "approval_requires_documented_timestamp_timezone": true,
+    "approval_requires_reproducible_mapping": true,
+    "approval_requires_official_licence": true,
+    "approval_requires_full_missingness_and_long_gap_audit": true,
+    "reject_if_timestamp_cannot_be_ordered": true,
+    "reject_if_unit_is_unverified": true
+  },
+  "weather_information_scenarios": {
+    "W0": "No weather features; retain the validated PM2.5-only Scenario B model.",
+    "W1": "Weather observations through t-1; sensitivity only unless record-level publication timestamps prove availability.",
+    "W2": "Weather observations through t-2; conservative primary candidate while exact publication latency is undocumented.",
+    "W_recorded": "Use only records whose reading_update_timestamp is at or before issue time, with a closed-hour rule and missingness flags."
+  }
+}
