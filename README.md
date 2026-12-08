@@ -15,7 +15,7 @@ This MSc Artificial Intelligence research project forecasts **regional 1-hour PM
 
 Install uv for your operating system by following the [official uv installation guide](https://docs.astral.sh/uv/getting-started/installation/). Open a new terminal and check that `uv --version` works.
 
-With access to this private repository, run:
+Clone the public submission repository and start the app:
 
 ```sh
 git clone --branch main https://github.com/yang2352858841/singapore-pm25-msc-submission.git
